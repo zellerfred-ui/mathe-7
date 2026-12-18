@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K18 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 5): Gleichschenkliges und gleichseitiges Dreieck, Voraussetzung, Behauptung und Kehrsatz einfach erklärt.">
+  <title>K18 · Besondere Dreiecke, „Wenn–dann“ &amp; Kehrsatz – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k18">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="../training/t01-mathe-fallen.html">Mathe-Fallen T1</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 5 · Kongruenz &amp; Konstruktionen</span>
+        <span>/</span>
+        <strong>K18 · Besondere Dreiecke &amp; Kehrsatz</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K18 · LehrplanPLUS Mathematik 7 (M7 5)</p>
+      <h1>Besondere Dreiecke, „Wenn–dann“ &amp; Kehrsatz</h1>
+      <p class="lead">
+        Manche Dreiecke sind echte Symmetrie-Stars – wie ein Giebeldach oder ein dreieckiges Verkehrsschild!
+        Außerdem lernst du heute eine richtig coole Detektiv-Fähigkeit der Mathematik: <strong>Sätze umkehren</strong> und prüfen, ob der <strong>Kehrsatz</strong> wirklich stimmt!
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 5 · Kongruenz, besondere Dreiecke &amp; Konstruktionen</span>
+        <span><strong>Zeitbedarf:</strong> ca. 20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du kennst alle Eigenschaften des <strong>gleichschenkligen Dreiecks</strong> (Schenkel, Basis, gleiche Basiswinkel, 1 Symmetrieachse).</li>
+          <li>Du kennst alle Eigenschaften des <strong>gleichseitigen Dreiecks</strong> (alle Seiten gleich, alle Winkel <span class="math-expr">60°</span>, 3 Symmetrieachsen).</li>
+          <li>Du zerlegst mathematische Sätze in <strong>Voraussetzung („Wenn …“)</strong> und <strong>Behauptung („… dann …“)</strong>.</li>
+          <li>Du bildest den <strong>Kehrsatz</strong> und prüfst mit Beispielen oder Gegenbeispielen, ob er wahr oder falsch ist!</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> <a href="k17-kongruenzsaetze.html">K17 · Kongruenzsätze</a> und <a href="k08-achsen-punktsymmetrie.html">K8 · Symmetrie</a>.
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – schau dir zuerst die besonderen Dreiecke und die Wenn–dann-Sätze an!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Bild</a>
+        <a href="#erklaerung">2. Dreiecke &amp; Kehrsatz</a>
+        <a href="#falle">3. Typische Fallen</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? Hausdach, Verkehrsschild &amp; Logik!</h2>
+      </div>
+      <p>
+        Schau dich einmal auf deinem Schulweg um: Ein spitzes Hausdach oder dein Geodreieck hat <strong>zwei gleich lange Seiten</strong> – das ist ein <strong>gleichschenkliges Dreieck</strong>.
+        Und das dreieckige „Vorfahrt gewähren“-Schild hat sogar <strong>drei gleich lange Seiten</strong> – ein <strong>gleichseitiges Dreieck</strong>!
+      </p>
+      <p>
+        Wegen ihrer Symmetrie verraten dir diese Dreiecke sofort Winkel, ohne dass du sie messen musst.
+        Und dabei entdecken wir gleich, wie Mathematiker mit <strong>„Wenn …, dann …“</strong>-Sätzen und ihrer Umkehrung (dem <strong>Kehrsatz</strong>) arbeiten!
+      </p>
+
+      <div class="math-display">
+        Gleichschenklig: 2 Seiten gleich → 2 Basiswinkel gleich &nbsp;|&nbsp; Gleichseitig: 3 Seiten gleich → alle Winkel 60°
+        <small>Symmetrie spart Rechenarbeit – ein einziger Winkel reicht oft für das ganze Dreieck!</small>
+      </div>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k18-besondere-dreiecke-kehrsatz.svg" alt="Gleichschenkliges Dreieck mit Schenkeln, Basis, gleichen Basiswinkeln und Symmetrieachse sowie gleichseitiges Dreieck mit 60-Grad-Winkeln und Schema zu Voraussetzung und Behauptung.">
+        <figcaption>
+          <strong>Symmetrie macht’s sichtbar:</strong> Klappt man das gleichschenklige Dreieck an seiner Symmetrieachse zusammen,
+          landen die beiden Schenkel und die beiden Basiswinkel exakt aufeinander!
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Aha-Erklärung: Besondere Dreiecke &amp; der Kehrsatz</h2>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">Dreieck 1</span>
+          <h3>Gleichschenkliges Dreieck</h3>
+          <p>
+            Zwei Seiten sind gleich lang – sie heißen <strong>Schenkel</strong>. Die dritte Seite heißt <strong>Basis</strong>.
+            Es besitzt <strong>1 Symmetrieachse</strong> durch die Spitze, und die beiden <strong>Basiswinkel sind immer gleich groß</strong>!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Dreieck 2</span>
+          <h3>Gleichseitiges Dreieck</h3>
+          <p>
+            Alle drei Seiten sind gleich lang (<span class="math-expr">a = b = c</span>).
+            Es besitzt <strong>3 Symmetrieachsen</strong>, und jeder Winkel misst exakt <span class="math-expr">180° : 3 = 60°</span>.
+            Übrigens: Jedes gleichseitige Dreieck ist automatisch auch gleichschenklig!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Logik-Trick</span>
+          <h3>Voraussetzung, Behauptung &amp; Kehrsatz</h3>
+          <p>
+            Ein Satz hat die Form: <strong>„Wenn [Voraussetzung], dann [Behauptung].“</strong>
+            Tauschst du beide Teile aus, bekommst du den <strong>Kehrsatz</strong> (Umkehrung).
+            Achtung: Er muss immer neu geprüft werden!
+          </p>
+        </div>
+      </div>
+
+      <h3>Satz und Kehrsatz im Direktvergleich – wann stimmt die Umkehrung?</h3>
+      <div class="table-wrap">
+        <table class="bomhard-table">
+          <thead>
+            <tr>
+              <th>Originalsatz („Wenn V, dann B“)</th>
+              <th>Kehrsatz („Wenn B, dann V“)</th>
+              <th>Ist der Kehrsatz wahr?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><em>Alltag:</em> Wenn es regnet, dann ist die Straße nass. (wahr)</td>
+              <td>Wenn die Straße nass ist, dann regnet es.</td>
+              <td><strong>Falsch!</strong> Gegenbeispiel: Ein Wasserwagen hat die Straße gereinigt oder der Regen hat schon aufgehört.</td>
+            </tr>
+            <tr>
+              <td><em>Vierecke:</em> Wenn ein Viereck ein Quadrat ist, dann hat es 4 rechte Winkel. (wahr)</td>
+              <td>Wenn ein Viereck 4 rechte Winkel hat, dann ist es ein Quadrat.</td>
+              <td><strong>Falsch!</strong> Gegenbeispiel: Ein Rechteck mit <span class="math-expr">5 cm × 2 cm</span> hat 4 rechte Winkel, ist aber kein Quadrat.</td>
+            </tr>
+            <tr>
+              <td><em>Basiswinkelsatz:</em> Wenn ein Dreieck zwei gleich lange Seiten hat, dann sind die gegenüberliegenden Basiswinkel gleich groß. (wahr)</td>
+              <td>Wenn ein Dreieck zwei gleich große Winkel hat, dann sind die gegenüberliegenden Seiten gleich lang.</td>
+              <td><strong>Wahr!</strong> Bei Dreiecken funktionieren beide Richtungen!</td>
+            </tr>
+            <tr>
+              <td><em>Gleichseitiges Dreieck:</em> Wenn alle 3 Seiten gleich lang sind, dann sind alle 3 Winkel <span class="math-expr">60°</span>. (wahr)</td>
+              <td>Wenn alle 3 Winkel <span class="math-expr">60°</span> sind, dann sind alle 3 Seiten gleich lang.</td>
+              <td><strong>Wahr!</strong> Auch hier gelten Satz und Kehrsatz!</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>4 Fachbegriffe – kurz testen durch Anklicken</h3>
+      <div class="term-controls">
+        <span>Klicke auf eine Karte, um die Erklärung aufzudecken:</span>
+        <div class="btn-row" style="margin-top:0;">
+          <button type="button" class="btn btn--secondary btn--sm" data-term-reveal-all>Alle aufdecken</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-term-hide-all>Alle verdecken</button>
+        </div>
+      </div>
+      <div class="term-grid">
+        <button type="button" class="term-card" data-term-card data-answer="Im gleichschenkligen Dreieck heißen die beiden gleich langen Seiten Schenkel und die dritte Seite Basis. An der Basis liegen die beiden gleich großen Basiswinkel.">
+          <span class="term-card__tag">Fachbegriffe</span>
+          <span class="term-card__front">Schenkel &amp; Basis</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Was hinter „Wenn …“ steht, ist die Voraussetzung (das weiß man schon). Was hinter „… dann …“ steht, ist die Behauptung (das folgt daraus).">
+          <span class="term-card__tag">Logik</span>
+          <span class="term-card__front">Voraussetzung &amp; Behauptung</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Man vertauscht Voraussetzung und Behauptung. Wichtig: Nur weil der Satz wahr ist, ist der Kehrsatz nicht automatisch auch wahr!">
+          <span class="term-card__tag">Logik</span>
+          <span class="term-card__front">Kehrsatz (Umkehrung)</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Ein einziges Beispiel, das die Voraussetzung erfüllt, aber die Behauptung verletzt (z. B. ein Rechteck beim falschen Satz „4 rechte Winkel → Quadrat“). Es widerlegt die Aussage sofort!">
+          <span class="term-card__tag">Detektiv-Trick</span>
+          <span class="term-card__front">Gegenbeispiel</span>
+          <span class="term-card__back"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – Typische Fallen!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">Falle 1: Einfach annehmen, dass der Kehrsatz auch stimmt!</span>
+        <p>
+          Viele Sätze klingen umgekehrt erst einmal logisch, sind aber trotzdem falsch!
+          <strong>Goldene Prüf-Frage:</strong> Suche immer aktiv nach einem <strong>Gegenbeispiel</strong> (z. B. <em>„Gibt es eine gerade Zahl, die nicht durch 4 teilbar ist?“</em> → Ja, die 6!).
+          Findest du auch nur <strong>ein</strong> Gegenbeispiel, ist der Kehrsatz sofort widerlegt.
+        </p>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">Falle 2: Die Basis liegt nicht immer „unten“!</span>
+        <p>
+          Ein gleichschenkliges Dreieck kann auch schief oder auf der Spitze stehen.
+          Erkenne die <strong>Basis</strong> nie an „unten“, sondern immer daran, dass sie die <strong>dritte Seite</strong> zwischen den beiden gleich großen Basiswinkeln ist!
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Besondere Dreiecke &amp; Kehrsätze erkennen</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. In einem gleichschenkligen Dreieck ist der Winkel an der Spitze γ = 40°. Wie groß ist jeder der beiden Basiswinkel?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="40° + 40° + 40° wäre nur 120°, aber ein Dreieck hat 180°!">40°</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Perfekt! 180° - 40° = 140° teilen sich die beiden gleichen Basiswinkel gerecht: 140° : 2 = 70°.">70°</button>
+            <button type="button" class="mc-option" data-hint="140° sind beide Basiswinkel ZUSAMMEN – teile noch durch 2!">140°</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Wie lautet der Kehrsatz zu: „Wenn ein Tier ein Hund ist, dann hat es vier Beine“ – und stimmt er?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-correct="true" data-ok="Genau richtig! Vorne und hinten vertauscht – und eine Katze oder ein Pferd ist sofort ein Gegenbeispiel!">„Wenn ein Tier vier Beine hat, dann ist es ein Hund.“ → Falsch (Gegenbeispiel: Katze)!</button>
+            <button type="button" class="mc-option" data-hint="Beim Kehrsatz werden Voraussetzung und Behauptung getauscht – und überlege: Ist jedes Tier mit 4 Beinen ein Hund?">„Wenn ein Tier vier Beine hat, dann ist es ein Hund.“ → Wahr!</button>
+            <button type="button" class="mc-option" data-hint="Das wäre eine Verneinung, nicht der Kehrsatz (bei dem man Voraussetzung und Behauptung vertauscht).">„Wenn ein Tier kein Hund ist, hat es keine vier Beine.“</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Wie groß ist jeder Winkel in einem gleichseitigen Dreieck?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Bei 45° wären alle drei zusammen nur 135° – zu wenig für ein Dreieck!">45°</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Richtig! Alle 3 Winkel sind gleich groß, also 180° : 3 = 60° – egal wie groß das Dreieck ist.">Immer genau 60° (180° : 3)</button>
+            <button type="button" class="mc-option" data-hint="Die Seitenlänge ändert die Winkelgröße im gleichseitigen Dreieck überhaupt nicht!">Das hängt davon ab, wie lang die Seiten sind.</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Winkel und Seiten an besonderen Dreiecken berechnen</h3>
+        <p style="margin-top:0;">Nutze die Symmetrie und die Winkelsumme (<span class="math-expr">180°</span>)!</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k18-q1">a) Gleichschenkliges Dreieck: Ein Basiswinkel ist <strong>α = 65°</strong>. Wie groß ist der andere Basiswinkel <strong>β</strong> (in °)?</label>
+            <input id="k18-q1" class="math-input" type="text" placeholder="in °" data-mode="number" data-answer="65" data-hint="Im gleichschenkligen Dreieck sind beide Basiswinkel exakt gleich groß!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k18-q2">b) Im selben Dreieck (<strong>α = β = 65°</strong>): Wie groß ist der Winkel <strong>γ</strong> an der Spitze (in °)?</label>
+            <input id="k18-q2" class="math-input" type="text" placeholder="in °" data-mode="number" data-answer="50" data-hint="Rechne 180° - 65° - 65° (also 180° - 130°).">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k18-q3">c) Gleichschenkliges Dreieck: Der Winkel an der Spitze ist <strong>γ = 100°</strong>. Wie groß ist ein Basiswinkel <strong>α</strong> (in °)?</label>
+            <input id="k18-q3" class="math-input" type="text" placeholder="in °" data-mode="number" data-answer="40" data-hint="Zuerst 180° - 100° = 80° rechnen, dann gerecht durch 2 teilen!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k18-q4">d) Gleichseitiges Dreieck mit Seitenlänge <strong>a = 7 cm</strong>: Wie groß ist der Umfang <strong>u</strong> (in cm)?</label>
+            <input id="k18-q4" class="math-input" type="text" placeholder="in cm" data-mode="number" data-answer="21" data-hint="Alle 3 Seiten sind 7 cm lang: 3 · 7 cm.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k18-q5">e) Gleichschenkliges Dreieck mit Basis <strong>c = 6 cm</strong> und Umfang <strong>u = 20 cm</strong>: Wie lang ist ein Schenkel <strong>a</strong> (in cm)?</label>
+            <input id="k18-q5" class="math-input" type="text" placeholder="in cm" data-mode="number" data-answer="7" data-hint="Ziehe erst die Basis ab (20 - 6 = 14) und teile den Rest durch 2 für die beiden gleichen Schenkel!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Ergebnisse prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Kehrsatz-Prüfer &amp; Knobelei mit Gleichungen</h3>
+        <p style="margin-top:0;">Prüfe die Kehrsätze wie ein Mathe-Detektiv und löse die zwei Geometrie-Knobeleien!</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k18-p1">1. Satz: „Wenn eine Zahl durch 4 teilbar ist, ist sie gerade.“ Ist der <strong>Kehrsatz</strong> („Wenn eine Zahl gerade ist, ist sie durch 4 teilbar.“) wahr oder falsch?</label>
+            <select id="k18-p1" class="math-select" data-mode="expr" data-answer="falsch" data-hint="Teste ein Gegenbeispiel wie die gerade Zahl 6 oder 10 – lässt sie sich ohne Rest durch 4 teilen?">
+              <option value="">– bitte wählen –</option>
+              <option value="wahr">Wahr</option>
+              <option value="falsch">Falsch (es gibt ein Gegenbeispiel)</option>
+            </select>
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k18-p2">2. Kehrsatz des Basiswinkelsatzes: „Wenn in einem Dreieck zwei Winkel gleich groß sind, dann ist es gleichschenklig.“ Wahr oder falsch?</label>
+            <select id="k18-p2" class="math-select" data-mode="expr" data-answer="wahr" data-hint="Beim Basiswinkelsatz gelten beide Richtungen (Satz und Kehrsatz)!">
+              <option value="">– bitte wählen –</option>
+              <option value="wahr">Wahr</option>
+              <option value="falsch">Falsch</option>
+            </select>
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k18-p3">3. Dein Geodreieck ist ein <strong>gleichschenkliges</strong> Dreieck mit einem <strong>90°</strong>-Winkel (der muss an der Spitze liegen!). Wie groß ist jeder der beiden Basiswinkel (in °)?</label>
+            <input id="k18-p3" class="math-input" type="text" placeholder="in °" data-mode="number" data-answer="45" data-hint="Rechne (180° - 90°) : 2.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k18-p4">4. Ein gleichschenkliges Dreieck hat den Umfang <strong>25 cm</strong>. Jeder der beiden Schenkel ist <strong>doppelt so lang</strong> wie die Basis c (<span class="math-expr">a = b = 2c</span>). Wie lang ist die Basis <strong>c</strong> (in cm)?</label>
+            <input id="k18-p4" class="math-input" type="text" placeholder="c in cm" data-mode="number" data-answer="5" data-hint="Stelle eine kurze Gleichung auf: c + 2c + 2c = 25 → 5c = 25!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Profi-Check prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> Zu Aufgabe 3: Warum kann 90° kein Basiswinkel sein? Weil zwei 90°-Winkel zusammen schon <span class="math-expr">180°</span> wären – dann bliebe <span class="math-expr">0°</span> für den dritten Winkel!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> Zu Aufgabe 4: Basis = <span class="math-expr">c</span>, linker Schenkel = <span class="math-expr">2c</span>, rechter Schenkel = <span class="math-expr">2c</span>. Zusammen ergibt das <span class="math-expr">c + 2c + 2c = 5c = 25</span>.
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) <strong>Falsch</strong> (Gegenbeispiel: 6 ist gerade, aber nicht durch 4 teilbar) · 2) <strong>Wahr</strong> · 3) <span class="math-expr">(180° - 90°) : 2 = 45°</span> · 4) <span class="math-expr">5c = 25 → c = 5 cm</span> (Probe: <span class="math-expr">5 + 10 + 10 = 25 cm</span> ✓).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>Gleichschenkliges Dreieck:</strong> 2 gleich lange <strong>Schenkel</strong>, 1 <strong>Basis</strong>, 1 Symmetrieachse, <strong>gleiche Basiswinkel</strong> (Satz &amp; Kehrsatz gelten beide!).</li>
+          <li><strong>Gleichseitiges Dreieck:</strong> 3 gleich lange Seiten, 3 Symmetrieachsen, alle 3 Winkel exakt <span class="math-expr">60°</span>.</li>
+          <li><strong>Wenn–dann &amp; Kehrsatz:</strong> Voraussetzung („Wenn …“) und Behauptung („… dann …“) vertauschen ergibt den <strong>Kehrsatz</strong>.</li>
+          <li><strong>Gegenbeispiel-Test:</strong> Nicht jeder Kehrsatz ist wahr! Ein einziges Gegenbeispiel reicht zum Widerlegen.</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt bei besonderen Dreiecken und Kehrsätzen?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Ich kann Winkel in besonderen Dreiecken berechnen und Kehrsätze sicher prüfen.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Die Dreiecke sind klar, bei Voraussetzung/Kehrsatz schaue ich noch genau hin.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Ich möchte das Umkehren von Sätzen noch an ein paar Beispielen üben.</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="k17-kongruenzsaetze.html">← Zurück zu K17 · Kongruenzsätze</a>
+        <a class="btn btn--primary" href="k19-satz-des-thales-tangente.html">Weiter zu K19 · Satz des Thales &amp; Tangente →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

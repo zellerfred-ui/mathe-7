@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K8 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 2.1): Achsen- und Punktsymmetrie verstehen und mit Zirkel und Lineal konstruieren.">
+  <title>K8 · Achsen- und Punktsymmetrie konstruieren – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k08">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="k01-variablen-terme.html">Modul K1</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 2.1 · Symmetrie</span>
+        <span>/</span>
+        <strong>K8 · Achsen- &amp; Punktsymmetrie</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K8 · LehrplanPLUS Mathematik 7 (M7 2.1)</p>
+      <h1>Achsen- und Punktsymmetrie konstruieren</h1>
+      <p class="lead">
+        Schmetterlingsflügel, Spielkarten oder ein Windrad: Symmetrie begegnet dir überall!
+        Heute lernst du den genauen Unterschied zwischen <strong>Falten (Achsensymmetrie)</strong> und <strong>Auf-den-Kopf-Drehen (Punktsymmetrie)</strong> –
+        und wie du beides sauber mit <strong>Zirkel und Lineal</strong> konstruierst.
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 2.1 · Symmetrische Figuren</span>
+        <span><strong>Zeitbedarf:</strong> ca. 20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du unterscheidest sicher zwischen <strong>Achsensymmetrie</strong> (Falt-Spiegelung) und <strong>Punktsymmetrie</strong> (180°-Drehung um ein Zentrum Z).</li>
+          <li>Du konstruierst Spiegelpunkt, Symmetrieachse und Symmetriezentrum sauber mit <strong>Zirkel und Lineal</strong>.</li>
+          <li>Du findest die neuen Koordinaten gespiegelter Punkte im Koordinatensystem im Handumdrehen.</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> <a href="../basis/b05-geodreieck-koordinatensystem.html">B5 · Geodreieck &amp; Koordinatensystem</a>
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – probiere zuerst den interaktiven Symmetrie-Spiegel aus!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Bild</a>
+        <a href="#erklaerung">2. Aha-Erklärung &amp; Spiegel</a>
+        <a href="#falle">3. Typische Falle</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? Falten oder auf den Kopf drehen!</h2>
+      </div>
+      <p>
+        Stell dir ein Blatt Papier mit einem farbigen Klecks vor: Wenn du das Blatt entlang einer geraden Linie <strong>zusammenfaltest</strong>,
+        entsteht auf der anderen Seite genau das Spiegelbild – das ist <strong>Achsensymmetrie</strong>.
+        Bei einer Spielkarte (zum Beispiel dem Herzkönig) hilft Falten dagegen nicht: Erst wenn du die Karte um <strong>180° auf den Kopf drehst</strong>,
+        sieht sie wieder exakt genauso aus – das ist <strong>Punktsymmetrie</strong>!
+      </p>
+
+      <div class="math-display">
+        Achsensymmetrie: AA' ⊥ a &amp; gleicher Abstand &nbsp;·&nbsp; Punktsymmetrie: Z halbiert PP'
+        <small>Zwei völlig verschiedene Bewegungen – aber beide lassen sich exakt konstruieren!</small>
+      </div>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k08-achsen-punktsymmetrie.svg" alt="Gegenüberstellung von Achsensymmetrie (Falt-Spiegelung an Achse a mit 90-Grad-Winkel und gleichem Abstand) und Punktsymmetrie (180-Grad-Drehung um Zentrum Z in der Mitte zwischen P und P').">
+        <figcaption>
+          <strong>Der Blick aufs Wesentliche:</strong> Links klappt der Punkt A senkrecht (90°) über die <strong>Achse a</strong> auf die andere Seite.
+          Rechts wandert der Punkt P durch das <strong>Zentrum Z</strong> genau genauso weit weiter zu P' – wie bei einer halben Umdrehung (180°).
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG & INTERAKTIVES LABOR -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Aha-Erklärung in 3 einfachen Schritten</h2>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">Schritt 1</span>
+          <h3>Achsensymmetrie: 90° &amp; gleicher Abstand</h3>
+          <p>
+            Verbindest du einen Punkt <span class="math-expr">A</span> mit seinem Spiegelpunkt <span class="math-expr">A'</span>,
+            dann steht die Strecke <span class="math-expr">AA'</span> immer <strong>senkrecht (90°)</strong> auf der Spiegelachse
+            und wird von der Achse <strong>genau halbiert</strong>.
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 2</span>
+          <h3>Punktsymmetrie: 180°-Drehung um Z</h3>
+          <p>
+            Drehst du eine Figur um <strong>180°</strong> um das Symmetriezentrum <span class="math-expr">Z</span>, landet jeder Punkt
+            <span class="math-expr">P</span> auf <span class="math-expr">P'</span>. Die Verbindungsstrecke <span class="math-expr">PP'</span> geht immer
+            durch <span class="math-expr">Z</span>, und <span class="math-expr">Z</span> liegt <strong>genau in der Mitte</strong>!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 3</span>
+          <h3>Zirkel statt raten!</h3>
+          <p>
+            Mit dem Zirkel überträgst du Abstände <strong>millimetergenau</strong> – ganz ohne Messfehler am Lineal.
+            Die wichtigste Idee dabei: Kreise mit gleichem Radius liefern automatisch gleiche Abstände!
+          </p>
+        </div>
+      </div>
+
+      <h3>Konstruktions-Spickzettel mit Zirkel und Lineal</h3>
+      <div class="table-wrap">
+        <table class="bomhard-table">
+          <thead>
+            <tr>
+              <th>Was willst du konstruieren?</th>
+              <th>Schritt-für-Schritt-Anleitung (Zirkel &amp; Lineal)</th>
+              <th>Kontroll-Check</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Spiegelpunkt A'</strong><br>(zu Punkt A &amp; Achse a)</td>
+              <td>1) Wähle zwei Punkte P und Q auf der Achse a.<br>2) Schlage einen Kreis um P durch A und einen Kreis um Q durch A.<br>3) Der zweite Schnittpunkt der beiden Kreise ist <strong>A'</strong>!</td>
+              <td>AA' steht im 90°-Winkel auf a und ist halbiert.</td>
+            </tr>
+            <tr>
+              <td><strong>Symmetrieachse a</strong><br>(zu Punkt A &amp; A')</td>
+              <td>1) Stelle den Zirkel größer als die halbe Strecke AA' ein.<br>2) Zeichne je einen Kreisbogen um A und um A' mit demselben Radius.<br>3) Verbinde die beiden Schnittpunkte → das ist die <strong>Achse a</strong>!</td>
+              <td>Jeder Punkt auf a ist gleich weit von A und A' entfernt.</td>
+            </tr>
+            <tr>
+              <td><strong>Spiegelpunkt P'</strong><br>(zu Punkt P &amp; Zentrum Z)</td>
+              <td>1) Zeichne mit dem Lineal eine Halbgerade von P über Z hinaus.<br>2) Stich den Zirkel in Z ein, nimm den Abstand ZP in die Spanne und schlage auf der anderen Seite ab → <strong>P'</strong>!</td>
+              <td>Z liegt genau in der Mitte der Strecke PP'.</td>
+            </tr>
+            <tr>
+              <td><strong>Symmetriezentrum Z</strong><br>(zu P, P' und Q, Q')</td>
+              <td>1) Verbinde zwei zusammengehörige Punktpaare: P mit P' und Q mit Q'.<br>2) Wo sich die beiden Verbindungsstrecken kreuzen, liegt genau <strong>Z</strong>!</td>
+              <td>Z halbiert sowohl PP' als auch QQ'.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- INTERAKTIVES LABOR: SYMMETRIE-SPIEGEL -->
+      <div class="math-lab" data-lab="symmetry">
+        <div class="math-lab__header">
+          <h3 class="math-lab__title">Mitmach-Labor: Der Symmetrie-Spiegel</h3>
+          <span class="math-lab__badge">Achse vs. Punkt Z</span>
+        </div>
+        <p style="margin-top:0;">
+          Wechsle zwischen <strong>Achsensymmetrie</strong> und <strong>Punktsymmetrie</strong> und verschiebe den Punkt <strong>A</strong> mit den Reglern.
+          Beobachte ganz genau, was mit den Vorzeichen von x und y passiert!
+        </p>
+
+        <div class="math-lab__controls" style="margin-bottom:0.8rem;">
+          <button type="button" class="btn btn--primary btn--sm" data-sym-mode="axis">Achsensymmetrie (y-Achse)</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-sym-mode="point">Punktsymmetrie (Zentrum Z)</button>
+        </div>
+
+        <div style="display:flex; align-items:center; gap:0.9rem; flex-wrap:wrap; margin:0.5rem 0;">
+          <label for="sym-x"><strong>x-Koordinate von A:</strong></label>
+          <input id="sym-x" type="range" min="-4" max="4" value="-3" data-sym-x style="flex:1; min-width:160px; accent-color:#1D8D9E;">
+        </div>
+        <div style="display:flex; align-items:center; gap:0.9rem; flex-wrap:wrap; margin:0.5rem 0;">
+          <label for="sym-y"><strong>y-Koordinate von A:</strong></label>
+          <input id="sym-y" type="range" min="-2" max="2" value="2" data-sym-y style="flex:1; min-width:160px; accent-color:#E3793F;">
+        </div>
+
+        <div class="math-lab__stage" data-lab-stage></div>
+        <div class="math-lab__readout" data-lab-readout></div>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – Typische Falle!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">Achsensymmetrie und Punktsymmetrie nicht in einen Topf werfen!</span>
+        <p>
+          Viele denken, eine „ordentliche“ Figur habe automatisch eine Spiegelachse. Schau dir aber mal die Buchstaben <strong>N</strong>, <strong>S</strong> oder <strong>Z</strong> an:
+          Du kannst sie <strong>nicht falten</strong> (keine Symmetrieachse!), aber wenn du dein Heft um <strong>180° auf den Kopf drehst</strong>, sehen sie genau gleich aus – sie sind <strong>punktsymmetrisch</strong>!
+        </p>
+        <p>
+          <strong>Koordinaten-Trick:</strong> Bei der Spiegelung an der <strong>y-Achse</strong> ändert nur die x-Koordinate ihr Vorzeichen
+          (<span class="math-expr">A(-3|2) → A'(3|2)</span>). Bei der Punktspiegelung am <strong>Ursprung Z(0|0)</strong> drehen sich <strong>beide</strong> Vorzeichen
+          (<span class="math-expr">A(-3|2) → A'(3|-2)</span>)!
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Achse oder Punkt? Schau genau hin!</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. Ein Punkt A liegt 4 cm links von der Spiegelachse a. Wo liegt sein Spiegelpunkt A'?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-correct="true" data-ok="Genau richtig! Der Abstand zur Achse bleibt gleich (4 cm) und die Verbindung AA' steht senkrecht (90°) auf a.">4 cm rechts von a, sodass AA' im 90°-Winkel auf a steht</button>
+            <button type="button" class="mc-option" data-hint="Achtung: Der Abstand zur Achse bleibt gleich! 4 cm links plus 4 cm rechts sind insgesamt 8 cm – aber von der Achse bis A' sind es wieder 4 cm.">8 cm rechts von a</button>
+            <button type="button" class="mc-option" data-hint="Schräg darf die Verbindung nicht sein – beim Falten trifft A' immer im rechten Winkel (90°) auf die Achse.">4 cm schräg oberhalb auf der rechten Seite</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Welcher dieser Großbuchstaben ist punktsymmetrisch, aber NICHT achsensymmetrisch?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Das A lässt sich senkrecht falten (achsensymmetrisch), steht aber auf dem Kopf falsch herum!">A</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Volltreffer! Dreh das S um 180° auf den Kopf – es sieht genau gleich aus. Eine Faltachse hat es dagegen nicht!">S</button>
+            <button type="button" class="mc-option" data-hint="Das M hat eine senkrechte Spiegelachse, aber um 180° gedreht wird daraus ein W!">M</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Punkt P wird am Zentrum Z zu P' punktgespiegelt. Der Abstand von P bis Z beträgt 3,5 cm. Wie lang ist die gesamte Strecke PP'?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="3,5 cm ist nur die halbe Strecke – von P bis Z. Auf der anderen Seite von Z kommen nochmal 3,5 cm dazu!">3,5 cm</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Stark! Z liegt genau in der Mitte: 3,5 cm bis Z + 3,5 cm bis P' = 7 cm.">7 cm</button>
+            <button type="button" class="mc-option" data-hint="Z halbiert die Strecke PP', also verdoppelt sich der Abstand 3,5 cm (nicht verdreifachen!).">10,5 cm</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Spiegelpunkte im Koordinatensystem berechnen</h3>
+        <p style="margin-top:0;">Tipp: Wenn du unsicher bist, kannst du oben im Symmetrie-Spiegel direkt nachschauen!</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k08-q1">a) Achsenspiegelung an der y-Achse: <strong>A(-3 | 2) → A'(x' | y')</strong>. Was ist <strong>x'</strong>?</label>
+            <input id="k08-q1" class="math-input" type="text" placeholder="Zahl für x'" data-mode="number" data-answer="3" data-hint="Beim Spiegeln an der y-Achse wechselt nur das Vorzeichen von x: aus -3 wird +3.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k08-q2">b) Dieselbe Spiegelung an der y-Achse: <strong>A(-3 | 2) → A'(x' | y')</strong>. Was ist <strong>y'</strong>?</label>
+            <input id="k08-q2" class="math-input" type="text" placeholder="Zahl für y'" data-mode="number" data-answer="2" data-hint="Die Höhe (y-Koordinate) bleibt beim Spiegeln an der y-Achse genau gleich!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k08-q3">c) Punktspiegelung am Ursprung Z(0 | 0): <strong>B(4 | -1) → B'(x' | y')</strong>. Was ist <strong>x'</strong>?</label>
+            <input id="k08-q3" class="math-input" type="text" placeholder="Zahl für x'" data-mode="number" data-answer="-4" data-hint="Bei der 180°-Drehung um Z(0|0) drehen sich beide Vorzeichen um: aus +4 wird -4.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k08-q4">d) Dieselbe Punktspiegelung an Z(0 | 0): <strong>B(4 | -1) → B'(x' | y')</strong>. Was ist <strong>y'</strong>?</label>
+            <input id="k08-q4" class="math-input" type="text" placeholder="Zahl für y'" data-mode="number" data-answer="1" data-hint="Auch das Vorzeichen von y dreht sich um: aus -1 wird +1.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k08-q5">e) P und P' sind punktsymmetrisch zu Z. Die ganze Strecke PP' ist 12 cm lang. Abstand von P bis Z (in cm):</label>
+            <input id="k08-q5" class="math-input" type="text" placeholder="cm" data-mode="number" data-answer="6" data-hint="Z liegt exakt in der Mitte zwischen P und P' – teile 12 cm durch 2!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Ergebnisse prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Symmetrie-Detektiv im Koordinatensystem</h3>
+        <p>
+          Für ein symmetrisches Schulwappen betrachten wir den Eckpunkt <strong>C(-5 | 3)</strong> und suchen außerdem ein verstecktes Symmetriezentrum.
+        </p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k08-p1">1. C(-5 | 3) wird an der <strong>y-Achse</strong> zu C' gespiegelt. Wie lang ist die Strecke CC' (in Einheiten)?</label>
+            <input id="k08-p1" class="math-input" type="text" placeholder="Länge" data-mode="number" data-answer="10" data-hint="C hat 5 Einheiten Abstand links von der y-Achse, C' liegt 5 Einheiten rechts davon: 5 + 5 = ?">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k08-p2">2. Jetzt wird C(-5 | 3) stattdessen am <strong>Ursprung Z(0 | 0)</strong> zu C'' punktgespiegelt. Was ist die x-Koordinate von C''?</label>
+            <input id="k08-p2" class="math-input" type="text" placeholder="x-Wert" data-mode="number" data-answer="5" data-hint="Beide Vorzeichen drehen sich um: aus -5 wird +5.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k08-p3">3. Und was ist die y-Koordinate von C''?</label>
+            <input id="k08-p3" class="math-input" type="text" placeholder="y-Wert" data-mode="number" data-answer="-3" data-hint="Aus +3 wird bei der Punktspiegelung an Z(0|0) genau -3.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k08-p4">4. Profi-Rätsel: Das Zentrum Z liegt genau in der Mitte zwischen P(2 | 1) und P'(8 | 5). Welche x-Koordinate hat Z?</label>
+            <input id="k08-p4" class="math-input" type="text" placeholder="x-Wert von Z" data-mode="number" data-answer="5" data-hint="Welche Zahl liegt genau in der Mitte zwischen 2 und 8? Rechne (2 + 8) : 2!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Profi-Check prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> C(-5 | 3) gespiegelt an der y-Achse ergibt C'(5 | 3). Von -5 bis +5 auf der waagerechten Linie sind es 5 + 5 = 10 Schritte!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> Die Mitte zwischen zwei Zahlen findest du immer mit dem Durchschnitt: Bei Aufgabe 4 liegt die Mitte von 2 und 8 bei (2 + 8) : 2.
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) C'(5 | 3), Abstand CC' = <strong>10</strong> · 2) C''(<strong>5</strong> | -3) · 3) y-Koordinate = <strong>-3</strong> · 4) Mitte von 2 und 8: (2 + 8) : 2 = <strong>5</strong> (Z(5 | 3)).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>Achsensymmetrie (Falten):</strong> Verbindungsstrecke <span class="math-expr">AA'</span> steht <strong>senkrecht (90°)</strong> auf der Achse und wird von ihr halbiert.</li>
+          <li><strong>Punktsymmetrie (180°-Drehung):</strong> Verbindungsstrecke <span class="math-expr">PP'</span> geht durch das Zentrum <span class="math-expr">Z</span>, und <span class="math-expr">Z</span> liegt genau in der Mitte.</li>
+          <li><strong>Koordinaten-Check:</strong> Spiegelung an der y-Achse: <span class="math-expr">(x | y) → (-x | y)</span> · Punktspiegelung an Z(0|0): <span class="math-expr">(x | y) → (-x | -y)</span>.</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt bei Achsen- und Punktsymmetrie?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Ich kann beide Symmetriearten unterscheiden, mit dem Zirkel konstruieren und Punkte spiegeln.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Die Idee ist klar, beim Konstruieren mit dem Zirkel übe ich noch ein bisschen.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Ich möchte Achsen- und Punktsymmetrie noch einmal zusammen durchgehen.</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="k07-binomische-formeln.html">← Zurück zu K7 · Binomische Formeln</a>
+        <a class="btn btn--primary" href="k09-mittelsenkrechte-lot-winkelhalbierende.html">Weiter zu K9 · Mittelsenkrechte, Lot &amp; Winkelhalbierende →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

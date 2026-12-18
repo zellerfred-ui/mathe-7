@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K17 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 5): Kongruenz, die 4 Kongruenzsätze SSS, SWS, WSW, SsW und die Dreiecksungleichung einfach verstehen.">
+  <title>K17 · Kongruenz &amp; die 4 Kongruenzsätze – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k17">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="../training/t01-mathe-fallen.html">Mathe-Fallen T1</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 5 · Kongruenz &amp; Konstruktionen</span>
+        <span>/</span>
+        <strong>K17 · Kongruenzsätze</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K17 · LehrplanPLUS Mathematik 7 (M7 5)</p>
+      <h1>Kongruenz &amp; die 4 Kongruenzsätze</h1>
+      <p class="lead">
+        Wenn du mit derselben Ausstechform Plätzchen ausstichst, passen alle Plätzchen exakt aufeinander – genau das nennt man in der Mathematik <strong>kongruent</strong>!
+        Hier erfährst du, welche <strong>3 Angaben</strong> reichen, damit beim Zeichnen eines Dreiecks alle in der Klasse exakt dasselbe Ergebnis bekommen.
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 5 · Kongruenz, besondere Dreiecke &amp; Konstruktionen</span>
+        <span><strong>Zeitbedarf:</strong> ca. 20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du erklärst anschaulich, was <strong>kongruent</strong> (deckungsgleich, Zeichen <span class="math-expr">≅</span>) bedeutet.</li>
+          <li>Du kennst die <strong>4 Kongruenzsätze</strong> (<span class="math-expr">SSS</span>, <span class="math-expr">SWS</span>, <span class="math-expr">WSW</span>, <span class="math-expr">SsW</span>) und erkennst sofort, welcher passt.</li>
+          <li>Du prüfst mit der <strong>Dreiecksungleichung</strong> (<span class="math-expr">a + b &gt; c</span>), ob aus drei Strecken überhaupt ein Dreieck entstehen kann.</li>
+          <li>Du durchschaust die beiden großen Fallen: Warum <strong>WWW</strong> nicht reicht und warum bei <strong>SsW</strong> das große <strong>S</strong> entscheidend ist!</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> Winkelsumme im Dreieck (<span class="math-expr">α + β + γ = 180°</span>) aus <a href="k12-winkelsumme-dreieck-vieleck.html">K12 · Winkelsumme</a>.
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – entdecke zuerst die 4 Kongruenzsätze und decke die Merkkarten auf!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Bild</a>
+        <a href="#erklaerung">2. Die 4 Kongruenzsätze</a>
+        <a href="#falle">3. Typische Fallen</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? Wie Plätzchen aus derselben Form!</h2>
+      </div>
+      <p>
+        Stell dir vor, du stichst auf dem Backblech dreieckige Plätzchen mit <strong>derselben Ausstechform</strong> aus.
+        Ein Plätzchen liegt gerade, das zweite ist gedreht und das dritte hast du vielleicht umgedreht (gespiegelt).
+        Wenn du sie vorsichtig aufeinanderlegst, decken sie sich <strong>zu 100 %</strong> – kein einziger Millimeter steht über!
+      </p>
+      <p>
+        In der Geometrie sagen wir dazu: Die Dreiecke sind <strong>kongruent</strong> (deckungsgleich). Als kurzes Mathe-Zeichen schreiben wir <span class="math-expr">△ABC ≅ △DEF</span>.
+        Für ein Dreieck musst du übrigens gar nicht alle 6 Größen (3 Seiten und 3 Winkel) kennen – oft reichen <strong>3 geschickt gewählte Angaben</strong>!
+      </p>
+
+      <div class="math-display">
+        Kongruent (≅) = exakt deckungsgleich
+        <small>Alle entsprechenden Seiten sind gleich lang und alle entsprechenden Winkel gleich groß – Drehen oder Spiegeln ist erlaubt!</small>
+      </div>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k17-kongruenzsaetze.svg" alt="Übersicht der vier Kongruenzsätze SSS, SWS, WSW und SsW mit farbig markierten gegebenen Seiten und Winkeln.">
+        <figcaption>
+          <strong>Die 4 Baupläne für eindeutige Dreiecke:</strong> Wenn zwei Dreiecke in den farbig markierten Stücken übereinstimmen,
+          passen sie exakt aufeinander – egal, wie du sie drehst oder wendest!
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Aha-Erklärung: Die 4 Kongruenzsätze &amp; die Dreiecksungleichung</h2>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">Schritt 1</span>
+          <h3>S = Seite, W = Winkel</h3>
+          <p>
+            Die Buchstaben verraten dir sofort die Reihenfolge rund ums Dreieck:
+            <strong>S</strong> steht für eine gegebene <strong>Seite</strong>, <strong>W</strong> für einen gegebenen <strong>Winkel</strong>.
+            Schau immer auf eine kleine <strong>Planfigur</strong>!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 2</span>
+          <h3>Genau 4 Sätze sind eindeutig</h3>
+          <p>
+            Eindeutige Dreiecke liefern genau <span class="math-expr">SSS</span>, <span class="math-expr">SWS</span>, <span class="math-expr">WSW</span> (auch <span class="math-expr">SWW</span> über die 180°-Winkelsumme!)
+            und <span class="math-expr">SsW</span>.
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 3</span>
+          <h3>Check: Dreiecksungleichung</h3>
+          <p>
+            Drei Strecken bilden nur dann ein Dreieck, wenn je <strong>zwei Seiten zusammen echt länger</strong> sind als die dritte:
+            <span class="math-expr">a + b &gt; c</span>. Kurztest: Die beiden kürzeren Seiten zusammen müssen länger sein als die längste!
+          </p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="bomhard-table">
+          <thead>
+            <tr>
+              <th>Kongruenzsatz</th>
+              <th>Was ist gegeben?</th>
+              <th>Wichtige Bedingung</th>
+              <th>So startest du die Konstruktion</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>SSS</strong></td>
+              <td>Alle 3 Seiten (<span class="math-expr">a, b, c</span>)</td>
+              <td><strong>Dreiecksungleichung:</strong> Summe der 2 kürzeren Seiten &gt; längste Seite</td>
+              <td>Eine Seite zeichnen, dann mit dem Zirkel 2 Kreisbögen um die Endpunkte schlagen.</td>
+            </tr>
+            <tr>
+              <td><strong>SWS</strong></td>
+              <td>2 Seiten &amp; der <strong>eingeschlossene</strong> Winkel (z. B. <span class="math-expr">a, b, γ</span>)</td>
+              <td>Der Winkel liegt genau <em>zwischen</em> den beiden gegebenen Seiten.</td>
+              <td>Erste Seite zeichnen, Winkel antragen, zweite Seite auf dem Schenkel abmessen.</td>
+            </tr>
+            <tr>
+              <td><strong>WSW</strong> (und SWW)</td>
+              <td>1 Seite &amp; die <strong>2 anliegenden</strong> Winkel (z. B. <span class="math-expr">c, α, β</span>)</td>
+              <td>Die beiden Winkel zusammen müssen kleiner als <span class="math-expr">180°</span> sein. Bei SWW erst den 3. Winkel über <span class="math-expr">180°</span> ausrechnen!</td>
+              <td>Seite zeichnen, links und rechts die Winkel antragen – der Schnittpunkt ist die 3. Ecke.</td>
+            </tr>
+            <tr>
+              <td><strong>SsW</strong></td>
+              <td>2 Seiten &amp; der Winkel <strong>gegenüber der längeren</strong> Seite (z. B. <span class="math-expr">a = 7 cm, b = 4 cm, α = 50°</span>)</td>
+              <td><strong>Großes S = längere Seite!</strong> Der Winkel MUSS der längeren der beiden Seiten gegenüberliegen.</td>
+              <td>Kürzere Seite <em>s</em> zeichnen, Winkel <em>W</em> antragen, dann Zirkelbogen mit Radius <em>S</em> schlagen.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Die 4 Kongruenzsätze als Merkkarten – kurz selbst testen</h3>
+      <div class="term-controls">
+        <span>Überlege erst im Kopf und klicke dann zum Aufdecken:</span>
+        <div class="btn-row" style="margin-top:0;">
+          <button type="button" class="btn btn--secondary btn--sm" data-term-reveal-all>Alle aufdecken</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-term-hide-all>Alle verdecken</button>
+        </div>
+      </div>
+      <div class="term-grid">
+        <button type="button" class="term-card" data-term-card data-answer="Seite – Seite – Seite: Zwei Dreiecke sind kongruent, wenn alle drei Seiten paarweise gleich lang sind (Voraussetzung: Dreiecksungleichung a + b > c!).">
+          <span class="term-card__tag">Kongruenzsatz 1</span>
+          <span class="term-card__front">SSS</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Seite – Winkel – Seite: Zwei Seiten und der genau dazwischen liegende (eingeschlossene) Winkel sind gleich – z. B. b, c und α oder a, b und γ.">
+          <span class="term-card__tag">Kongruenzsatz 2</span>
+          <span class="term-card__front">SWS</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Winkel – Seite – Winkel: Eine Seite und die beiden anliegenden Winkel sind gleich (Summe < 180°). Tipp: Auch SWW funktioniert, weil du den 3. Winkel mit 180° berechnen kannst!">
+          <span class="term-card__tag">Kongruenzsatz 3</span>
+          <span class="term-card__front">WSW</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Seite (lang) – Seite (kurz) – Winkel: Zwei Seiten und der Winkel gegenüber der LÄNGEREN Seite (großes S!) sind gleich. Beispiel: a = 8 cm, b = 5 cm, α = 60° (α liegt gegenüber der längeren Seite a!).">
+          <span class="term-card__tag">Kongruenzsatz 4</span>
+          <span class="term-card__front">SsW</span>
+          <span class="term-card__back"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – 2 typische Fallen!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">Falle 1: WWW ist KEIN Kongruenzsatz!</span>
+        <p>
+          Wenn du nur die drei Winkel kennst (z. B. <span class="math-expr">60°, 60°, 60°</span>), kannst du ein winziges Mini-Dreieck oder ein riesiges Verkehrsschild zeichnen!
+          Beide haben exakt dieselben Winkel, sind aber <strong>unterschiedlich groß</strong> (sie sind nur <em>ähnlich</em>, nicht kongruent). Du brauchst immer <strong>mindestens eine Seitenlänge</strong>!
+        </p>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">Falle 2: Bei SsW auf das große S achten!</span>
+        <p>
+          Liegt der gegebene Winkel der <strong>kürzeren</strong> Seite gegenüber (sSW), schneidet der Zirkelbogen den freien Schenkel oft an <strong>zwei Stellen</strong>!
+          Dann gibt es <strong>zwei verschiedene Dreiecke</strong> – die Aufgabe ist also nicht eindeutig. Prüfe deshalb immer: <em>„Liegt der Winkel wirklich gegenüber der längeren Seite?“</em>
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Kongruenz &amp; Dreiecksungleichung verstehen</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. Zwei Plätzchen aus derselben Ausstechform liegen auf dem Blech – eines ist um 90° gedreht. Sind sie kongruent?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-correct="true" data-ok="Genau! Kongruent heißt deckungsgleich – Drehen, Verschieben oder Spiegeln ändert daran nichts.">Ja, sie sind exakt deckungsgleich (kongruent).</button>
+            <button type="button" class="mc-option" data-hint="Denk an die Plätzchen: Wenn du eines in der Hand drehst, passt es trotzdem exakt aufs andere!">Nein, nur wenn sie genau gleich herum liegen.</button>
+            <button type="button" class="mc-option" data-hint="Kongruenz gilt für alle geometrischen Figuren, nicht nur für Quadrate.">Kongruenz gibt es nur bei Quadraten.</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Reichen die drei Winkel α = 50°, β = 60° und γ = 70° (WWW), um ein Dreieck eindeutig zu konstruieren?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="50° + 60° + 70° = 180° stimmt zwar, aber wie lang sollen die Seiten sein?">Ja, denn die Winkelsumme ergibt genau 180°.</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Stark durchschaut! Ohne mindestens eine Seitenlänge kann man das Dreieck beliebig groß oder klein zeichnen.">Nein, es gibt unendlich viele verschieden große Dreiecke mit diesen Winkeln.</button>
+            <button type="button" class="mc-option" data-hint="Auch mit dem Geodreieck weiß man bei WWW nicht, wie lang die Seiten werden sollen.">Ja, wenn man ein Geodreieck benutzt.</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Ein Dreieck soll die Seiten a = 3 cm, b = 4 cm und c = 8 cm haben. Lässt sich das zeichnen?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Prüfe die Dreiecksungleichung: Wie lang sind die beiden kurzen Seiten a + b zusammen?">Ja, nach dem Kongruenzsatz SSS.</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Volltreffer! 3 cm + 4 cm = 7 cm ist kürzer als 8 cm – die beiden kurzen Seiten erreichen sich gar nicht!">Nein, denn 3 cm + 4 cm = 7 cm ist kleiner als 8 cm (Dreiecksungleichung verletzt).</button>
+            <button type="button" class="mc-option" data-hint="Wenn eine Seite 8 cm lang ist und die anderen beiden zusammen nur 7 cm schaffen, bleibt immer eine Lücke!">Nur wenn der Winkel γ genau 90° ist.</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Welcher Kongruenzsatz passt?</h3>
+        <p style="margin-top:0;">Tipp: Mach dir kurz im Kopf (oder auf Schmierpapier) eine kleine Planfigur: Seite a liegt gegenüber von α, b gegenüber von β, c gegenüber von γ!</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k17-q1">a) &nbsp;<strong>a = 5 cm, b = 6 cm, c = 7 cm</strong></label>
+            <select id="k17-q1" class="math-select" data-mode="expr" data-answer="sss" data-hint="Es sind alle drei Seiten gegeben und 5 + 6 = 11 > 7 stimmt!">
+              <option value="">– bitte wählen –</option>
+              <option value="sss">SSS</option>
+              <option value="sws">SWS</option>
+              <option value="wsw">WSW</option>
+              <option value="ssw">SsW</option>
+              <option value="nein">Nicht eindeutig / unmöglich</option>
+            </select>
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k17-q2">b) &nbsp;<strong>b = 6 cm, c = 8 cm, α = 55°</strong></label>
+            <select id="k17-q2" class="math-select" data-mode="expr" data-answer="sws" data-hint="Zwischen den Seiten b und c liegt genau der Winkel α!">
+              <option value="">– bitte wählen –</option>
+              <option value="sss">SSS</option>
+              <option value="sws">SWS</option>
+              <option value="wsw">WSW</option>
+              <option value="ssw">SsW</option>
+              <option value="nein">Nicht eindeutig / unmöglich</option>
+            </select>
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k17-q3">c) &nbsp;<strong>c = 7 cm, α = 40°, β = 65°</strong></label>
+            <select id="k17-q3" class="math-select" data-mode="expr" data-answer="wsw" data-hint="Die Winkel α und β liegen beide direkt an der Seite c an (und 40° + 65° < 180°).">
+              <option value="">– bitte wählen –</option>
+              <option value="sss">SSS</option>
+              <option value="sws">SWS</option>
+              <option value="wsw">WSW</option>
+              <option value="ssw">SsW</option>
+              <option value="nein">Nicht eindeutig / unmöglich</option>
+            </select>
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k17-q4">d) &nbsp;<strong>a = 8 cm, b = 5 cm, α = 70°</strong></label>
+            <select id="k17-q4" class="math-select" data-mode="expr" data-answer="ssw" data-hint="Zwei Seiten und ein Gegenwinkel: α liegt gegenüber von a = 8 cm, und a ist länger als b = 5 cm!">
+              <option value="">– bitte wählen –</option>
+              <option value="sss">SSS</option>
+              <option value="sws">SWS</option>
+              <option value="wsw">WSW</option>
+              <option value="ssw">SsW</option>
+              <option value="nein">Nicht eindeutig / unmöglich</option>
+            </select>
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k17-q5">e) &nbsp;<strong>α = 45°, β = 65°, γ = 70°</strong></label>
+            <select id="k17-q5" class="math-select" data-mode="expr" data-answer="nein" data-hint="Hier sind nur 3 Winkel (WWW) gegeben – keine einzige Seitenlänge!">
+              <option value="">– bitte wählen –</option>
+              <option value="sss">SSS</option>
+              <option value="sws">SWS</option>
+              <option value="wsw">WSW</option>
+              <option value="ssw">SsW</option>
+              <option value="nein">Nicht eindeutig / unmöglich</option>
+            </select>
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Ergebnisse prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Knifflige Prüf-Aufgaben für Profis</h3>
+        <p style="margin-top:0;">Kombiniere dein Wissen aus Winkelsumme, Dreiecksungleichung und der SsW-Regel!</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k17-p1">1. Gegeben: <strong>c = 6 cm, α = 35°, γ = 80°</strong> (SWW). Berechne den fehlenden Winkel <strong>β</strong> (in °), damit du WSW anwenden kannst:</label>
+            <input id="k17-p1" class="math-input" type="text" placeholder="z. B. 65°" data-mode="number" data-answer="65" data-hint="Die Winkelsumme im Dreieck ist 180°: Rechne 180° - 35° - 80°.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k17-p2">2. Ein Dreieck hat <strong>a = 5 cm</strong> und <strong>b = 9 cm</strong>. Welche <strong>kleinste ganze Zahl</strong> (in cm) muss die Seite c mindestens haben?</label>
+            <input id="k17-p2" class="math-input" type="text" placeholder="in cm" data-mode="number" data-answer="5" data-hint="Es muss 5 + c > 9 gelten. Bei c = 4 wäre 5 + 4 = 9 (nicht größer!). Was ist die nächste ganze Zahl?">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k17-p3">3. Und welche <strong>größte ganze Zahl</strong> (in cm) darf die Seite c bei <strong>a = 5 cm</strong> und <strong>b = 9 cm</strong> höchstens haben?</label>
+            <input id="k17-p3" class="math-input" type="text" placeholder="in cm" data-mode="number" data-answer="13" data-hint="Es muss c < 5 + 9 = 14 gelten. Welche ganze Zahl liegt direkt unter 14?">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k17-p4">4. Gegeben: <strong>a = 4 cm, c = 7 cm, α = 30°</strong>. Ist das Dreieck nach SsW eindeutig konstruierbar?</label>
+            <select id="k17-p4" class="math-select" data-mode="expr" data-answer="nein" data-hint="Prüfe: α liegt gegenüber von a = 4 cm. Ist a die längere der beiden Seiten a und c?">
+              <option value="">– bitte wählen –</option>
+              <option value="ja">Ja, eindeutig nach SsW</option>
+              <option value="nein">Nein, α liegt gegenüber der kürzeren Seite</option>
+            </select>
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Profi-Check prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> Zu Aufgabe 2 &amp; 3: Die dritte Seite c muss <strong>größer als die Differenz</strong> (<span class="math-expr">9 - 5 = 4</span>) und <strong>kleiner als die Summe</strong> (<span class="math-expr">9 + 5 = 14</span>) sein!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> Zu Aufgabe 4: Vergleiche die beiden Seiten <span class="math-expr">a = 4 cm</span> und <span class="math-expr">c = 7 cm</span>. Der Winkel <span class="math-expr">α</span> liegt immer gegenüber von <span class="math-expr">a</span> – also der <em>kürzeren</em> Seite!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) <span class="math-expr">β = 180° - 35° - 80° = 65°</span> · 2) <span class="math-expr">4 &lt; c &lt; 14</span> → kleinste ganze Zahl: <strong>5 cm</strong> · 3) größte ganze Zahl: <strong>13 cm</strong> · 4) <strong>Nein</strong> (sSW statt SsW, weil <span class="math-expr">a = 4 cm &lt; c = 7 cm</span>).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>Kongruent (<span class="math-expr">≅</span>):</strong> Zwei Figuren sind exakt deckungsgleich (wie Plätzchen aus derselben Ausstechform).</li>
+          <li><strong>Die 4 Kongruenzsätze:</strong> <strong>SSS</strong> (3 Seiten), <strong>SWS</strong> (2 Seiten + eingeschlossener Winkel), <strong>WSW</strong> (1 Seite + 2 anliegende Winkel; auch SWW über 180°), <strong>SsW</strong> (2 Seiten + Winkel gegenüber der <em>längeren</em> Seite).</li>
+          <li><strong>Dreiecksungleichung:</strong> Je zwei Seiten zusammen müssen echt länger sein als die dritte (<span class="math-expr">a + b &gt; c</span>).</li>
+          <li><strong>Achtung Falle:</strong> <strong>WWW</strong> reicht nie, und bei <strong>SsW</strong> immer erst prüfen, welche Seite länger ist!</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt bei den 4 Kongruenzsätzen?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Ich erkenne SSS, SWS, WSW, SsW sicher und prüfe die Dreiecksungleichung.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Die meisten Sätze sind klar, bei SsW und der Planfigur schaue ich noch genau hin.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Ich möchte das Zuordnen der Kongruenzsätze noch einmal zusammen üben.</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="k16-median-boxplots.html">← Zurück zu K16 · Median &amp; Boxplots</a>
+        <a class="btn btn--primary" href="k18-besondere-dreiecke-kehrsatz.html">Weiter zu K18 · Besondere Dreiecke &amp; Kehrsatz →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K2 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 1.1): Termwerte berechnen, Wertetabellen ausfüllen, Potenzen und die Falle (-3)² vs. -3².">
+  <title>K2 · Termwerte, Wertetabellen &amp; Potenzen – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k02">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="k01-variablen-terme.html">Modul K1</a>
+        <a href="k03-termstruktur-bauplan.html">Nächstes Modul: K3</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 1.1 · Terme mit Variablen</span>
+        <span>/</span>
+        <strong>K2 · Termwerte, Wertetabellen &amp; Potenzen</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K2 · LehrplanPLUS Mathematik 7 (M7 1.1)</p>
+      <h1>Termwerte, Wertetabellen &amp; Potenzen</h1>
+      <p class="lead">
+        Wenn du Zahlen in einen Term einsetzt, entstehen kleine Zahlen-Muster – besonders übersichtlich in einer <strong>Wertetabelle</strong>!
+        Hier lernst du außerdem, wie <strong>Potenzen</strong> funktionieren und wie du die berühmteste Vorzeichen-Falle der 7. Klasse souverän austrickst.
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 1.1 · Aufstellen und Interpretieren von Termen</span>
+        <span><strong>Zeitbedarf:</strong> ca. 20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du berechnest <strong>Termwerte</strong> auch für negative Zahlen sauber (mit der Schutzklammer!).</li>
+          <li>Du füllst eine <strong>Wertetabelle</strong> systematisch aus und kennst die Idee einer Tabellenkalkulation.</li>
+          <li>Du erklärst <strong>Basis</strong>, <strong>Exponent</strong> und Sonderfälle wie <span class="math-expr">a⁰ = 1</span>.</li>
+          <li>Du unterscheidest blitzschnell zwischen <span class="math-expr">-3² = -9</span> und <span class="math-expr">(-3)² = +9</span>!</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> Falls Vorzeichen oder KlaPoPuStri kurz wackeln, schau bei <a href="../basis/b01-negative-zahlen.html">B1 · Negative Zahlen</a> oder <a href="../basis/b03-rechenregeln-klapopustri.html">B3 · KlaPoPuStri</a> vorbei.
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – schau dir zuerst Wertetabellen, Potenzen und die 4 Merkkarten an!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Bild</a>
+        <a href="#erklaerung">2. Aha-Erklärung &amp; Karten</a>
+        <a href="#falle">3. Typische Falle</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? Term-Maschine am Fließband</h2>
+      </div>
+      <p>
+        In Modul K1 hast du die Variable <span class="math-expr">x</span> als Überraschungsbox kennengelernt.
+        Jetzt wollen wir nicht nur <em>eine</em> Zahl ausprobieren, sondern gleich mehrere hintereinander – wie bei einer kleinen
+        <strong>Zahlen-Maschine</strong>! Wenn wir alle Eingaben und Ergebnisse ordentlich untereinander oder nebeneinander sammeln,
+        entsteht eine <strong>Wertetabelle</strong>.
+      </p>
+      <p>
+        Und wenn eine Zahl mehrmals mit sich selbst malgenommen wird (wie <span class="math-expr">x · x</span>), kürzen Mathematiker das als
+        <strong>Potenz</strong> <span class="math-expr">x²</span> ab. So wird aus langen Mal-Ketten ein super kompakter Term wie <span class="math-expr">T(x) = 2x² - 1</span>.
+      </p>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k02-termwerte-potenzen.jpg" alt="Ein aufgeschlagenes Matheheft mit einer übersichtlichen Wertetabelle und bunten Quadrat-Bausteinen für Potenzen.">
+        <figcaption>
+          <strong>Dein inneres Bild:</strong> Eine <strong>Wertetabelle</strong> zeigt wie ein kleines Logbuch, welche Zahl in den Term
+          hineingeht (<span class="math-expr">x</span>) und welcher <strong>Termwert</strong> (<span class="math-expr">T(x)</span>) wieder herauskommt!
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG & MERKKARTEN -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Aha-Erklärung: Wertetabellen &amp; Potenzen verstehen</h2>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">Schritt 1</span>
+          <h3>Termwert mit Schutzklammer</h3>
+          <p>
+            Setzt du für <span class="math-expr">x</span> eine Zahl ein, schreibst du z. B. <span class="math-expr">T(3)</span> für „Termwert an der Stelle 3“.
+            <strong>Wichtigster Profi-Trick:</strong> Setze negative Zahlen beim Einsetzen immer in eine <strong>Schutzklammer</strong>!
+            Aus <span class="math-expr">2x² - 1</span> wird für <span class="math-expr">x = -2</span> also <span class="math-expr">2 · (-2)² - 1 = 2 · 4 - 1 = 7</span>.
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 2</span>
+          <h3>Potenz: Basis &amp; Exponent</h3>
+          <p>
+            Bei <span class="math-expr">3⁴ = 3 · 3 · 3 · 3 = 81</span> heißt die untere Zahl <strong>Basis (3)</strong>
+            und die kleine Zahl oben <strong>Exponent (4)</strong>. Der Exponent zählt, wie oft die Basis als Faktor dasteht.
+            <strong>Merke:</strong> <span class="math-expr">a¹ = a</span> und für jede Zahl außer 0 gilt <strong><span class="math-expr">a⁰ = 1</span></strong> (z. B. <span class="math-expr">7⁰ = 1</span>)!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 3</span>
+          <h3>Wertetabelle systematisch</h3>
+          <p>
+            In einer <strong>Wertetabelle</strong> setzt du der Reihe nach mehrere x-Werte ein (oft von <span class="math-expr">-2</span> bis <span class="math-expr">+3</span>).
+            So entdeckst du sofort Muster: Bei <span class="math-expr">2x² - 1</span> kommen z. B. für <span class="math-expr">-2</span> und <span class="math-expr">+2</span> genau dieselben Werte heraus!
+          </p>
+        </div>
+      </div>
+
+      <h3>Beispiel-Wertetabelle für T(x) = 2x² - 1</h3>
+      <div class="table-wrap">
+        <table class="bomhard-table">
+          <thead>
+            <tr>
+              <th>Eingabe x</th>
+              <th>-2</th>
+              <th>-1</th>
+              <th>0</th>
+              <th>1</th>
+              <th>2</th>
+              <th>3</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Rechnung</strong></td>
+              <td>2·(-2)²-1</td>
+              <td>2·(-1)²-1</td>
+              <td>2·0²-1</td>
+              <td>2·1²-1</td>
+              <td>2·2²-1</td>
+              <td>2·3²-1</td>
+            </tr>
+            <tr>
+              <td><strong>Termwert T(x)</strong></td>
+              <td><strong>7</strong></td>
+              <td><strong>1</strong></td>
+              <td><strong>-1</strong></td>
+              <td><strong>1</strong></td>
+              <td><strong>7</strong></td>
+              <td><strong>17</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout--motivate">
+        <span class="callout__title">Digital-Tipp aus dem LehrplanPLUS: Tabellenkalkulation (Excel / Calc)</span>
+        <p>
+          Wenn eine Wertetabelle 20 oder 50 Zeilen lang ist, rechnet dir ein Tabellenprogramm wie <strong>Excel</strong> oder <strong>LibreOffice Calc</strong>
+          alle Werte in einer Sekunde aus! Steht dein erster x-Wert in Zelle <span class="math-expr">A2</span>, tippst du daneben in <span class="math-expr">B2</span>
+          einfach die Formel <span class="math-expr">=2*A2^2-1</span> ein (das Dach <span class="math-expr">^</span> steht für „hoch“) und ziehst die Ecke nach unten. Fertig!
+        </p>
+      </div>
+
+      <h3>4 Fachbegriffe – kurz testen durch Anklicken</h3>
+      <div class="term-controls">
+        <span>Klicke auf eine Karte, um die Erklärung aufzudecken:</span>
+        <div class="btn-row" style="margin-top:0;">
+          <button type="button" class="btn btn--secondary btn--sm" data-term-reveal-all>Alle aufdecken</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-term-hide-all>Alle verdecken</button>
+        </div>
+      </div>
+      <div class="term-grid">
+        <button type="button" class="term-card" data-term-card data-answer="Die Grundzahl unten in einer Potenz – also die Zahl, die immer wieder mit sich selbst malgenommen wird. Bei 5³ ist 5 die Basis.">
+          <span class="term-card__tag">Potenz-Begriff</span>
+          <span class="term-card__front">Basis (Grundzahl)</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Die kleine Hochzahl rechts oben – sie zählt, wie oft die Basis als Faktor vorkommt. Bei 5³ ist 3 der Exponent (5 · 5 · 5 = 125).">
+          <span class="term-card__tag">Potenz-Begriff</span>
+          <span class="term-card__front">Exponent (Hochzahl)</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Eine wichtige Festlegung für ganzzahlige Exponenten: Jede Zahl (außer 0) hoch 0 ergibt immer 1! Beispiele: 7⁰ = 1 und (-4)⁰ = 1.">
+          <span class="term-card__tag">Sonderregel</span>
+          <span class="term-card__front">Potenz hoch Null (a⁰ = 1)</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Eine geordnete Tabelle, die zu verschiedenen eingesetzten x-Werten (z. B. -2, -1, 0, 1, 2) die zugehörigen Termwerte T(x) übersichtlich sammelt.">
+          <span class="term-card__tag">Werkzeug</span>
+          <span class="term-card__front">Wertetabelle</span>
+          <span class="term-card__back"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – Die berühmteste Falle der 7. Klasse!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">-3² = -9 &nbsp;aber&nbsp; (-3)² = +9 !</span>
+        <p>
+          Diese beiden Ausdrücke sehen fast gleich aus – haben aber <strong>verschiedene Ergebnisse</strong>! Warum?
+          Denk an <strong>KlaPoPuStri</strong>: Eine Potenz bindet immer nur an das, was <strong>direkt links darunter</strong> steht!
+        </p>
+        <p>
+          • <strong>Mit Klammer <span class="math-expr">(-3)²</span>:</strong> Die Hochzahl 2 schnappt sich die gesamte Klammer inklusive Minus:
+          <span class="math-expr">(-3) · (-3) = +9</span> (Minus mal Minus gibt Plus!).<br>
+          • <strong>Ohne Klammer <span class="math-expr">-3²</span>:</strong> Die Hochzahl 2 gehört <em>nur zur 3</em> – das Minus wartet draußen davor:
+          <span class="math-expr">-(3 · 3) = -9</span>!
+        </p>
+        <p>
+          <strong>Dein Schutzschild beim Einsetzen:</strong> Wenn du <span class="math-expr">x = -3</span> in den Term <span class="math-expr">x²</span> einsetzt,
+          machst du immer eine Schutzklammer drum herum: <span class="math-expr">(-3)² = +9</span>!
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+      <p>Teste jetzt dein Wissen zu Potenzen, Schutzklammern und Wertetabellen – ganz in Ruhe und mit hilfreichen Tipps!</p>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Potenzen &amp; Fallen-Check</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. Was bedeutet die Potenz 2⁴?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-correct="true" data-ok="Volltreffer! Basis 2 wird genau 4-mal mit sich selbst malgenommen: 2 · 2 · 2 · 2 = 16.">2 · 2 · 2 · 2 = 16</button>
+            <button type="button" class="mc-option" data-hint="Achtung Falle! Hoch 4 heißt NICHT ‚mal 4‘, sondern viermal die Basis 2 miteinander malnehmen!">2 · 4 = 8</button>
+            <button type="button" class="mc-option" data-hint="Das Ergebnis 16 stimmt hier nur zufällig – unten steht die Basis 2, oben der Exponent 4!">4 · 4 = 16</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Welches Ergebnis hat -3² (OHNE Klammer)?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Vorsicht Falle! +9 kommt nur MIT Klammer heraus: (-3)² = (-3) · (-3) = +9.">+9</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Stark! Ohne Klammer gilt die Hochzahl 2 nur für die 3: -(3 · 3) = -9.">-9</button>
+            <button type="button" class="mc-option" data-hint="3² bedeutet 3 · 3 = 9, nicht 3 · 2 = 6!">-6</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Welchen Wert hat 5⁰?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="5 · 0 ist 0 – aber 5⁰ (hoch 0) ist nach der Potenz-Sonderregel immer 1!">0</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Super gemerkt! Jede Zahl (außer 0) hoch 0 ergibt immer 1.">1</button>
+            <button type="button" class="mc-option" data-hint="5 wäre das Ergebnis von 5¹, nicht von 5⁰.">5</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Potenzen &amp; Termwerte selbst ausrechnen</h3>
+        <p style="margin-top:0;">Achte bei c), d) und e) ganz genau auf Klammern und Vorzeichen!</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k2-q1">a) &nbsp;<strong>4² =</strong></label>
+            <input id="k2-q1" class="math-input" type="text" placeholder="Ergebnis" data-mode="number" data-answer="16" data-hint="4² bedeutet 4 · 4!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k2-q2">b) &nbsp;<strong>2³ =</strong></label>
+            <input id="k2-q2" class="math-input" type="text" placeholder="Ergebnis" data-mode="number" data-answer="8" data-hint="2³ = 2 · 2 · 2 (nicht 2 · 3!).">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k2-q3">c) &nbsp;<strong>(-5)² =</strong></label>
+            <input id="k2-q3" class="math-input" type="text" placeholder="Ergebnis" data-mode="number" data-answer="25" data-hint="Mit Klammer: (-5) · (-5). Minus mal Minus ergibt Plus!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k2-q4">d) &nbsp;<strong>-5² =</strong></label>
+            <input id="k2-q4" class="math-input" type="text" placeholder="Ergebnis" data-mode="number" data-answer="-25" data-hint="Ohne Klammer: Das Minus wartet davor → -(5 · 5) = -25!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k2-q5">e) &nbsp;<strong>(-2)³ =</strong></label>
+            <input id="k2-q5" class="math-input" type="text" placeholder="Ergebnis" data-mode="number" data-answer="-8" data-hint="(-2) · (-2) = +4, und dann (+4) · (-2) = -8! Bei ungeradem Exponent bleibt Minus stehen.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k2-q6">f) &nbsp;Termwert von <strong>T(x) = 3x - 4</strong> für <strong>x = -2</strong>: &nbsp;<strong>T(-2) =</strong></label>
+            <input id="k2-q6" class="math-input" type="text" placeholder="Ergebnis" data-mode="number" data-answer="-10" data-hint="Setze mit Klammer ein: 3 · (-2) - 4 = -6 - 4 = -10!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Antworten prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Deine eigene Wertetabelle für T(x) = x² - 3</h3>
+        <p>
+          Berechne drei Werte für die Wertetabelle des Terms <span class="math-expr">T(x) = x² - 3</span> –
+          und knacke zum Schluss noch den Profi-Bonus mit <span class="math-expr">a⁰</span>!
+        </p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k2-p1">1. Für x = -2: &nbsp;<strong>T(-2) = (-2)² - 3 =</strong></label>
+            <input id="k2-p1" class="math-input" type="text" placeholder="Termwert" data-mode="number" data-answer="1" data-hint="Erst (-2)² = +4 ausrechnen, danach 4 - 3!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k2-p2">2. Für x = 0: &nbsp;<strong>T(0) = 0² - 3 =</strong></label>
+            <input id="k2-p2" class="math-input" type="text" placeholder="Termwert" data-mode="number" data-answer="-3" data-hint="0² = 0, und 0 - 3 = -3!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k2-p3">3. Für x = 4: &nbsp;<strong>T(4) = 4² - 3 =</strong></label>
+            <input id="k2-p3" class="math-input" type="text" placeholder="Termwert" data-mode="number" data-answer="13" data-hint="4² = 16, danach 16 - 3!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k2-p4">4. Profi-Bonus: Für <strong>S(a) = 2 · a² + a⁰</strong> berechne <strong>S(-3) =</strong></label>
+            <input id="k2-p4" class="math-input" type="text" placeholder="Termwert" data-mode="number" data-answer="19" data-hint="Mit Schutzklammer: 2 · (-3)² + (-3)⁰ = 2 · 9 + 1 = 18 + 1!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Profi-Check prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> Bei <span class="math-expr">T(-2)</span> steckt die negative Zahl in der Schutzklammer: <span class="math-expr">(-2)² = (-2) · (-2) = +4</span>. Dann nur noch 3 abziehen!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> Beim Profi-Bonus ist <span class="math-expr">(-3)² = 9</span> und nach der Sonderregel ist <span class="math-expr">(-3)⁰ = 1</span>. Erst Punkt vor Strich: <span class="math-expr">2 · 9 = 18</span>, dann <span class="math-expr">+ 1</span>!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) T(-2) = 4 - 3 = <strong>1</strong> · 2) T(0) = 0 - 3 = <strong>-3</strong> · 3) T(4) = 16 - 3 = <strong>13</strong> · 4) S(-3) = 2 · 9 + 1 = <strong>19</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>Potenzen:</strong> Bei <span class="math-expr">aⁿ</span> ist <span class="math-expr">a</span> die <strong>Basis</strong> und <span class="math-expr">n</span> der <strong>Exponent</strong>. Sonderregeln: <span class="math-expr">a¹ = a</span> und <span class="math-expr">a⁰ = 1</span> (für <span class="math-expr">a ≠ 0</span>).</li>
+          <li><strong>Die Mega-Falle:</strong> <span class="math-expr">(-3)² = (-3) · (-3) = +9</span>, aber <span class="math-expr">-3² = -(3 · 3) = -9</span>!</li>
+          <li><strong>Schutzklammer-Regel:</strong> Negative Zahlen beim Einsetzen in einen Term <em>immer</em> in Klammern schreiben!</li>
+          <li><strong>Wertetabelle &amp; Tabellenkalkulation:</strong> Zeigt übersichtlich viele Termwerte auf einen Blick (in Excel/Calc z. B. <span class="math-expr">=2*A2^2-1</span>).</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt bei Termwerten, Wertetabellen &amp; Potenzen?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Ich berechne Termwerte und Wertetabellen sicher und durchschaue -3² vs. (-3)².</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Das Einsetzen klappt schon gut, bei Minuszeichen und Potenzen passe ich noch extra auf.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Bei Potenzen mit negativen Zahlen bin ich noch unsicher – schauen wir zusammen an!</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="k01-variablen-terme.html">← Zurück zu K1 · Variablen &amp; Terme</a>
+        <a class="btn btn--primary" href="k03-termstruktur-bauplan.html">Weiter zu K3 · Bauplan eines Terms →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

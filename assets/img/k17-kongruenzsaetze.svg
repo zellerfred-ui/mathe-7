@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Übersicht über die vier Kongruenzsätze SSS, SWS, WSW und SsW">
+
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FEF4EA"/>
+    </linearGradient>
+    <pattern id="softGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#EDE2D6" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgCream)"/>
+  <rect width="960" height="540" fill="url(#softGrid)" opacity="0.55"/>
+  <rect x="18" y="18" width="924" height="504" fill="none" stroke="#E5D6C5" stroke-width="2"/>
+
+
+  <text x="56" y="64" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#212121">Die 4 Kongruenzsätze: Wann gibt es genau EIN Dreieck?</text>
+  <line x1="56" y1="80" x2="730" y2="80" stroke="#1D8D9E" stroke-width="3"/>
+  <!-- 4 Kacheln 2x2 -->
+  <!-- SSS -->
+  <g transform="translate(56, 108)">
+    <rect width="410" height="184" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect width="410" height="38" fill="#1D8D9E"/>
+    <text x="16" y="25" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#FFFFFF">SSS · Alle 3 Seiten bekannt</text>
+    <polygon points="56,154 206,154 118,68" fill="#eef7f8" stroke="#1D8D9E" stroke-width="4"/>
+    <text x="132" y="172" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#156d7b">c</text>
+    <text x="72" y="108" font-family="Arial" font-size="15" font-weight="700" fill="#156d7b">b</text>
+    <text x="172" y="108" font-family="Arial" font-size="15" font-weight="700" fill="#156d7b">a</text>
+    <text x="230" y="105" font-family="Arial" font-size="15" font-weight="700" fill="#212121">Eindeutig, wenn</text>
+    <text x="230" y="128" font-family="Arial" font-size="14" fill="#454445">zwei Seiten zusammen</text>
+    <text x="230" y="148" font-family="Arial" font-size="14" fill="#454445">länger als die dritte sind!</text>
+  </g>
+  <!-- SWS -->
+  <g transform="translate(494, 108)">
+    <rect width="410" height="184" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect width="410" height="38" fill="#009FBC"/>
+    <text x="16" y="25" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#FFFFFF">SWS · 2 Seiten &amp; Winkel dazwischen</text>
+    <polygon points="56,154 206,154 118,68" fill="#FEF4EA" stroke="#CCCCCC" stroke-width="2.5"/>
+    <line x1="56" y1="154" x2="206" y2="154" stroke="#1D8D9E" stroke-width="4.5"/>
+    <line x1="56" y1="154" x2="118" y2="68" stroke="#1D8D9E" stroke-width="4.5"/>
+    <path d="M 96 154 A 40 40 0 0 0 80 121 L 56 154 Z" fill="#E3793F" fill-opacity="0.75"/>
+    <text x="230" y="105" font-family="Arial" font-size="15" font-weight="700" fill="#212121">Winkel liegt genau</text>
+    <text x="230" y="128" font-family="Arial" font-size="14" fill="#454445">zwischen den beiden</text>
+    <text x="230" y="148" font-family="Arial" font-size="14" fill="#454445">gegebenen Seiten.</text>
+  </g>
+  <!-- WSW -->
+  <g transform="translate(56, 312)">
+    <rect width="410" height="184" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect width="410" height="38" fill="#E3793F"/>
+    <text x="16" y="25" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#FFFFFF">WSW · 1 Seite &amp; 2 anliegende Winkel</text>
+    <polygon points="56,154 206,154 118,68" fill="#FEF4EA" stroke="#CCCCCC" stroke-width="2.5"/>
+    <line x1="56" y1="154" x2="206" y2="154" stroke="#1D8D9E" stroke-width="4.5"/>
+    <path d="M 96 154 A 40 40 0 0 0 80 121 L 56 154 Z" fill="#E3793F" fill-opacity="0.75"/>
+    <path d="M 178 126 A 40 40 0 0 0 166 154 L 206 154 Z" fill="#E3793F" fill-opacity="0.75"/>
+    <text x="230" y="105" font-family="Arial" font-size="15" font-weight="700" fill="#212121">Beide Winkel liegen</text>
+    <text x="230" y="128" font-family="Arial" font-size="14" fill="#454445">an der gegebenen Seite</text>
+    <text x="230" y="148" font-family="Arial" font-size="14" fill="#454445">(Summe &lt; 180°).</text>
+  </g>
+  <!-- SsW -->
+  <g transform="translate(494, 312)">
+    <rect width="410" height="184" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect width="410" height="38" fill="#BE8A6B"/>
+    <text x="16" y="25" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#FFFFFF">SsW · 2 Seiten &amp; Winkel geg. längerer Seite</text>
+    <polygon points="56,154 206,154 118,68" fill="#FEF4EA" stroke="#CCCCCC" stroke-width="2.5"/>
+    <line x1="56" y1="154" x2="206" y2="154" stroke="#1D8D9E" stroke-width="4.5"/>
+    <line x1="56" y1="154" x2="118" y2="68" stroke="#009FBC" stroke-width="3.5"/>
+    <path d="M 103 102 A 36 36 0 0 0 144 94 L 118 68 Z" fill="#E3793F" fill-opacity="0.75"/>
+    <text x="230" y="105" font-family="Arial" font-size="15" font-weight="700" fill="#212121">Großes S zuerst!</text>
+    <text x="230" y="128" font-family="Arial" font-size="14" fill="#454445">Der Winkel liegt der</text>
+    <text x="230" y="148" font-family="Arial" font-size="14" fill="#454445">LÄNGEREN Seite gegenüber.</text>
+  </g>
+
+</svg>

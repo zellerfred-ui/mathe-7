@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Etappen-Plan für den Schulaufgaben-Check im 1. Halbjahr">
+
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FEF4EA"/>
+    </linearGradient>
+    <pattern id="softGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#EDE2D6" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgCream)"/>
+  <rect width="960" height="540" fill="url(#softGrid)" opacity="0.55"/>
+  <rect x="18" y="18" width="924" height="504" fill="none" stroke="#E5D6C5" stroke-width="2"/>
+
+
+  <text x="56" y="64" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#212121">Schulaufgaben-Check 1. Halbjahr: Dein Etappen-Plan</text>
+  <line x1="56" y1="80" x2="730" y2="80" stroke="#1D8D9E" stroke-width="3"/>
+  <path d="M 110 380 Q 320 220 480 280 T 850 165" fill="none" stroke="#BE8A6B" stroke-width="6" stroke-dasharray="12 8"/>
+  <!-- Etappe 1 -->
+  <g transform="translate(56, 260)">
+    <rect width="240" height="185" fill="#FFFFFF" stroke="#1D8D9E" stroke-width="3"/>
+    <rect width="240" height="42" fill="#1D8D9E"/>
+    <text x="120" y="28" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">Etappe 1 · Terme</text>
+    <text x="20" y="78" font-family="Arial" font-size="15" fill="#212121">• Terme aufstellen</text>
+    <text x="20" y="108" font-family="Arial" font-size="15" fill="#212121">• Klammern &amp; Potenzen</text>
+    <text x="20" y="138" font-family="Arial" font-size="15" fill="#212121">• Binomische Formeln</text>
+    <text x="20" y="168" font-family="Arial" font-size="14" font-weight="700" fill="#156d7b">M7 1 · K1 bis K7</text>
+  </g>
+  <!-- Etappe 2 -->
+  <g transform="translate(360, 195)">
+    <rect width="240" height="185" fill="#FFFFFF" stroke="#009FBC" stroke-width="3"/>
+    <rect width="240" height="42" fill="#009FBC"/>
+    <text x="120" y="28" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">Etappe 2 · Symmetrie</text>
+    <text x="20" y="78" font-family="Arial" font-size="15" fill="#212121">• Achsen &amp; Punktspiegelung</text>
+    <text x="20" y="108" font-family="Arial" font-size="15" fill="#212121">• Zirkel-Konstruktionen</text>
+    <text x="20" y="138" font-family="Arial" font-size="15" fill="#212121">• Haus der Vierecke</text>
+    <text x="20" y="168" font-family="Arial" font-size="14" font-weight="700" fill="#00758b">M7 2.1 · K8 bis K10</text>
+  </g>
+  <!-- Etappe 3 -->
+  <g transform="translate(664, 130)">
+    <rect width="240" height="185" fill="#FFFFFF" stroke="#E3793F" stroke-width="3"/>
+    <rect width="240" height="42" fill="#E3793F"/>
+    <text x="120" y="28" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">Etappe 3 · Winkel</text>
+    <text x="20" y="78" font-family="Arial" font-size="15" fill="#212121">• X-, F- und Z-Winkel</text>
+    <text x="20" y="108" font-family="Arial" font-size="15" fill="#212121">• 180° im Dreieck</text>
+    <text x="20" y="138" font-family="Arial" font-size="15" fill="#212121">• Vieleck-Winkelsumme</text>
+    <text x="20" y="168" font-family="Arial" font-size="14" font-weight="700" fill="#c55f28">M7 2.2 · K11 &amp; K12</text>
+  </g>
+  <rect x="360" y="425" width="544" height="62" fill="#FEF4EA" stroke="#1b6e56" stroke-width="2"/>
+  <text x="632" y="463" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#1b6e56">Ruhig bleiben, Schritt für Schritt – du bist bereit!</text>
+
+</svg>

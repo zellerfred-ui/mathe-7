@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Haus der Vierecke nach Symmetrieeigenschaften">
+
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FEF4EA"/>
+    </linearGradient>
+    <pattern id="softGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#EDE2D6" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgCream)"/>
+  <rect width="960" height="540" fill="url(#softGrid)" opacity="0.55"/>
+  <rect x="18" y="18" width="924" height="504" fill="none" stroke="#E5D6C5" stroke-width="2"/>
+
+
+  <text x="56" y="62" font-family="Georgia, serif" font-style="italic" font-size="29" fill="#212121">Das Haus der Vierecke (geordnet nach Symmetrie)</text>
+  <line x1="56" y1="78" x2="670" y2="78" stroke="#1D8D9E" stroke-width="3"/>
+  <!-- Verbindungslinien -->
+  <g stroke="#BE8A6B" stroke-width="2.5">
+    <line x1="480" y1="158" x2="230" y2="215"/>
+    <line x1="480" y1="158" x2="730" y2="215"/>
+    <line x1="230" y1="288" x2="230" y2="342"/>
+    <line x1="230" y1="288" x2="480" y2="342"/>
+    <line x1="730" y1="288" x2="480" y2="342"/>
+    <line x1="730" y1="288" x2="730" y2="342"/>
+    <line x1="230" y1="418" x2="480" y2="452"/>
+    <line x1="480" y1="418" x2="480" y2="452"/>
+    <line x1="730" y1="418" x2="480" y2="452"/>
+  </g>
+  <!-- Dach: Quadrat -->
+  <g transform="translate(365, 92)">
+    <rect width="230" height="70" fill="#1D8D9E"/>
+    <rect x="18" y="13" width="44" height="44" fill="#FEF4EA" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="78" y="34" font-family="Georgia, serif" font-style="italic" font-size="21" fill="#FFFFFF">Quadrat</text>
+    <text x="78" y="55" font-family="Arial" font-size="13" fill="#e4f8fc">4 Achsen + punktsymm.</text>
+  </g>
+  <!-- 2. Etage: Rechteck & Raute -->
+  <g transform="translate(110, 215)">
+    <rect width="240" height="72" fill="#FFFFFF" stroke="#1D8D9E" stroke-width="2.5"/>
+    <rect x="14" y="18" width="52" height="34" fill="#eef7f8" stroke="#1D8D9E" stroke-width="2"/>
+    <text x="80" y="34" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#212121">Rechteck</text>
+    <text x="80" y="54" font-family="Arial" font-size="13" fill="#454445">2 Achsen · 4× 90°</text>
+  </g>
+  <g transform="translate(610, 215)">
+    <rect width="240" height="72" fill="#FFFFFF" stroke="#E3793F" stroke-width="2.5"/>
+    <polygon points="40,12 66,36 40,60 14,36" fill="#fdf3ed" stroke="#E3793F" stroke-width="2"/>
+    <text x="80" y="34" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#212121">Raute (Rhombus)</text>
+    <text x="80" y="54" font-family="Arial" font-size="13" fill="#454445">2 Achsen · 4 gleiche Seiten</text>
+  </g>
+  <!-- 3. Etage: Gleichschenkliges Trapez, Parallelogramm, Drachenviereck -->
+  <g transform="translate(75, 342)">
+    <rect width="270" height="72" fill="#FFFFFF" stroke="#009FBC" stroke-width="2"/>
+    <polygon points="24,18 58,18 70,54 12,54" fill="#eef7f8" stroke="#009FBC" stroke-width="2"/>
+    <text x="84" y="34" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#212121">Symm. Trapez</text>
+    <text x="84" y="54" font-family="Arial" font-size="13" fill="#454445">1 Mittelsenkr.-Achse</text>
+  </g>
+  <g transform="translate(362, 342)">
+    <rect width="236" height="72" fill="#FFFFFF" stroke="#BE8A6B" stroke-width="2"/>
+    <polygon points="24,18 68,18 56,54 12,54" fill="#FEF4EA" stroke="#946549" stroke-width="2"/>
+    <text x="78" y="34" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#212121">Parallelogramm</text>
+    <text x="78" y="54" font-family="Arial" font-size="13" fill="#454445">punktsymmetrisch</text>
+  </g>
+  <g transform="translate(615, 342)">
+    <rect width="270" height="72" fill="#FFFFFF" stroke="#E3793F" stroke-width="2"/>
+    <polygon points="40,12 62,30 40,60 18,30" fill="#fdf3ed" stroke="#E3793F" stroke-width="2"/>
+    <text x="78" y="34" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#212121">Drachenviereck</text>
+    <text x="78" y="54" font-family="Arial" font-size="13" fill="#454445">1 Diagonalen-Achse</text>
+  </g>
+  <!-- Fundament -->
+  <g transform="translate(270, 452)">
+    <rect width="420" height="52" fill="#FEF4EA" stroke="#BE8A6B" stroke-width="2"/>
+    <text x="210" y="32" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="#454445">Allgemeines Viereck (4 Ecken · Winkelsumme 360°)</text>
+  </g>
+
+</svg>

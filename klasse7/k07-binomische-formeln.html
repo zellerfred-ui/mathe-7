@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K7 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 1.2): Alle 3 binomischen Formeln anschaulich am Quadrat-Puzzle verstehen und als clevere Abkürzung nutzen.">
+  <title>K7 · Die 3 binomischen Formeln als Abkürzung – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k07">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="k06-ausklammern-summen-multiplizieren.html">Modul K6</a>
+        <a href="k08-achsen-punktsymmetrie.html">Modul K8</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 1.2 · Terme umformen</span>
+        <span>/</span>
+        <strong>K7 · Die 3 binomischen Formeln</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K7 · LehrplanPLUS Mathematik 7 (M7 1.2)</p>
+      <h1>Die 3 binomischen Formeln als Abkürzung</h1>
+      <p class="lead">
+        Die binomischen Formeln sind gar keine geheimnisvolle Magie – sondern einfach <strong>3 geniale Abkürzungen</strong>
+        für das Summen-Multiplizieren aus K6! Am farbigen <strong>Quadrat-Puzzle</strong> siehst du sofort, warum sie funktionieren.
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 1.2 · Binomische Formeln</span>
+        <span><strong>Zeitbedarf:</strong> ca. 20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du kennst alle <strong>3 binomischen Formeln</strong> und kannst erklären, woher das mittlere <span class="math-expr">2ab</span>-Stück kommt.</li>
+          <li>Du wendest die Formeln sicher vorwärts (Ausmultiplizieren) und rückwärts (Faktorisieren) an.</li>
+          <li>Du nutzt die Formeln als coolen <strong>Kopfrechen-Trick</strong> (z. B. für <span class="math-expr">21²</span> oder <span class="math-expr">32 · 28</span>).</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> Die Formeln stammen direkt aus der „Jeder-begrüßt-jeden“-Regel in <a href="k06-ausklammern-summen-multiplizieren.html">K6 · Ausklammern &amp; Summen multiplizieren</a>.
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – entdecke zuerst das Quadrat-Puzzle und probiere das Binom-Labor aus!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Bild</a>
+        <a href="#erklaerung">2. Aha-Erklärung &amp; Labor</a>
+        <a href="#falle">3. Typische Falle</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? Das Quadrat-Puzzle für (a + b)²</h2>
+      </div>
+      <p>
+        Stell dir ein großes Quadrat mit der Seitenlänge <span class="math-expr">a + b</span> vor.
+        Wenn du es entlang der Trennlinie zwischen <span class="math-expr">a</span> und <span class="math-expr">b</span> zerschneidest,
+        bekommst du nicht bloß die beiden Quadrate <span class="math-expr">a²</span> und <span class="math-expr">b²</span> –
+        sondern noch <strong>zwei gleich große Rechteck-Streifen</strong> mit der Fläche <span class="math-expr">a · b</span>!
+      </p>
+
+      <div class="math-display">
+        (a + b)² &nbsp;=&nbsp; a² + 2ab + b²
+        <small>1 großes Quadrat (a²) + 2 gleiche Streifen (2 · a · b) + 1 kleines Quadrat (b²)</small>
+      </div>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k07-binomische-formeln.svg" alt="Quadrat-Puzzle zur 1. binomischen Formel: Ein großes Quadrat mit Seite (a + b) besteht aus dem Quadrat a², zwei Streifen a · b und dem kleinen Quadrat b²." style="object-fit:contain; background:#FFFDF9;">
+        <figcaption>
+          <strong>Verstanden statt blind gepaukt:</strong> Die beiden türkisen Streifen (<span class="math-expr">a · b</span>) erklären auf einen Blick,
+          warum bei <span class="math-expr">(a + b)²</span> in der Mitte immer das <span class="math-expr">+ 2ab</span> auftaucht!
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG & LABOR -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Alle 3 binomischen Formeln – einfach hergeleitet</h2>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">1. Formel (Plus)</span>
+          <h3>(a + b)² = a² + 2ab + b²</h3>
+          <p>
+            Herleitung mit K6:<br>
+            <span class="math-expr">(a + b)(a + b) = a² + ab + ba + b²</span><br>
+            Weil <span class="math-expr">ab + ba = 2ab</span>, ergibt das sofort <span class="math-expr">a² + 2ab + b²</span>!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">2. Formel (Minus)</span>
+          <h3>(a − b)² = a² − 2ab + b²</h3>
+          <p>
+            Herleitung mit K6:<br>
+            <span class="math-expr">(a − b)(a − b) = a² − ab − ba + b²</span><br>
+            Hinten steht immer <strong>+ b²</strong>, denn Minus mal Minus ergibt Plus!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">3. Formel (Plus · Minus)</span>
+          <h3>(a + b)(a − b) = a² − b²</h3>
+          <p>
+            Herleitung mit K6:<br>
+            <span class="math-expr">a² − ab + ba − b² = a² − b²</span><br>
+            Die beiden mittleren Stücke (<span class="math-expr">−ab + ab = 0</span>) heben sich komplett auf!
+          </p>
+        </div>
+      </div>
+
+      <!-- INTERAKTIVES LABOR: BINOM-PUZZLE -->
+      <div class="math-lab" data-lab="area-puzzle" data-puzzle-mode="binomial">
+        <div class="math-lab__header">
+          <h3 class="math-lab__title">Mitmach-Labor: Das Binom-Quadrat-Puzzle</h3>
+          <span class="math-lab__badge">1. Binomische Formel live</span>
+        </div>
+        <p style="margin-top:0;">
+          Schiebe die Regler für <strong>a</strong> und <strong>b</strong> und beobachte live, wie viel Fläche verloren ginge, wenn man das mittlere <span class="math-expr">2ab</span> vergessen würde!
+        </p>
+
+        <div style="display:flex; flex-direction:column; gap:0.55rem; margin:0.7rem 0;">
+          <div style="display:flex; align-items:center; gap:0.9rem; flex-wrap:wrap;">
+            <label for="binom-a" style="min-width:110px;"><strong>Länge a:</strong></label>
+            <input id="binom-a" type="range" min="2" max="6" value="4" data-puzzle-a style="flex:1; min-width:160px; accent-color:#1D8D9E;">
+            <span class="math-expr">a = <span data-puzzle-a-label>4</span></span>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.9rem; flex-wrap:wrap;">
+            <label for="binom-b" style="min-width:110px;"><strong>Länge b:</strong></label>
+            <input id="binom-b" type="range" min="1" max="4" value="2" data-puzzle-b style="flex:1; min-width:160px; accent-color:#E3793F;">
+            <span class="math-expr">b = <span data-puzzle-b-label>2</span></span>
+          </div>
+        </div>
+
+        <div class="math-lab__stage" data-lab-stage></div>
+        <div class="math-lab__readout" data-lab-readout></div>
+      </div>
+
+      <div class="callout callout--motivate">
+        <span class="callout__title">Cooler Kopfrechen-Trick zum Angeben!</span>
+        <p>
+          Mit den binomischen Formeln rechnest du schwierige Quadratzahlen in Sekunden im Kopf:
+        </p>
+        <ul>
+          <li><strong>1. Formel:</strong> <span class="math-expr">21² = (20 + 1)² = 20² + 2 · 20 · 1 + 1² = 400 + 40 + 1 = 441</span></li>
+          <li><strong>2. Formel:</strong> <span class="math-expr">19² = (20 − 1)² = 20² − 2 · 20 · 1 + 1² = 400 − 40 + 1 = 361</span></li>
+          <li><strong>3. Formel:</strong> <span class="math-expr">21 · 19 = (20 + 1) · (20 − 1) = 20² − 1² = 400 − 1 = 399</span></li>
+        </ul>
+      </div>
+
+      <h3>4 Merkkarten – kurz testen durch Anklicken</h3>
+      <div class="term-controls">
+        <span>Klicke auf eine Karte, um die Formel oder den Trick aufzudecken:</span>
+        <div class="btn-row" style="margin-top:0;">
+          <button type="button" class="btn btn--secondary btn--sm" data-term-reveal-all>Alle aufdecken</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-term-hide-all>Alle verdecken</button>
+        </div>
+      </div>
+      <div class="term-grid">
+        <button type="button" class="term-card" data-term-card data-answer="(a + b)² = a² + 2ab + b²  –  Beispiel: (x + 3)² = x² + 6x + 9.">
+          <span class="term-card__tag">Formel 1</span>
+          <span class="term-card__front">1. Binomische Formel</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="(a − b)² = a² − 2ab + b²  –  Beispiel: (x − 3)² = x² − 6x + 9 (hinten immer PLUS!).">
+          <span class="term-card__tag">Formel 2</span>
+          <span class="term-card__front">2. Binomische Formel</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="(a + b) · (a − b) = a² − b²  –  Beispiel: (x + 5)(x − 5) = x² − 25 (kein Mittelstück!).">
+          <span class="term-card__tag">Formel 3</span>
+          <span class="term-card__front">3. Binomische Formel</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Zwei Quadrate mit Minus dazwischen (z. B. a² − 16) → sofort 3. Formel rückwärts: (a + 4)(a − 4)! Drei Glieder mit + oder − in der Mitte → 1. oder 2. Formel rückwärts!">
+          <span class="term-card__tag">Rückwärts-Trick</span>
+          <span class="term-card__front">Faktorisieren mit Binom-Formeln</span>
+          <span class="term-card__back"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – Typische Falle!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">(x + 3)² ist NICHT x² + 9!</span>
+        <p>
+          Das ist der berühmteste Mathe-Fehler der ganzen 7. Klasse – ab heute passiert er dir nicht mehr!
+          Mach einfach den schnellen <strong>Zahlen-Test</strong> mit <span class="math-expr">x = 2</span>:
+        </p>
+        <p>
+          Links: <span class="math-expr">(2 + 3)² = 5² = 25</span>.<br>
+          Die Falle <span class="math-expr">2² + 9 = 4 + 9 = 13</span> liegt meilenweit daneben – es fehlen genau die beiden Streifen <span class="math-expr">2 · 2 · 3 = 12</span>!
+        </p>
+        <p>
+          Richtig ist <span class="math-expr">(x + 3)² = x² + 6x + 9</span>. Und bei <span class="math-expr">(2x + 3)²</span> vergiss nicht, auch die 2 zu quadrieren: <span class="math-expr">(2x)² = 4x²</span>!
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Welche binomische Formel passt?</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. Wende die 1. binomische Formel auf (x + 4)² an:</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Achtung Falle! Wo sind die beiden Streifen 2 · x · 4 = 8x geblieben?">x² + 16</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Super! x² + 2 · x · 4 + 4² = x² + 8x + 16.">x² + 8x + 16</button>
+            <button type="button" class="mc-option" data-hint="Fast! In der Mitte steht das DOPPELTE Produkt: 2 · x · 4 = 8x (nicht 4x).">x² + 4x + 16</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Löse mit der 2. binomischen Formel auf: (x − 5)²</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Schau aufs letzte Vorzeichen: (−5) · (−5) ergibt +25, nicht −25!">x² − 10x − 25</button>
+            <button type="button" class="mc-option" data-hint="x² − 25 wäre die 3. Formel (x + 5)(x − 5). Hier fehlt das Mittelstück −10x!">x² − 25</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Volltreffer! x² − 2 · x · 5 + 5² = x² − 10x + 25.">x² − 10x + 25</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Und jetzt die 3. binomische Formel: (a + 6) · (a − 6)</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-correct="true" data-ok="Klasse! Bei (a + b)(a − b) fällt die Mitte weg: a² − 6² = a² − 36.">a² − 36</button>
+            <button type="button" class="mc-option" data-hint="Bei Plus mal Minus steht zwischen den Quadraten immer ein Minuszeichen!">a² + 36</button>
+            <button type="button" class="mc-option" data-hint="Bei der 3. Formel heben sich +6a und −6a genau zu 0 auf!">a² − 12a − 36</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Alle 3 binomischen Formeln selbst anwenden</h3>
+        <p style="margin-top:0;">Schreibe das Ergebnis ohne Klammern! Du kannst <strong>x^2</strong> oder <strong>x²</strong> eingeben.</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k7-q1">a) &nbsp;<strong>(x + 3)²</strong> =</label>
+            <input id="k7-q1" class="math-input" type="text" placeholder="z. B. x^2 + 6x + 9" data-mode="expr" data-answer="x^2+6x+9|x²+6x+9|x^2+9+6x|x²+9+6x|9+6x+x^2|9+6x+x²|6x+x^2+9|6x+x²+9" data-hint="1. Formel: x² + 2 · x · 3 + 3² = x² + 6x + 9.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k7-q2">b) &nbsp;<strong>(a − 4)²</strong> =</label>
+            <input id="k7-q2" class="math-input" type="text" placeholder="Term mit a²" data-mode="expr" data-answer="a^2-8a+16|a²-8a+16|a^2+16-8a|a²+16-8a|16-8a+a^2|16-8a+a²|-8a+a^2+16|-8a+a²+16" data-hint="2. Formel: a² − 2 · a · 4 + 4² → vergiss das + vor der 16 nicht!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k7-q3">c) &nbsp;<strong>(x + 7) · (x − 7)</strong> =</label>
+            <input id="k7-q3" class="math-input" type="text" placeholder="z. B. x^2 - 49" data-mode="expr" data-answer="x^2-49|x²-49|-49+x^2|-49+x²" data-hint="3. Formel: einfach x² − 7² = x² − 49!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k7-q4">d) &nbsp;<strong>(2x + 3)²</strong> =</label>
+            <input id="k7-q4" class="math-input" type="text" placeholder="Achtung: (2x)²!" data-mode="expr" data-answer="4x^2+12x+9|4x²+12x+9|4x^2+9+12x|4x²+9+12x|9+12x+4x^2|9+12x+4x²|12x+4x^2+9|12x+4x²+9" data-hint="Vorne: (2x)² = 4x². Mitte: 2 · 2x · 3 = 12x. Hinten: 3² = 9!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k7-q5">e) &nbsp;<strong>(3a − 2) · (3a + 2)</strong> =</label>
+            <input id="k7-q5" class="math-input" type="text" placeholder="Term mit a²" data-mode="expr" data-answer="9a^2-4|9a²-4|-4+9a^2|-4+9a²" data-hint="3. Formel: (3a)² − 2² = 9a² − 4!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Antworten prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Kopfrechen-Zauber &amp; Formeln rückwärts erkennen</h3>
+        <p style="margin-top:0;">Nutze die binomischen Formeln für zwei schnelle Kopfrechen-Aufgaben und zwei Rückwärts-Rätsel!</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k7-p1">1. Kopfrechen-Trick <strong>21² = (20 + 1)²</strong> → Ergebnis:</label>
+            <input id="k7-p1" class="math-input" type="text" placeholder="Zahl" data-mode="number" data-answer="441" data-hint="Rechne 20² + 2 · 20 · 1 + 1² = 400 + 40 + 1!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k7-p2">2. Kopfrechen-Trick <strong>32 · 28 = (30 + 2) · (30 − 2)</strong> → Ergebnis:</label>
+            <input id="k7-p2" class="math-input" type="text" placeholder="Zahl" data-mode="number" data-answer="896" data-hint="3. Formel: 30² − 2² = 900 − 4!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k7-p3">3. Rückwärts (1. Formel): Schreibe <strong>x² + 10x + 25</strong> als Quadrat einer Klammer:</label>
+            <input id="k7-p3" class="math-input" type="text" placeholder="z. B. (x+5)^2" data-mode="expr" data-answer="(x+5)^2|(x+5)²|(5+x)^2|(5+x)²|(x+5)(x+5)|(x+5)*(x+5)" data-hint="Vorne steht x², hinten 25 = 5² – prüfe die Mitte: 2 · x · 5 = 10x! Passt!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k7-p4">4. Rückwärts (3. Formel): Schreibe <strong>a² − 16</strong> als Produkt zweier Klammern:</label>
+            <input id="k7-p4" class="math-input" type="text" placeholder="z. B. (a+4)(a-4)" data-mode="expr" data-answer="(a+4)(a-4)|(a+4)*(a-4)|(a-4)(a+4)|(a-4)*(a+4)|(4+a)(a-4)|(4+a)*(a-4)|(a-4)(4+a)|(a-4)*(4+a)" data-hint="16 ist 4²! Also a² − 4² = (a + 4)(a − 4).">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Profi-Check prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> Bei Aufgabe 2 liegt genau in der Mitte zwischen 28 und 32 die runde Zahl <strong>30</strong>: <span class="math-expr">(30 + 2)(30 − 2) = 30² − 2²</span>!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> Beim Rückwärts-Faktorisieren schaust du zuerst auf die beiden Quadratzahlen: <span class="math-expr">25 = 5²</span> und <span class="math-expr">16 = 4²</span>.
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) <strong>441</strong> · 2) <strong>896</strong> · 3) <strong>(x + 5)²</strong> · 4) <strong>(a + 4)(a − 4)</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>1. Binomische Formel:</strong> <span class="math-expr">(a + b)² = a² + 2ab + b²</span></li>
+          <li><strong>2. Binomische Formel:</strong> <span class="math-expr">(a − b)² = a² − 2ab + b²</span> (hinten immer <strong>+ b²</strong>!)</li>
+          <li><strong>3. Binomische Formel:</strong> <span class="math-expr">(a + b) · (a − b) = a² − b²</span> (Mittelstück fällt weg!)</li>
+          <li><strong>Wichtigste Warnung:</strong> <span class="math-expr">(x + 3)² ≠ x² + 9</span> – vergiss niemals das mittlere <span class="math-expr">2ab</span>-Stück!</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt bei den 3 binomischen Formeln?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Ich kenne alle 3 Formeln, vermeide die 2ab-Falle und kann sie sogar rückwärts anwenden.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Vorwärts klappt super, beim Rückwärts-Faktorisieren oder mit Zahlen vor dem x übe ich noch.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Ich verwechsle die 3 Formeln noch – bitte in Ruhe gemeinsam üben!</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="k06-ausklammern-summen-multiplizieren.html">← Zurück zu K6 · Ausklammern &amp; Summen multiplizieren</a>
+        <a class="btn btn--primary" href="k08-achsen-punktsymmetrie.html">Weiter zu K8 · Achsen- &amp; Punktsymmetrie →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Gleichschenklige und gleichseitige Dreiecke sowie Satz und Kehrsatz">
+
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FEF4EA"/>
+    </linearGradient>
+    <pattern id="softGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#EDE2D6" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgCream)"/>
+  <rect width="960" height="540" fill="url(#softGrid)" opacity="0.55"/>
+  <rect x="18" y="18" width="924" height="504" fill="none" stroke="#E5D6C5" stroke-width="2"/>
+
+
+  <text x="56" y="64" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#212121">Besondere Dreiecke &amp; die Logik von Satz und Kehrsatz</text>
+  <line x1="56" y1="80" x2="730" y2="80" stroke="#1D8D9E" stroke-width="3"/>
+  <!-- Gleichschenklig -->
+  <g transform="translate(56, 110)">
+    <rect width="410" height="250" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect width="410" height="40" fill="#1D8D9E"/>
+    <text x="18" y="27" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">Gleichschenkliges Dreieck</text>
+    <polygon points="85,222 255,222 170,68" fill="#eef7f8" stroke="#1D8D9E" stroke-width="3.5"/>
+    <line x1="170" y1="54" x2="170" y2="236" stroke="#E3793F" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <path d="M 118 222 A 33 33 0 0 0 101 193 L 85 222 Z" fill="#E3793F" fill-opacity="0.7"/>
+    <path d="M 239 193 A 33 33 0 0 0 222 222 L 255 222 Z" fill="#E3793F" fill-opacity="0.7"/>
+    <text x="275" y="110" font-family="Arial" font-size="14" font-weight="700" fill="#212121">2 Schenkel gleich</text>
+    <text x="275" y="138" font-family="Arial" font-size="14" font-weight="700" fill="#c55f28">Basiswinkel gleich</text>
+    <text x="275" y="166" font-family="Arial" font-size="14" fill="#454445">1 Symmetrieachse</text>
+  </g>
+  <!-- Gleichseitig -->
+  <g transform="translate(494, 110)">
+    <rect width="410" height="250" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect width="410" height="40" fill="#E3793F"/>
+    <text x="18" y="27" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">Gleichseitiges Dreieck</text>
+    <polygon points="85,222 245,222 165,84" fill="#fdf3ed" stroke="#E3793F" stroke-width="3.5"/>
+    <text x="165" y="122" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#c55f28">60°</text>
+    <text x="112" y="212" font-family="Arial" font-size="14" font-weight="700" fill="#c55f28">60°</text>
+    <text x="196" y="212" font-family="Arial" font-size="14" font-weight="700" fill="#c55f28">60°</text>
+    <text x="266" y="110" font-family="Arial" font-size="14" font-weight="700" fill="#212121">Alle 3 Seiten gleich</text>
+    <text x="266" y="138" font-family="Arial" font-size="14" font-weight="700" fill="#156d7b">Alle 3 Winkel = 60°</text>
+    <text x="266" y="166" font-family="Arial" font-size="14" fill="#454445">3 Symmetrieachsen</text>
+  </g>
+  <!-- Unten: Satz & Kehrsatz -->
+  <g transform="translate(56, 384)">
+    <rect width="848" height="106" fill="#FEF4EA" stroke="#1D8D9E" stroke-width="2.5"/>
+    <rect x="26" y="24" width="320" height="58" fill="#FFFFFF" stroke="#1D8D9E" stroke-width="2"/>
+    <text x="186" y="48" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#156d7b">VORAUSSETZUNG („Wenn …“)</text>
+    <text x="186" y="70" text-anchor="middle" font-family="Arial" font-size="15" fill="#212121">Ein Tier ist ein Hund.</text>
+
+    <path d="M 362 44 L 486 44" stroke="#1b6e56" stroke-width="3"/>
+    <polygon points="486,44 474,37 474,51" fill="#1b6e56"/>
+    <text x="424" y="34" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#1b6e56">Satz: WAHR ✓</text>
+
+    <path d="M 486 68 L 362 68" stroke="#c55f28" stroke-width="3" stroke-dasharray="5 4"/>
+    <polygon points="362,68 374,61 374,75" fill="#c55f28"/>
+    <text x="424" y="90" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#c55f28">Kehrsatz: NICHT immer wahr!</text>
+
+    <rect x="502" y="24" width="320" height="58" fill="#FFFFFF" stroke="#E3793F" stroke-width="2"/>
+    <text x="662" y="48" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#c55f28">BEHAUPTUNG („… dann …“)</text>
+    <text x="662" y="70" text-anchor="middle" font-family="Arial" font-size="15" fill="#212121">Es hat vier Beine (gilt auch für Katzen!).</text>
+  </g>
+
+</svg>

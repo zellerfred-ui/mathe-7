@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K16 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 4): Arithmetisches Mittel vs. Median, Spannweite, Quartile und Boxplots anschaulich verstehen.">
+  <title>K16 · Durchschnitt vs. Median &amp; Boxplots verstehen – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k16">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="k01-variablen-terme.html">Modul K1</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 4 · Kenngrößen von Daten</span>
+        <span>/</span>
+        <strong>K16 · Median &amp; Boxplots</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K16 · LehrplanPLUS Mathematik 7 (M7 4)</p>
+      <h1>Durchschnitt vs. Median &amp; Boxplots verstehen</h1>
+      <p class="lead">
+        Wenn sechs Kinder rund 12 € Taschengeld bekommen und ein einziges Kind 60 €, schnellt der „Durchschnitt“ plötzlich hoch – obwohl fast niemand so viel bekommt!
+        Heute entdeckst du den <strong>Median</strong>, die <strong>Quartile</strong> und den genialen <strong>Boxplot</strong>, der ganze Datenlisten auf einen Blick zeigt.
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 4 · Kenngrößen von Daten</span>
+        <span><strong>Zeitbedarf:</strong> ca. 20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du unterscheidest <strong>arithmetisches Mittel (Durchschnitt Ø)</strong> und <strong>Median</strong> – und weißt, warum Ausreißer den Durchschnitt verzerren.</li>
+          <li>Du sortierst Daten zu einer <strong>Rangliste</strong> und bestimmst sicher Minimum, Maximum, <strong>Spannweite</strong>, Median sowie <strong>Q<sub>1</sub></strong> und <strong>Q<sub>3</sub></strong>.</li>
+          <li>Du liest <strong>Boxplots</strong> richtig und vergleichst damit zwei Gruppen im Handumdrehen.</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> <a href="../basis/b04-prozentrechnung-start.html">B4 · Prozent-Start (25 % / 50 % / 75 %)</a>
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – probiere gleich den Ausreißer-Test im Live-Boxplot aus!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Boxplot-Bild</a>
+        <a href="#erklaerung">2. 5 Kenngrößen &amp; Ausreißer-Labor</a>
+        <a href="#falle">3. Typische Falle</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? 5 Zahlen erzählen die ganze Geschichte!</h2>
+      </div>
+      <p>
+        Stell dir vor, eure Klasse hat 28 Ergebnisse im Weitsprung gemessen. Eine riesige Zahlentabelle liest niemand gern!
+        Ein <strong>Boxplot</strong> (Kastengrafik) fasst die gesamte Datenliste in nur <strong>5 wichtige Punkte</strong> zusammen:
+        <strong>Minimum</strong>, <strong>unteres Quartil (Q<sub>1</sub>)</strong>, <strong>Median</strong>, <strong>oberes Quartil (Q<sub>3</sub>)</strong> und <strong>Maximum</strong>!
+      </p>
+
+      <div class="math-display">
+        Minimum · Q<sub>1</sub> (25 %) · Median (50 %) · Q<sub>3</sub> (75 %) · Maximum
+        <small>Jeder der 4 Abschnitte enthält ungefähr ein Viertel (25 %) aller Daten – in der Box liegen die mittleren 50 %!</small>
+      </div>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k16-median-boxplots.svg" alt="Schematischer Aufbau eines Boxplots mit den 5 Datenpunkten: Minimum, unteres Quartil Q1 (25%), Median (genaue Mitte), oberes Quartil Q3 (75%) und Maximum, sowie den vier 25-Prozent-Abschnitten und der Spannweite.">
+        <figcaption>
+          <strong>So liest du jeden Boxplot in 5 Sekunden:</strong> Der dicke Strich in der Box ist der <strong>Median</strong>.
+          Die Box selbst umfasst die mittleren <strong>50 %</strong> aller Werte (von Q<sub>1</sub> bis Q<sub>3</sub>), und die beiden „Antennen“ reichen bis zum kleinsten und größten Wert!
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG & INTERAKTIVES LABOR -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Aha-Erklärung in 3 einfachen Schritten</h2>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">Schritt 1</span>
+          <h3>IMMER zuerst sortieren!</h3>
+          <p>
+            Ordne alle Werte von <strong>klein nach groß</strong> zu einer <strong>Rangliste</strong>!
+            Beispiel: <span class="math-expr">8, 10, 10, 12, 14, 16, 18</span>.
+            Links steht sofort das <strong>Minimum (8)</strong>, rechts das <strong>Maximum (18)</strong>.
+            Die <strong>Spannweite</strong> ist <span class="math-expr">Maximum − Minimum = 10</span>.
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 2</span>
+          <h3>Durchschnitt vs. Median</h3>
+          <p>
+            <strong>Arithmetisches Mittel (Ø):</strong> Alle Zahlen addieren und durch die Anzahl teilen – reagiert <em>empfindlich</em> auf Ausreißer!<br>
+            <strong>Median (Zentralwert):</strong> Der Wert genau in der <strong>Mitte der Rangliste</strong> (bei gerader Anzahl: Durchschnitt der beiden mittleren Werte) – bleibt bei Ausreißern cool!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 3</span>
+          <h3>Quartile Q<sub>1</sub> &amp; Q<sub>3</sub> für die Box</h3>
+          <p>
+            Das <strong>untere Quartil Q<sub>1</sub></strong> ist der Median der unteren Hälfte (bei 7 Werten der 2. Wert).
+            Das <strong>obere Quartil Q<sub>3</sub></strong> ist der Median der oberen Hälfte (bei 7 Werten der 6. Wert).
+            Dazwischen zeichnest du die <strong>Box</strong> – fertig!
+          </p>
+        </div>
+      </div>
+
+      <!-- INTERAKTIVES LABOR: AUSREISSER-TEST & LIVE-BOXPLOT -->
+      <div class="math-lab" data-lab="boxplot">
+        <div class="math-lab__header">
+          <h3 class="math-lab__title">Mitmach-Labor: Der Ausreißer-Test im Live-Boxplot</h3>
+          <span class="math-lab__badge">Live-Statistik</span>
+        </div>
+        <p style="margin-top:0;">
+          Sieben Kinder verraten ihr Taschengeld: <strong>8 €, 10 €, 10 €, 12 €, 14 €, 16 €</strong> – und das 7. Kind kannst du selbst verstellen!
+          Schiebe den Regler ganz nach rechts bis <strong>60 €</strong> und beobachte den Unterschied zwischen <strong>Durchschnitt (Ø)</strong> und <strong>Median</strong>!
+        </p>
+
+        <div style="display:flex; align-items:center; gap:0.9rem; flex-wrap:wrap; margin:0.6rem 0;">
+          <label for="outlier-slider"><strong>Taschengeld des 7. Kindes (Ausreißer):</strong></label>
+          <input id="outlier-slider" type="range" min="16" max="60" step="2" value="18" data-outlier-slider style="flex:1; min-width:180px; accent-color:#E3793F;">
+          <span class="math-expr" data-outlier-label>18 €</span>
+        </div>
+
+        <div class="math-lab__stage" data-lab-stage></div>
+        <div class="math-lab__readout" data-lab-readout></div>
+      </div>
+
+      <h3>Boxplots vergleichen – woran erkennst du Unterschiede?</h3>
+      <div class="table-wrap">
+        <table class="bomhard-table">
+          <thead>
+            <tr>
+              <th>Was du im Boxplot siehst</th>
+              <th>Was das für die Daten bedeutet</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Median liegt weiter rechts</strong></td>
+              <td>Die typischen Werte dieser Gruppe sind insgesamt größer (z. B. bessere Punktzahl).</td>
+            </tr>
+            <tr>
+              <td><strong>Schmale, kurze Box</strong></td>
+              <td>Die mittleren 50 % der Werte liegen sehr <strong>dicht beieinander</strong> (geringe Streuung, sehr einheitlich).</td>
+            </tr>
+            <tr>
+              <td><strong>Breite, lange Box / lange Antenne</strong></td>
+              <td>Die Werte <strong>streuen stark</strong> – es gibt große Unterschiede oder einzelne Ausreißer!</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – Typische Falle!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">Median aus einer unsortierten Liste ablesen – der häufigste Fehler!</span>
+        <p>
+          Schau dir die Liste <span class="math-expr">20, 18, 4, 10, 12</span> an: In der Mitte steht zwar die <strong>4</strong> –
+          aber sie ist der <em>kleinste</em> Wert und natürlich <strong>nicht</strong> der Median!
+          Erst nach dem Sortieren (<span class="math-expr">4, 10, 12, 18, 20</span>) siehst du den echten Median: <strong>12</strong>!
+        </p>
+        <p>
+          <strong>Zweite Falle beim Boxplot-Lesen:</strong> Eine längere Antenne oder eine breitere Box bedeutet <strong>nicht</strong>, dass dort „mehr Schüler“ liegen!
+          In jedem der 4 Viertel liegen immer ungefähr gleich viele Daten (je 25 %) – eine breite Strecke zeigt nur, dass die Werte weiter auseinanderliegen!
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Durchschnitt, Median &amp; Boxplot sicher verstehen</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. Fünf Freunde bekommen 10 €, 10 €, 12 €, 14 € und ein Ausreißer bekommt 54 € Taschengeld. Welche Kenngröße beschreibt die Gruppe ehrlicher?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Der Durchschnitt wäre 20 € – das ist mehr als 4 von 5 Freunden tatsächlich bekommen! Der Ausreißer zieht ihn stark nach oben.">Der Durchschnitt (20 €)</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Genau! Der Median liegt mitten in der Gruppe bei 12 € und lässt sich vom einzelnen 54-€-Ausreißer überhaupt nicht verzerren!">Der Median (12 €)</button>
+            <button type="button" class="mc-option" data-hint="Die Spannweite (44 €) zeigt nur den Abstand vom kleinsten zum größten Wert, nicht den typischen Wert.">Die Spannweite (44 €)</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Was musst du IMMER als allererstes tun, bevor du Median und Quartile bestimmst?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Addieren brauchst du für das arithmetische Mittel (Durchschnitt), nicht für den Median!">Alle Zahlen addieren</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Richtig! Erst eine geordnete Rangliste von klein nach groß bilden – sonst erwischst du die falsche Mitte!">Die Daten der Größe nach sortieren (Rangliste)</button>
+            <button type="button" class="mc-option" data-hint="Ausreißer darfst du nicht einfach löschen – sortiere erst alle Daten sauber!">Den größten Wert streichen</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Im Boxplot einer Mathe-Arbeit reicht die Box von Q₁ = 18 Punkten bis Q₃ = 26 Punkten. Wie viel Prozent der Klasse liegen ungefähr in dieser Box?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="25 % liegen jeweils in einer einzelnen Antenne (von Min bis Q₁ oder von Q₃ bis Max).">ca. 25 %</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Perfekt! Die Box geht von 25 % (Q₁) bis 75 % (Q₃) – darin liegen genau die mittleren 50 % aller Ergebnisse!">ca. 50 %</button>
+            <button type="button" class="mc-option" data-hint="100 % liegen zwischen Minimum und Maximum (Box plus beide Antennen zusammen)!">ca. 100 %</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Kenngrößen aus Datenlisten berechnen</h3>
+        <p style="margin-top:0;">
+          Für die Aufgaben a) bis d) gilt diese unsortierte Liste von 5 Zeiten (in Minuten): <strong>14, 6, 10, 8, 12</strong>.
+        </p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k16-q1">a) Wie groß ist das <strong>Minimum</strong> der Liste 14, 6, 10, 8, 12?</label>
+            <input id="k16-q1" class="math-input" type="text" placeholder="Zahl" data-mode="number" data-answer="6" data-hint="Suche den allerkleinsten Wert in der Liste!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k16-q2">b) Wie groß ist die <strong>Spannweite</strong> (Maximum − Minimum)?</label>
+            <input id="k16-q2" class="math-input" type="text" placeholder="Zahl" data-mode="number" data-answer="8" data-hint="Maximum ist 14, Minimum ist 6 → rechne 14 − 6.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k16-q3">c) Wie groß ist der <strong>Median</strong> der sortierten Liste?</label>
+            <input id="k16-q3" class="math-input" type="text" placeholder="Zahl" data-mode="number" data-answer="10" data-hint="Sortiert lautet die Liste: 6, 8, 10, 12, 14. Welcher Wert steht genau in der Mitte?">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k16-q4">d) Wie groß ist das <strong>arithmetische Mittel (Ø)</strong> der 5 Zahlen?</label>
+            <input id="k16-q4" class="math-input" type="text" placeholder="Zahl" data-mode="number" data-answer="10" data-hint="Addiere 6 + 8 + 10 + 12 + 14 = 50 und teile durch 5!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k16-q5">e) Gerade Anzahl: Wie groß ist der <strong>Median</strong> der sortierten Liste <strong>5, 7, 11, 15</strong>?</label>
+            <input id="k16-q5" class="math-input" type="text" placeholder="Zahl" data-mode="number" data-answer="9" data-hint="In der Mitte stehen 7 und 11. Bilde den Durchschnitt: (7 + 11) : 2 = ?">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Ergebnisse prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Boxplot-Profi: Eine Woche Bildschirmzeit auswerten</h3>
+        <p>
+          Jonas notiert 7 Tage lang seine tägliche Smartphone-Zeit (in Minuten):
+          <strong>45, 30, 90, 40, 50, 35, 60</strong>.
+          Sortiere die Liste zuerst auf deinem Schmierblatt!
+        </p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k16-p1">1. Bestimme den <strong>Median</strong> der sortierten 7-Tage-Liste (in Min.):</label>
+            <input id="k16-p1" class="math-input" type="text" placeholder="Min." data-mode="number" data-answer="45" data-hint="Sortiert: 30, 35, 40, 45, 50, 60, 90. Der 4. Wert ist die genaue Mitte!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k16-p2">2. Bestimme das <strong>untere Quartil Q₁</strong> (Mitte der unteren Hälfte, in Min.):</label>
+            <input id="k16-p2" class="math-input" type="text" placeholder="Min." data-mode="number" data-answer="35" data-hint="Untere Hälfte: 30, 35, 40 → die Mitte ist der 2. Wert der gesamten Liste!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k16-p3">3. Bestimme das <strong>obere Quartil Q₃</strong> (Mitte der oberen Hälfte, in Min.):</label>
+            <input id="k16-p3" class="math-input" type="text" placeholder="Min." data-mode="number" data-answer="60" data-hint="Obere Hälfte: 50, 60, 90 → die Mitte ist der 6. Wert der gesamten Liste!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k16-p4">4. Berechne zum Vergleich das <strong>arithmetische Mittel (Ø)</strong> aller 7 Tage (in Min.):</label>
+            <input id="k16-p4" class="math-input" type="text" placeholder="Min." data-mode="number" data-answer="50" data-hint="Addiere alle 7 Werte (ergibt genau 350) und teile durch 7!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Profi-Check prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> Die sortierte Rangliste lautet: <span class="math-expr">30, 35, 40, 45, 50, 60, 90</span>.
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> In der Mitte steht <span class="math-expr">45</span> (Median). Davor liegt die untere Hälfte <span class="math-expr">30, 35, 40</span> (Mitte = Q₁), dahinter die obere Hälfte <span class="math-expr">50, 60, 90</span> (Mitte = Q₃).
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) Median = <strong>45 Min.</strong> · 2) Q₁ = <strong>35 Min.</strong> · 3) Q₃ = <strong>60 Min.</strong> · 4) Ø = (30+35+40+45+50+60+90) : 7 = 350 : 7 = <strong>50 Min.</strong> (Der Ausreißer 90 zieht Ø über den Median!).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>Rangliste zuerst:</strong> Daten immer von klein nach groß sortieren!</li>
+          <li><strong>Arithmetisches Mittel (Ø):</strong> Summe aller Werte geteilt durch Anzahl – anfällig für Ausreißer!</li>
+          <li><strong>Median (Zentralwert):</strong> Der genaue Mittelwert der sortierten Liste – stabil bei Ausreißern!</li>
+          <li><strong>Boxplot-5er-Team:</strong> Minimum, unteres Quartil <span class="math-expr">Q₁</span>, Median, oberes Quartil <span class="math-expr">Q₃</span>, Maximum (in der Box liegen die mittleren 50 %, Spannweite = <span class="math-expr">Max − Min</span>).</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt bei Median, Quartilen und Boxplots?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Ich kann Median, Quartile, Spannweite und Durchschnitt berechnen und Boxplots sicher lesen.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Median und Durchschnitt sind klar, bei den Quartilen Q₁ und Q₃ schaue ich noch kurz nach.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Ich möchte das Bestimmen der Quartile und das Zeichnen von Boxplots noch einmal zusammen üben.</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="k15-prozentrechnung-vertiefen.html">← Zurück zu K15 · Prozentrechnung vertiefen</a>
+        <a class="btn btn--primary" href="k17-kongruenzsaetze.html">Weiter zu K17 · Kongruenzsätze →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

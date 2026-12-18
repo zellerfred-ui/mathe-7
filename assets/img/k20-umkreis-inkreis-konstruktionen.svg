@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Umkreis und Inkreis eines Dreiecks im Vergleich">
+
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FEF4EA"/>
+    </linearGradient>
+    <pattern id="softGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#EDE2D6" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgCream)"/>
+  <rect width="960" height="540" fill="url(#softGrid)" opacity="0.55"/>
+  <rect x="18" y="18" width="924" height="504" fill="none" stroke="#E5D6C5" stroke-width="2"/>
+
+
+  <text x="56" y="64" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#212121">Umkreis, Inkreis &amp; Planfigur im Dreieck</text>
+  <line x1="56" y1="80" x2="580" y2="80" stroke="#1D8D9E" stroke-width="3"/>
+  <!-- Umkreis -->
+  <g transform="translate(56, 110)">
+    <rect width="410" height="380" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect width="410" height="44" fill="#1D8D9E"/>
+    <text x="18" y="29" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">Umkreis (alle 3 Ecken liegen drauf)</text>
+    <circle cx="205" cy="212" r="118" fill="#eef7f8" stroke="#009FBC" stroke-width="3.5"/>
+    <polygon points="103,270 307,270 175,98" fill="#FFFFFF" fill-opacity="0.85" stroke="#212121" stroke-width="3"/>
+    <!-- Mittelsenkrechte angedeutet -->
+    <line x1="205" y1="90" x2="205" y2="310" stroke="#1D8D9E" stroke-width="2" stroke-dasharray="5 4"/>
+    <circle cx="205" cy="212" r="6" fill="#E3793F"/>
+    <text x="216" y="216" font-family="Arial" font-size="15" font-weight="700" fill="#c55f28">U</text>
+    <text x="205" y="358" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#156d7b">Treffpunkt der Mittelsenkrechten!</text>
+  </g>
+  <!-- Inkreis -->
+  <g transform="translate(494, 110)">
+    <rect width="410" height="380" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect width="410" height="44" fill="#E3793F"/>
+    <text x="18" y="29" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">Inkreis (berührt alle 3 Seiten innen)</text>
+    <polygon points="75,305 335,305 205,86" fill="#FEF4EA" stroke="#212121" stroke-width="3"/>
+    <circle cx="205" cy="233" r="72" fill="#fdf3ed" stroke="#E3793F" stroke-width="3.5"/>
+    <line x1="75" y1="305" x2="235" y2="215" stroke="#1D8D9E" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="335" y1="305" x2="175" y2="215" stroke="#1D8D9E" stroke-width="2" stroke-dasharray="5 4"/>
+    <circle cx="205" cy="233" r="6" fill="#1D8D9E"/>
+    <text x="215" y="230" font-family="Arial" font-size="15" font-weight="700" fill="#156d7b">I</text>
+    <text x="205" y="358" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#c55f28">Treffpunkt der Winkelhalbierenden!</text>
+  </g>
+
+</svg>

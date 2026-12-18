@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K19 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 5): Satz des Thales mit interaktivem Labor, anschaulichem Beweis, Umkehrung und Tangentenkonstruktion.">
+  <title>K19 · Satz des Thales &amp; Tangenten am Kreis – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k19">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="../training/t01-mathe-fallen.html">Mathe-Fallen T1</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 5 · Kongruenz &amp; Konstruktionen</span>
+        <span>/</span>
+        <strong>K19 · Satz des Thales &amp; Tangente</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K19 · LehrplanPLUS Mathematik 7 (M7 5)</p>
+      <h1>Satz des Thales &amp; Tangenten am Kreis</h1>
+      <p class="lead">
+        Vor über 2.500 Jahren entdeckte der Grieche <strong>Thales von Milet</strong> einen echten Geometrie-Zaubertrick:
+        Ein einfacher Halbkreis erzeugt ganz ohne Geodreieck <strong>überall perfekte 90°-Winkel</strong> – und hilft uns sogar beim Zeichnen von <strong>Tangenten</strong>!
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 5 · Kongruenz, besondere Dreiecke &amp; Konstruktionen</span>
+        <span><strong>Zeitbedarf:</strong> ca. 20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du wendest den <strong>Satz des Thales</strong> sicher an: Liegt <span class="math-expr">C</span> auf dem Halbkreis über <span class="math-expr">AB</span>, gilt immer <span class="math-expr">γ = 90°</span>.</li>
+          <li>Du verstehst den kurzen <strong>Winkel-Beweis</strong> mit zwei gleichschenkligen Dreiecken (über den Radius <span class="math-expr">r</span>).</li>
+          <li>Du kennst die <strong>Umkehrung</strong> (Kehrsatz) und nutzt sie für rechtwinklige Dreiecke.</li>
+          <li>Du konstruierst Schritt für Schritt die beiden <strong>Tangenten</strong> von einem Punkt <span class="math-expr">P</span> außerhalb an einen Kreis!</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> Gleichschenklige Dreiecke &amp; Kehrsatz aus <a href="k18-besondere-dreiecke-kehrsatz.html">K18 · Besondere Dreiecke</a>.
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – schiebe zuerst Punkt C im interaktiven Thaleskreis-Labor herum!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Bild</a>
+        <a href="#erklaerung">2. Thales-Labor, Beweis &amp; Tangente</a>
+        <a href="#falle">3. Typische Fallen</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? Der magische 90°-Halbkreis!</h2>
+      </div>
+      <p>
+        Zeichne eine Strecke <strong>AB</strong> und schlage um ihren Mittelpunkt <strong>M</strong> einen Halbkreis durch A und B – das ist der <strong>Thaleskreis</strong>.
+        Jetzt setze einen dritten Punkt <strong>C</strong> irgendwo auf diesen Kreisbogen (ganz links, ganz oben oder weit rechts – völlig egal!).
+      </p>
+      <p>
+        Verbindest du A, B und C zu einem Dreieck, passiert jedes Mal dasselbe kleine Wunder: Der Winkel <span class="math-expr">γ</span> bei C ist <strong>exakt 90°</strong> groß!
+      </p>
+
+      <div class="math-display">
+        Liegt C auf dem Halbkreis (Thaleskreis) über AB &nbsp;→&nbsp; γ = 90°!
+        <small>Und umgekehrt: Hat △ABC bei C einen rechten Winkel, dann liegt C garantiert auf dem Thaleskreis über AB.</small>
+      </div>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k19-satz-des-thales-tangente.svg" alt="Thaleskreis über dem Durchmesser AB mit rechtem Winkel am Punkt C, Radius-Hilfslinie MC und Konstruktion einer Tangente von einem Punkt P an einen Kreis.">
+        <figcaption>
+          <strong>Ein Kreis, zwei Superkräfte:</strong> Links siehst du den Satz des Thales mit der magischen Hilfslinie <span class="math-expr">MC = r</span>;
+          rechts hilft genau derselbe Thaleskreis dabei, eine Tangente exakt im 90°-Winkel an einen Kreis zu legen!
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG & INTERAKTIVES THALES-LABOR -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Aha-Erklärung, Mitmach-Labor &amp; Tangentenkonstruktion</h2>
+      </div>
+
+      <!-- INTERAKTIVES LABOR: THALESKREIS -->
+      <div class="math-lab" data-lab="thales">
+        <div class="math-lab__header">
+          <h3 class="math-lab__title">Mitmach-Labor: Der interaktive Thaleskreis</h3>
+          <span class="math-lab__badge">Live-Beweis zum Schieben</span>
+        </div>
+        <p style="margin-top:0;">
+          Verschiebe den Punkt <strong>C</strong> entlang des Halbkreises und beobachte, wie sich <span class="math-expr">α</span> und <span class="math-expr">β</span> verändern – während <span class="math-expr">γ</span> eisern bei <strong>90°</strong> bleibt!
+        </p>
+
+        <div style="display:flex; align-items:center; gap:0.9rem; flex-wrap:wrap; margin:0.6rem 0;">
+          <label for="thales-slider"><strong>Position von C auf dem Halbkreis:</strong></label>
+          <input id="thales-slider" type="range" min="20" max="160" step="5" value="60" data-thales-slider style="flex:1; min-width:180px; accent-color:#1D8D9E;">
+        </div>
+
+        <div class="math-lab__stage" data-lab-stage></div>
+        <div class="math-lab__readout" data-lab-readout></div>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">Der Beweis · Schritt 1</span>
+          <h3>Hilfslinie MC = Radius r</h3>
+          <p>
+            Verbinde den Mittelpunkt <span class="math-expr">M</span> mit <span class="math-expr">C</span> (die gestrichelte Linie oben!).
+            Weil A, B und C alle auf dem Kreis liegen, sind <span class="math-expr">MA = MB = MC = r</span> genau gleich lang!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Der Beweis · Schritt 2</span>
+          <h3>Zwei gleichschenklige Dreiecke</h3>
+          <p>
+            Im linken Dreieck <span class="math-expr">AMC</span> sind die Basiswinkel beide <span class="math-expr">α</span>; im rechten Dreieck <span class="math-expr">MBC</span> sind sie beide <span class="math-expr">β</span>.
+            Also besteht der Winkel bei C genau aus <span class="math-expr">γ = α + β</span>!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Der Beweis · Schritt 3</span>
+          <h3>Winkelsumme → 90°!</h3>
+          <p>
+            Im großen Dreieck gilt <span class="math-expr">α + β + γ = 180°</span>. Setzen wir <span class="math-expr">γ = α + β</span> ein, erhalten wir
+            <span class="math-expr">2 · (α + β) = 180°</span> → <span class="math-expr">γ = 90°</span>!
+          </p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Auch die Umkehrung (Kehrsatz) gilt!</span>
+        <p>
+          Hat ein Dreieck <span class="math-expr">ABC</span> bei <span class="math-expr">C</span> einen rechten Winkel (<span class="math-expr">γ = 90°</span>),
+          dann liegt die Ecke <span class="math-expr">C</span> garantiert auf dem Thaleskreis über der längsten Seite <span class="math-expr">AB</span>!
+          Darum ist der Thaleskreis gleichzeitig der <strong>Umkreis</strong> jedes rechtwinkligen Dreiecks.
+        </p>
+      </div>
+
+      <h3>Super-Anwendung: Tangente von Punkt P außerhalb an einen Kreis</h3>
+      <p>
+        Eine <strong>Tangente</strong> ist eine Gerade, die einen Kreis in genau einem <strong>Berührpunkt T</strong> berührt – und zwar immer im <strong>90°-Winkel</strong> zum Radius <span class="math-expr">MT</span>!
+        Weil wir dafür einen rechten Winkel bei T brauchen, hilft uns der Thaleskreis in 4 klaren Schritten:
+      </p>
+
+      <div class="table-wrap">
+        <table class="bomhard-table">
+          <thead>
+            <tr>
+              <th>Schritt</th>
+              <th>Was zeichnest du?</th>
+              <th>Warum klappt das?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Verbinden</strong></td>
+              <td>Verbinde den Kreismittelpunkt <strong>M</strong> mit dem Punkt <strong>P</strong> außerhalb (Strecke <span class="math-expr">MP</span>).</td>
+              <td>Die Strecke <span class="math-expr">MP</span> wird der Durchmesser unseres Thaleskreises!</td>
+            </tr>
+            <tr>
+              <td><strong>2. Halbieren</strong></td>
+              <td>Konstruiere den Mittelpunkt <strong>N</strong> der Strecke <span class="math-expr">MP</span> (mit der Mittelsenkrechten).</td>
+              <td><span class="math-expr">N</span> ist der Mittelpunkt für den Thaleskreis.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Thaleskreis</strong></td>
+              <td>Zeichne den Kreis um <strong>N</strong> mit Radius <span class="math-expr">NM</span> (er geht genau durch M und P). Markiere seine beiden Schnittpunkte mit dem Ausgangskreis als <strong>T₁</strong> und <strong>T₂</strong>.</td>
+              <td>Weil <span class="math-expr">T₁</span> und <span class="math-expr">T₂</span> auf dem Thaleskreis über <span class="math-expr">MP</span> liegen, gilt <span class="math-expr">∠MT₁P = 90°</span> und <span class="math-expr">∠MT₂P = 90°</span>!</td>
+            </tr>
+            <tr>
+              <td><strong>4. Tangenten ziehen</strong></td>
+              <td>Ziehe die beiden Geraden durch <strong>P</strong> und <strong>T₁</strong> sowie durch <strong>P</strong> und <strong>T₂</strong>.</td>
+              <td>Beide Geraden stehen exakt senkrecht auf dem Radius – fertig sind die beiden Tangenten!</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – 2 typische Fallen!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">Falle 1: Thaleskreis um den falschen Mittelpunkt schlagen!</span>
+        <p>
+          Bei der Tangentenkonstruktion stecken manche aus Gewohnheit den Zirkel in <strong>M</strong> ein – aber dann triffst du P nicht!
+          Der Thaleskreis muss immer um den <strong>Mittelpunkt N der Strecke MP</strong> geschlagen werden, sodass er durch <strong>M und P</strong> geht!
+        </p>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">Falle 2: Wo genau sitzt der 90°-Winkel?</span>
+        <p>
+          Der rechte Winkel liegt <strong>immer gegenüber dem Durchmesser</strong> – also an dem Punkt auf dem Kreisbogen (<span class="math-expr">C</span> bzw. <span class="math-expr">T₁, T₂</span>),
+          niemals an den Endpunkten A, B oder M, P!
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Thaleskreis &amp; Tangente schnell durchschauen</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. Punkt C liegt irgendwo auf dem Thaleskreis über der Strecke AB. Wie groß ist der Winkel γ bei C?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Probiere es oben im Labor aus: Ändert sich γ, wenn du C verschiebst?">Das kommt darauf an, wie weit links C liegt.</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Genau! Egal wohin C wandert – auf dem Thaleskreis ist γ immer exakt 90°.">Immer exakt 90° (ein rechter Winkel)!</button>
+            <button type="button" class="mc-option" data-hint="60° ist im gleichseitigen Dreieck – der Thaleskreis macht immer rechte Winkel (90°)!">Immer 60°.</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Warum entstehen im Beweis des Satzes des Thales (mit der Hilfslinie MC) zwei gleichschenklige Dreiecke?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-correct="true" data-ok="Perfekt! Alle Punkte auf dem Kreis haben denselben Abstand r zum Mittelpunkt M → MA = MB = MC = r.">Weil MA, MB und MC alle der Radius r desselben Kreises sind – also gleich lang!</button>
+            <button type="button" class="mc-option" data-hint="Man muss C nicht genau in die Mitte setzen – der Beweis klappt für JEDEN Punkt C auf dem Halbkreis!">Nur wenn man C genau in die Mitte legt.</button>
+            <button type="button" class="mc-option" data-hint="Der Grund liegt in den gleich langen Radien MA, MB und MC.">Weil jedes Dreieck gleichschenklig ist.</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Du konstruierst die Tangenten von Punkt P außerhalb an einen Kreis um M. Über welcher Strecke zeichnest du den Thaleskreis?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Der Thaleskreis braucht zwei feste Endpunkte – das sind M und P!">Über dem Radius r des kleinen Kreises.</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Volltreffer! Erst MP halbieren (Mittelpunkt N), dann den Thaleskreis um N durch M und P schlagen → Schnittpunkte T₁ und T₂!">Über der Verbindungsstrecke MP (mit Mittelpunkt N von MP).</button>
+            <button type="button" class="mc-option" data-hint="P ist ein Endpunkt des Durchmessers, nicht der Mittelpunkt des Thaleskreises.">Um P herum als Mittelpunkt.</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Winkel &amp; Radien am Thaleskreis berechnen</h3>
+        <p style="margin-top:0;">In allen Aufgaben liegt Punkt <strong>C</strong> auf dem Thaleskreis über der Strecke <strong>AB</strong> (also <span class="math-expr">γ = 90°</span>)!</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k19-q1">a) Gegeben ist <strong>α = 35°</strong>. Wie groß ist <strong>β</strong> (in °)?</label>
+            <input id="k19-q1" class="math-input" type="text" placeholder="in °" data-mode="number" data-answer="55" data-hint="Da γ = 90° ist, ergänzen sich α und β zusammen zu 90°: 90° - 35°.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k19-q2">b) Gegeben ist <strong>β = 28°</strong>. Wie groß ist <strong>α</strong> (in °)?</label>
+            <input id="k19-q2" class="math-input" type="text" placeholder="in °" data-mode="number" data-answer="62" data-hint="Rechne 90° - 28° (oder 180° - 90° - 28°).">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k19-q3">c) Mit der Hilfslinie MC: Wenn <strong>α = 32°</strong> ist, wie groß ist der linke Teilwinkel <strong>∠ACM</strong> bei C (in °)?</label>
+            <input id="k19-q3" class="math-input" type="text" placeholder="in °" data-mode="number" data-answer="32" data-hint="Das Teildreieck AMC ist gleichschenklig (MA = MC = r) → Basiswinkel sind gleich groß!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k19-q4">d) Wie groß ist dann im selben Dreieck der rechte Teilwinkel <strong>∠MCB</strong> bei C (in °)?</label>
+            <input id="k19-q4" class="math-input" type="text" placeholder="in °" data-mode="number" data-answer="58" data-hint="Beide Teilwinkel bei C ergeben zusammen γ = 90°: Rechne 90° - 32°.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k19-q5">e) Ein rechtwinkliges Dreieck (<span class="math-expr">γ = 90°</span>) hat die längste Seite <strong>AB = 12 cm</strong>. Welchen <strong>Radius r</strong> (in cm) hat sein Thaleskreis?</label>
+            <input id="k19-q5" class="math-input" type="text" placeholder="in cm" data-mode="number" data-answer="6" data-hint="AB ist der Durchmesser des Thaleskreises – der Radius ist genau halb so lang!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Ergebnisse prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Mittelpunktswinkel &amp; Tangenten-Winkel berechnen</h3>
+        <p>
+          <strong>Situation 1 (Aufgaben 1–3):</strong> C liegt auf dem Thaleskreis um M mit dem Durchmesser AB und dem Radius <strong>r = 5 cm</strong>. Der Winkel am Mittelpunkt beträgt <strong>∠AMC = 70°</strong>.
+        </p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k19-p1">1. Wie lang ist die Strecke <strong>MC</strong> (in cm)?</label>
+            <input id="k19-p1" class="math-input" type="text" placeholder="in cm" data-mode="number" data-answer="5" data-hint="C liegt auf dem Kreis um M – jeder Abstand vom Mittelpunkt zum Kreis ist der Radius r!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k19-p2">2. Berechne den Winkel <strong>α</strong> (bei A, in °):</label>
+            <input id="k19-p2" class="math-input" type="text" placeholder="in °" data-mode="number" data-answer="55" data-hint="Dreieck AMC ist gleichschenklig (MA = MC) mit Spitzenwinkel 70° bei M: (180° - 70°) : 2.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k19-p3">3. Berechne den Winkel <strong>β</strong> (bei B, in °):</label>
+            <input id="k19-p3" class="math-input" type="text" placeholder="in °" data-mode="number" data-answer="35" data-hint="Im großen Dreieck ABC ist γ = 90°, also β = 90° - α.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k19-p4">4. <strong>Tangenten-Check:</strong> Eine Tangente von P berührt einen Kreis um M im Punkt T. Der Winkel am Mittelpunkt ist <strong>∠TMP = 64°</strong>. Wie groß ist <strong>∠TPM</strong> bei P (in °)?</label>
+            <input id="k19-p4" class="math-input" type="text" placeholder="in °" data-mode="number" data-answer="26" data-hint="Die Tangente steht im Berührpunkt T senkrecht auf dem Radius (∠MTP = 90°). Rechne 180° - 90° - 64°!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Profi-Check prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> Im Dreieck <span class="math-expr">AMC</span> sind die Schenkel <span class="math-expr">MA = MC = 5 cm</span>. Die beiden Basiswinkel bei A und C teilen sich also <span class="math-expr">180° - 70° = 110°</span>!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> Zu Aufgabe 4: Das Dreieck <span class="math-expr">MTP</span> ist bei <span class="math-expr">T</span> rechtwinklig (<span class="math-expr">90°</span>), weil eine Tangente immer senkrecht auf dem Radius steht!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) <span class="math-expr">MC = r = 5 cm</span> · 2) <span class="math-expr">α = (180° - 70°) : 2 = 55°</span> · 3) <span class="math-expr">β = 90° - 55° = 35°</span> · 4) <span class="math-expr">∠TPM = 90° - 64° = 26°</span> (Probe: <span class="math-expr">90° + 64° + 26° = 180°</span> ✓).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>Satz des Thales:</strong> Liegt <span class="math-expr">C</span> auf dem Halbkreis über <span class="math-expr">AB</span>, dann ist <span class="math-expr">γ = 90°</span> (und umgekehrt!).</li>
+          <li><strong>Beweis-Idee:</strong> Hilfslinie <span class="math-expr">MC = r</span> zerlegt das Dreieck in zwei gleichschenklige Dreiecke → <span class="math-expr">γ = α + β</span> → <span class="math-expr">2γ = 180°</span> → <span class="math-expr">γ = 90°</span>.</li>
+          <li><strong>Tangente von P an Kreis um M:</strong> 1) <span class="math-expr">MP</span> zeichnen · 2) Mittelpunkt <span class="math-expr">N</span> von <span class="math-expr">MP</span> finden · 3) Thaleskreis um <span class="math-expr">N</span> liefert Berührpunkte <span class="math-expr">T₁, T₂</span> · 4) Geraden <span class="math-expr">PT₁</span> und <span class="math-expr">PT₂</span> zeichnen!</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt beim Satz des Thales und bei Tangenten?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Ich verstehe den Thales-Beweis, berechne Winkel und kann Tangenten konstruieren.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Der 90°-Winkel ist klar, die Tangentenkonstruktion übe ich noch einmal auf Papier.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Ich möchte Beweis und Tangentenkonstruktion noch einmal Schritt für Schritt durchgehen.</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="k18-besondere-dreiecke-kehrsatz.html">← Zurück zu K18 · Besondere Dreiecke</a>
+        <a class="btn btn--primary" href="k20-umkreis-inkreis-konstruktionen.html">Weiter zu K20 · Umkreis, Inkreis &amp; Planfigur →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

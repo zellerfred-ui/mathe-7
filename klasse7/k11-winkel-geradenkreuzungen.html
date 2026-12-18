@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K11 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 2.2): Scheitelwinkel, Nebenwinkel, Stufenwinkel und Wechselwinkel an Geradenkreuzungen erkennen und berechnen.">
+  <title>K11 · Winkel-Detektiv an Geradenkreuzungen – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k11">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="k01-variablen-terme.html">Modul K1</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 2.2 · Winkel an Geraden</span>
+        <span>/</span>
+        <strong>K11 · Geradenkreuzungen</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K11 · LehrplanPLUS Mathematik 7 (M7 2.2)</p>
+      <h1>Winkel-Detektiv an Geradenkreuzungen</h1>
+      <p class="lead">
+        Ein einziger gemessener Winkel reicht aus, um an zwei parallelen Geraden sofort <strong>alle 7 anderen Winkel</strong> auszurechnen – ganz ohne Geodreieck!
+        Mit unseren drei Buchstaben-Tricks <strong>X, F und Z</strong> wirst du zum echten Winkel-Detektiv.
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 2.2 · Winkelgesetze</span>
+        <span><strong>Zeitbedarf:</strong> ca. 20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du erkennst <strong>Scheitelwinkel (X)</strong> und <strong>Nebenwinkel (180°)</strong> an jeder beliebigen Geradenkreuzung.</li>
+          <li>Du nutzt <strong>Stufenwinkel (F)</strong> und <strong>Wechselwinkel (Z)</strong>, wenn zwei Geraden parallel sind (<span class="math-expr">g ∥ h</span>).</li>
+          <li>Du prüfst andersherum über Stufen- oder Wechselwinkel sicher, ob zwei Geraden <strong>wirklich parallel</strong> sind!</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> <a href="../basis/b05-geodreieck-koordinatensystem.html">B5 · Geodreieck &amp; Winkel</a>
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – drehe gleich im Mitmach-Labor die Schnittgerade!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Bild</a>
+        <a href="#erklaerung">2. X-, F- &amp; Z-Tricks + Labor</a>
+        <a href="#falle">3. Typische Falle</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? Drei Buchstaben verraten alle Winkel!</h2>
+      </div>
+      <p>
+        Wo sich zwei gerade Straßen oder Bahngleise kreuzen, entstehen automatisch vier Winkel – und bei zwei parallelen Gleisen sogar <strong>acht Winkel</strong>.
+        Das Geniale daran: Du musst gar nicht alle messen! Es tauchen immer nur <strong>zwei verschiedene Winkelgrößen</strong> auf, die zusammen genau <strong>180°</strong> ergeben!
+      </p>
+
+      <div class="math-display">
+        X: Scheitelwinkel gleich · Nebenwinkel: α + β = 180° · F &amp; Z bei Parallelen: gleich!
+        <small>Merke dir die Buchstaben X, F und Z – sie zeigen dir sofort, welche Winkel Zwillinge sind!</small>
+      </div>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k11-winkel-geradenkreuzungen.svg" alt="Zwei parallele Geraden g und h geschnitten von einer dritten Geraden mit Übersicht der 4 Winkel-Tricks: X Scheitelwinkel, Nebenwinkel 180 Grad, F Stufenwinkel und Z Wechselwinkel.">
+        <figcaption>
+          <strong>Alle 4 Winkel-Tricks auf einen Blick:</strong> Links an der Doppelkreuzung siehst du, wie die orangefarbenen Winkel alle exakt gleich groß sind,
+          während der türkise Nebenwinkel β sie immer auf 180° ergänzt!
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG & INTERAKTIVES LABOR -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Aha-Erklärung in 3 einfachen Schritten</h2>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">Schritt 1</span>
+          <h3>An JEDER Kreuzung: X &amp; 180°</h3>
+          <p>
+            <strong>Scheitelwinkel (X-Muster)</strong> liegen sich direkt gegenüber und sind <strong>immer gleich groß</strong> (<span class="math-expr">α = α*</span>).
+            <strong>Nebenwinkel</strong> liegen nebeneinander an einer geraden Linie und ergeben zusammen <strong>immer 180°</strong> (<span class="math-expr">α + β = 180°</span>).
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 2</span>
+          <h3>Bei Parallelen (g ∥ h): F &amp; Z</h3>
+          <p>
+            <strong>Stufenwinkel (F-Muster)</strong> liegen an beiden Kreuzungen an genau derselben Position – sie sind bei <span class="math-expr">g ∥ h</span> gleich groß!
+            <strong>Wechselwinkel (Z-Muster)</strong> liegen schräg gegenüber zwischen den Parallelen – ebenfalls genau gleich groß!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 3</span>
+          <h3>Die Parallelitäts-Prüfung!</h3>
+          <p>
+            Das Ganze funktioniert auch <strong>rückwärts als Test</strong>: Sind zwei Stufenwinkel (oder zwei Wechselwinkel) exakt gleich groß,
+            dann weißt du zu 100 %: <strong>g und h sind parallel (<span class="math-expr">g ∥ h</span>)!</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="bomhard-table">
+          <thead>
+            <tr>
+              <th>Winkelpaar</th>
+              <th>Merk-Buchstabe</th>
+              <th>Regel</th>
+              <th>Wann gilt es?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Scheitelwinkel</strong></td>
+              <td><strong>X</strong> (gegenüber)</td>
+              <td>Immer gleich groß (<span class="math-expr">α = α*</span>)</td>
+              <td>An <strong>jeder</strong> Geradenkreuzung</td>
+            </tr>
+            <tr>
+              <td><strong>Nebenwinkel</strong></td>
+              <td><strong>Gerade Linie</strong> (daneben)</td>
+              <td>Summe = <strong>180°</strong> (<span class="math-expr">α + β = 180°</span>)</td>
+              <td>An <strong>jeder</strong> Geradenkreuzung</td>
+            </tr>
+            <tr>
+              <td><strong>Stufenwinkel</strong></td>
+              <td><strong>F</strong> (gleiche Lage)</td>
+              <td>Gleich groß (<span class="math-expr">α = α'</span>)</td>
+              <td><strong>Nur wenn g ∥ h</strong> (und als Test für g ∥ h!)</td>
+            </tr>
+            <tr>
+              <td><strong>Wechselwinkel</strong></td>
+              <td><strong>Z</strong> (schräg gegenüber)</td>
+              <td>Gleich groß (<span class="math-expr">α* = α'</span>)</td>
+              <td><strong>Nur wenn g ∥ h</strong> (und als Test für g ∥ h!)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- INTERAKTIVES LABOR: PARALLELE GERADEN -->
+      <div class="math-lab" data-lab="parallel-angles">
+        <div class="math-lab__header">
+          <h3 class="math-lab__title">Mitmach-Labor: Winkel-Detektiv an Parallelen</h3>
+          <span class="math-lab__badge">Live-Winkelkreuzung</span>
+        </div>
+        <p style="margin-top:0;">
+          Verschiebe den Regler für den Winkel <strong>α</strong> und beobachte, wie sich alle X-, F-, Z- und Nebenwinkel gleichzeitig verändern!
+        </p>
+
+        <div style="display:flex; align-items:center; gap:0.9rem; flex-wrap:wrap; margin:0.6rem 0;">
+          <label for="par-angle-slider"><strong>Winkel α einstellen:</strong></label>
+          <input id="par-angle-slider" type="range" min="35" max="145" step="5" value="60" data-par-angle style="flex:1; min-width:180px; accent-color:#1D8D9E;">
+          <span class="math-expr">α = <span data-par-angle-label>60°</span></span>
+        </div>
+
+        <div class="math-lab__stage" data-lab-stage></div>
+        <div class="math-lab__readout" data-lab-readout></div>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – Typische Falle!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">F- und Z-Winkel sind NUR bei parallelen Geraden gleich groß!</span>
+        <p>
+          Schau in jeder Aufgabe zuerst ganz genau nach, ob im Text wirklich <span class="math-expr">g ∥ h</span> steht!
+          Wenn zwei Geraden <em>nicht</em> parallel sind, gelten zwar weiterhin Scheitelwinkel (X) und Nebenwinkel (180°), aber die Stufen- und Wechselwinkel sind <strong>unterschiedlich groß</strong>!
+        </p>
+        <p>
+          <strong>Zweite Falle:</strong> Nebenwinkel sind <em>nicht</em> gleich groß (außer bei genau 90°), sondern ergänzen sich zu <strong>180°</strong>:
+          Bei <span class="math-expr">α = 60°</span> ist der Nebenwinkel <span class="math-expr">180° − 60° = 120°</span>!
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>X, F, Z oder 180° – erkennst du das Muster?</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. An einer einfachen Geradenkreuzung misst ein Winkel α = 52°. Wie groß ist sein Scheitelwinkel α* direkt gegenüber?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-correct="true" data-ok="Genau! Scheitelwinkel im X-Muster liegen sich gegenüber und sind immer exakt gleich groß (52°).">52°</button>
+            <button type="button" class="mc-option" data-hint="128° (= 180° − 52°) ist der Nebenwinkel daneben, nicht der gegenüberliegende Scheitelwinkel!">128°</button>
+            <button type="button" class="mc-option" data-hint="Scheitelwinkel ergänzen sich nicht zu 90° – sie sind einfach genau gleich groß!">38°</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Zwei parallele Geraden g ∥ h werden von einer dritten Geraden geschnitten. Ein Winkel ist 65°. Wie groß ist sein Stufenwinkel (F-Muster)?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="115° wäre der Nebenwinkel! Stufenwinkel an Parallelen haben dieselbe Lage und dieselbe Größe.">115°</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Richtig! Weil g ∥ h gilt, sind Stufenwinkel im F-Muster immer exakt gleich groß (65°).">65°</button>
+            <button type="button" class="mc-option" data-hint="90° entsteht nur, wenn die Schnittgerade genau senkrecht steht.">90°</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Parallelitäts-Test: Bei zwei Geraden g und h misst du ein Stufenwinkel-Paar mit 71° und 74°. Was beweist das?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Für Parallelität müssten die beiden Stufenwinkel exakt gleich groß sein – 71° und 74° passen nicht zusammen!">g und h sind parallel</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Klasse! Da 71° ≠ 74° ist, laufen g und h leicht aufeinander zu – sie sind also NICHT parallel.">g und h sind NICHT parallel</button>
+            <button type="button" class="mc-option" data-hint="Doch, der Stufenwinkel-Test entscheidet eindeutig über Parallelität!">Man kann nichts über Parallelität sagen</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Fehlende Winkel blitzschnell ausrechnen</h3>
+        <p style="margin-top:0;">Trage die Winkelgrößen in Grad ein (das °-Zeichen darfst du weglassen).</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k11-q1">a) Nebenwinkel berechnen: <strong>α = 48°</strong> &nbsp;→&nbsp; Nebenwinkel β =</label>
+            <input id="k11-q1" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="132" data-hint="Nebenwinkel ergeben zusammen 180°: Rechne 180 − 48.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k11-q2">b) Nebenwinkel berechnen: <strong>α = 125°</strong> &nbsp;→&nbsp; Nebenwinkel β =</label>
+            <input id="k11-q2" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="55" data-hint="Rechne 180 − 125.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k11-q3">c) Es gilt <strong>g ∥ h</strong> und <strong>α = 72°</strong>. Wie groß ist der Wechselwinkel (Z-Winkel) zu α?</label>
+            <input id="k11-q3" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="72" data-hint="Bei parallelen Geraden sind Wechselwinkel (Z-Muster) exakt gleich groß!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k11-q4">d) Weiter bei <strong>g ∥ h</strong> und <strong>α = 72°</strong>: Wie groß ist der Nebenwinkel zu diesem Wechselwinkel?</label>
+            <input id="k11-q4" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="108" data-hint="Der Wechselwinkel ist 72°, sein Nebenwinkel ergänzt ihn auf 180°: 180 − 72 = ?">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k11-q5">e) Ein Winkel und sein Nebenwinkel sind genau gleich groß! Wie groß ist jeder der beiden?</label>
+            <input id="k11-q5" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="90" data-hint="Zusammen sind sie 180° und beide sind gleich groß → 180° : 2.">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Ergebnisse prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Bahnübergang &amp; Winkel-Rätsel mit Gleichung</h3>
+        <p>
+          Ein gerader Fußweg kreuzt zwei parallele Bahngleise (<span class="math-expr">g ∥ h</span>). Oben rechts entsteht ein spitzer Winkel von <strong>37°</strong>.
+        </p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k11-p1">1. Wie groß ist der stumpfe Nebenwinkel links neben dem 37°-Winkel (in °)?</label>
+            <input id="k11-p1" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="143" data-hint="Nebenwinkel auf einer geraden Linie: 180° − 37° = ?">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k11-p2">2. Wie groß ist der Stufenwinkel (F-Winkel) zu den 37° am unteren parallelen Gleis (in °)?</label>
+            <input id="k11-p2" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="37" data-hint="Da die Gleise parallel sind, sind Stufenwinkel genau gleich groß!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k11-p3">3. Detektiv-Rätsel: Zwei Nebenwinkel sind α und 2·α (einer ist doppelt so groß wie der andere). Da α + 2α = 180° gilt: Wie groß ist α (in °)?</label>
+            <input id="k11-p3" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="60" data-hint="Fasse zusammen: 3 · α = 180° → teile durch 3!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k11-p4">4. Und wie groß ist dann der doppelt so große Nebenwinkel 2·α (in °)?</label>
+            <input id="k11-p4" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="120" data-hint="Verdopple dein Ergebnis aus Aufgabe 3 (oder rechne 180° − 60°).">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Profi-Check prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> Am oberen Gleis bilden 37° und der linke Winkel eine gerade Linie (180°). Am unteren Gleis wiederholt sich das Bild dank g ∥ h exakt!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> Bei Aufgabe 3 gilt: 1 Teil (α) + 2 Teile (2α) = 3 gleich große Teile = 180°. Ein Teil ist also 180° : 3!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) 180° − 37° = <strong>143°</strong> · 2) Stufenwinkel = <strong>37°</strong> · 3) 3α = 180° → α = <strong>60°</strong> · 4) 2α = <strong>120°</strong> (Probe: 60° + 120° = 180° ✓).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>Scheitelwinkel (X):</strong> Gegenüber an einer Kreuzung → <strong>immer gleich groß</strong>.</li>
+          <li><strong>Nebenwinkel:</strong> Nebeneinander auf einer Geraden → zusammen <strong>immer 180°</strong>.</li>
+          <li><strong>Stufenwinkel (F) &amp; Wechselwinkel (Z):</strong> Bei <strong>parallelen Geraden (g ∥ h)</strong> gleich groß – und umgekehrt der Beweis dafür, dass g ∥ h gilt!</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt als Winkel-Detektiv?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Ich erkenne X-, F- und Z-Winkel sofort und kann fehlende Winkel sicher ausrechnen.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Scheitel- und Nebenwinkel klappen gut, bei Stufen- und Wechselwinkeln schaue ich noch genau hin.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Ich möchte die Winkel-Muster an parallelen Geraden noch einmal gemeinsam üben.</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="k10-haus-der-vierecke.html">← Zurück zu K10 · Das Haus der Vierecke</a>
+        <a class="btn btn--primary" href="k12-winkelsumme-dreieck-vieleck.html">Weiter zu K12 · Winkelsumme im Dreieck &amp; Vieleck →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

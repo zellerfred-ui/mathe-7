@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K12 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 2.2): Beweis der Innenwinkelsumme im Dreieck (180°) und Formel für Vielecke (n − 2) · 180°.">
+  <title>K12 · Winkelsumme im Dreieck (180°) &amp; Vieleck – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k12">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="k01-variablen-terme.html">Modul K1</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 2.2 · Winkelsummen</span>
+        <span>/</span>
+        <strong>K12 · Dreieck &amp; Vieleck</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K12 · LehrplanPLUS Mathematik 7 (M7 2.2)</p>
+      <h1>Winkelsumme im Dreieck (180°) &amp; Vieleck</h1>
+      <p class="lead">
+        Egal ob winzig klein, riesengroß, spitz oder ganz flach: Die drei Innenwinkel jedes Dreiecks ergeben zusammen immer exakt <strong>180°</strong>!
+        Heute erlebst du deinen ersten echten <strong>mathematischen Beweis</strong> – und eroberst damit sofort Viereck, Fünfeck, Sechseck und jedes beliebige n-Eck!
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 2.2 · Winkelsummen &amp; Beweisen</span>
+        <span><strong>Zeitbedarf:</strong> ca. 20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du verstehst den <strong>Beweis der Innenwinkelsumme im Dreieck (180°)</strong> mit paralleler Hilfslinie und Wechselwinkeln.</li>
+          <li>Du kennst den Unterschied zwischen einem <strong>Fundamentalsatz</strong> und einem <strong>abgeleiteten (bewiesenen) Satz</strong>.</li>
+          <li>Du zerlegst Vielecke in Dreiecke und berechnest jede Winkelsumme mit <span class="math-expr">(n − 2) · 180°</span>.</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> <a href="k11-winkel-geradenkreuzungen.html">K11 · Winkel an Geradenkreuzungen</a>
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – schau dir zuerst den genialen Hilfslinien-Trick an!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Beweisbild</a>
+        <a href="#erklaerung">2. Beweis &amp; Vieleck-Trick</a>
+        <a href="#falle">3. Typische Falle</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? Der geniale Hilfslinien-Beweis!</h2>
+      </div>
+      <p>
+        Vielleicht hast du schon einmal die drei Ecken eines Papier-Dreiecks abgerissen und aneinandergelegt – schwupps, sie bilden eine gerade Linie (<strong>180°</strong>)!
+        Aber stimmt das wirklich für <strong>jedes</strong> Dreieck auf der ganzen Welt? Mit einer einzigen <strong>parallelen Hilfslinie</strong> und unseren Z-Winkeln aus Modul K11 können wir es für immer beweisen!
+      </p>
+
+      <div class="math-display">
+        Dreieck: α + β + γ = 180° &nbsp;·&nbsp; n-Eck: (n − 2) · 180°
+        <small>Aus 180° im Dreieck folgt die Winkelsumme für JEDES Vieleck der Welt!</small>
+      </div>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k12-winkelsumme-dreieck-vieleck.svg" alt="Links: Beweis der Innenwinkelsumme im Dreieck durch parallele Hilfslinie durch C zu AB mit Wechselwinkeln alpha und beta neben gamma als gestreckter Winkel 180 Grad. Rechts: Zerlegung eines Fünfecks in 3 Dreiecke gleich 540 Grad und Formel (n-2) mal 180 Grad.">
+        <figcaption>
+          <strong>Zwei riesige Aha-Momente auf einem Bild:</strong> Links wandern α und β als Wechselwinkel (Z-Winkel) einfach hoch an die Hilfslinie –
+          zusammen mit γ bilden sie eine gerade Linie (= 180°)! Rechts teilt man ein Fünfeck von einer Ecke aus in 3 Dreiecke (= 3 · 180° = 540°).
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Aha-Erklärung in 3 einfachen Schritten</h2>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">Schritt 1</span>
+          <h3>Der 3-Zeilen-Beweis (180°)</h3>
+          <p>
+            1) Zeichne durch die Spitze <span class="math-expr">C</span> eine <strong>Hilfslinie parallel zu AB</strong>.<br>
+            2) Links von <span class="math-expr">γ</span> entsteht der <strong>Wechselwinkel zu α</strong>, rechts von <span class="math-expr">γ</span> der <strong>Wechselwinkel zu β</strong>.<br>
+            3) Zusammen liegen α, γ und β auf einer geraden Linie → <strong>α + β + γ = 180°</strong>!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 2</span>
+          <h3>Fundamentalsatz vs. abgeleiteter Satz</h3>
+          <p>
+            In der Geometrie startet man bei wenigen <strong>Fundamentalsätzen</strong> (Grundregeln, z. B. über parallele Geraden und Wechselwinkel).
+            Alles, was wir daraus logisch neu beweisen – wie die <strong>Winkelsumme 180° im Dreieck</strong> – heißt <strong>abgeleiteter Satz</strong>.
+            Anders als Nachmessen gilt ein Beweis für <em>unendlich viele</em> Dreiecke auf einmal!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 3</span>
+          <h3>Vom Dreieck zum Vieleck!</h3>
+          <p>
+            Zeichne in einem Vieleck von <strong>einer Ecke</strong> aus alle Diagonalen zu den anderen Ecken.
+            Ein <strong>n-Eck</strong> zerfällt so immer in genau <strong>n − 2 Dreiecke</strong>!
+            Jedes Dreieck hat 180° → Winkelsumme = <span class="math-expr">(n − 2) · 180°</span>!
+          </p>
+        </div>
+      </div>
+
+      <h3>Vieleck-Tabelle: Immer 180° mehr pro neuer Ecke!</h3>
+      <div class="table-wrap">
+        <table class="bomhard-table">
+          <thead>
+            <tr>
+              <th>Vieleck</th>
+              <th>Ecken (n)</th>
+              <th>Anzahl Dreiecke (n − 2)</th>
+              <th>Rechnung</th>
+              <th>Innenwinkelsumme</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Dreieck</strong></td>
+              <td>3</td>
+              <td>1</td>
+              <td>1 · 180°</td>
+              <td><strong>180°</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Viereck</strong></td>
+              <td>4</td>
+              <td>2</td>
+              <td>2 · 180°</td>
+              <td><strong>360°</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Fünfeck</strong></td>
+              <td>5</td>
+              <td>3</td>
+              <td>3 · 180°</td>
+              <td><strong>540°</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Sechseck</strong></td>
+              <td>6</td>
+              <td>4</td>
+              <td>4 · 180°</td>
+              <td><strong>720°</strong></td>
+            </tr>
+            <tr>
+              <td><strong>n-Eck (allgemein)</strong></td>
+              <td>n</td>
+              <td>n − 2</td>
+              <td>(n − 2) · 180°</td>
+              <td><strong>(n − 2) · 180°</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – Typische Falle!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">Beim Vieleck das „− 2“ niemals vergessen!</span>
+        <p>
+          Ein klassischer Flüchtigkeitsfehler ist es, einfach die Eckenzahl <span class="math-expr">n</span> mit 180° malzunehmen.
+          Aber mach kurz den <strong>Dreieck-Test</strong>: Bei <span class="math-expr">n = 3</span> wäre <span class="math-expr">3 · 180° = 540°</span> – viel zu groß!
+          Erst mit <span class="math-expr">(3 − 2) · 180° = 1 · 180° = 180°</span> stimmt es!
+        </p>
+        <p>
+          <strong>Zweite Falle:</strong> Ein Dreieck kann <strong>höchstens EINEN rechten (90°) oder stumpfen (&gt; 90°) Winkel</strong> haben –
+          bei zwei rechten Winkeln wären schon 180° verbraucht, und für den dritten Winkel blieben 0° übrig!
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Beweis &amp; Logik verstanden?</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. Im Beweis der Dreiecks-Winkelsumme zeichnen wir durch C eine Parallele zu AB. Welche Winkelregel holt α und β nach oben neben γ?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-correct="true" data-ok="Genau! Die Z-Muster (Wechselwinkel an Parallelen) bringen α und β exakt neben γ auf die gerade Linie!">Wechselwinkel (Z-Winkel) an Parallelen</button>
+            <button type="button" class="mc-option" data-hint="Scheitelwinkel bleiben an derselben Kreuzung – sie wandern nicht von den Ecken A und B nach oben zu C!">Scheitelwinkel (X-Winkel)</button>
+            <button type="button" class="mc-option" data-hint="Dass die drei Winkel oben 180° ergeben, ist der letzte Schritt – aber zuerst wandern α und β als Wechselwinkel hoch!">Rechte Winkel</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Warum reicht es in der Mathematik nicht aus, einfach drei Dreiecke mit dem Geodreieck nachzumessen?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Geodreiecke sind super für Zeichnungen – aber es gibt unendlich viele mögliche Dreiecke!">Weil Geodreiecke immer falsch sind</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Super erklärt! Messen überprüft immer nur einzelne Beispiele (und hat Messungenauigkeiten) – ein Beweis gilt dagegen garantiert für ALLE Dreiecke!">Weil Messen nur einzelne Beispiele prüft – ein Beweis aber für ALLE Dreiecke gilt!</button>
+            <button type="button" class="mc-option" data-hint="In der ebenen Geometrie ist die Winkelsumme immer exakt 180°, niemals 190°.">Weil die Winkelsumme manchmal 190° beträgt</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Kann es ein Dreieck mit zwei rechten Winkeln (90° und 90°) geben?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Rechne nach: 90° + 90° + 10° = 190° – das überschreitet die erlaubten 180°!">Ja, dann ist der dritte Winkel einfach 10°</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Volltreffer! 90° + 90° sind schon 180° – für den dritten Winkel blieben 0° übrig, also schließt sich kein Dreieck!">Nein, denn 90° + 90° sind schon 180° – für den 3. Winkel blieben 0°!</button>
+            <button type="button" class="mc-option" data-hint="Die Seitenlängen ändern nichts an der Innenwinkelsumme von 180°.">Ja, wenn die Seiten nur lang genug sind</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Fehlende Winkel in Dreiecken &amp; Vielecken berechnen</h3>
+        <p style="margin-top:0;">Trage die gesuchte Gradzahl ein (ohne ° reicht völlig).</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k12-q1">a) Im Dreieck sind <strong>α = 55°</strong> und <strong>β = 65°</strong>. Wie groß ist <strong>γ</strong>?</label>
+            <input id="k12-q1" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="60" data-hint="Addiere erst 55° + 65° = 120° und ziehe das von 180° ab!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k12-q2">b) Im rechtwinkligen Dreieck sind <strong>γ = 90°</strong> und <strong>α = 34°</strong>. Wie groß ist <strong>β</strong>?</label>
+            <input id="k12-q2" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="56" data-hint="180° − 90° = 90°, und dann 90° − 34° = ?">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k12-q3">c) Gleichschenkliges Dreieck: Die beiden Basiswinkel sind gleich groß (<strong>α = β = 72°</strong>). Wie groß ist <strong>γ</strong>?</label>
+            <input id="k12-q3" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="36" data-hint="Erst 72° + 72° = 144°, dann 180° − 144° = ?">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k12-q4">d) Im Viereck (Summe 360°) sind drei Winkel <strong>85°</strong>, <strong>95°</strong> und <strong>110°</strong>. Wie groß ist der 4. Winkel <strong>δ</strong>?</label>
+            <input id="k12-q4" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="70" data-hint="Addiere 85° + 95° + 110° = 290° und rechne 360° − 290°!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k12-q5">e) Wie groß ist die gesamte Innenwinkelsumme in einem <strong>Sechseck</strong> (n = 6)?</label>
+            <input id="k12-q5" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="720" data-hint="Formel (n − 2) · 180° → (6 − 2) · 180° = 4 · 180°.">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Ergebnisse prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Vieleck-Profi: Stoppschild (Achteck), Fünfeck &amp; Dreiecks-Rätsel</h3>
+        <p>
+          Ein Stoppschild hat <strong>8 Ecken</strong> (ein Achteck). Knacke alle vier Profi-Fragen!
+        </p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k12-p1">1. In wie viele Dreiecke lässt sich ein <strong>Achteck</strong> (n = 8) von einer Ecke aus zerlegen?</label>
+            <input id="k12-p1" class="math-input" type="text" placeholder="Anzahl Dreiecke" data-mode="number" data-answer="6" data-hint="Nutze die Formel n − 2 für n = 8!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k12-p2">2. Wie groß ist die gesamte Innenwinkelsumme eines <strong>Achtecks</strong> (in °)?</label>
+            <input id="k12-p2" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="1080" data-hint="Multipliziere die 6 Dreiecke mit 180°: 6 · 180° = ?">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k12-p3">3. Ein regelmäßiges <strong>Fünfeck</strong> hat 5 genau gleich große Innenwinkel (Summe 540°). Wie groß ist EIN Innenwinkel (in °)?</label>
+            <input id="k12-p3" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="108" data-hint="Teile die gesamte Winkelsumme 540° gerecht durch 5!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k12-p4">4. Dreiecks-Rätsel: Ein Winkel misst <strong>30°</strong>. Die anderen beiden Winkel sind genau gleich groß. Wie groß ist jeder von ihnen (in °)?</label>
+            <input id="k12-p4" class="math-input" type="text" placeholder="Grad" data-mode="number" data-answer="75" data-hint="Erst 180° − 30° = 150°, dann diese 150° gerecht durch 2 teilen!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Profi-Check prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> Für das Achteck gilt <span class="math-expr">n = 8</span> → <span class="math-expr">n − 2 = 6</span> Dreiecke → <span class="math-expr">6 · 180°</span> (Tipp: 6 · 100 + 6 · 80).
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> Beim regelmäßigen Fünfeck rechnest du <span class="math-expr">540° : 5</span>. Beim Dreiecks-Rätsel bleiben nach 30° noch <span class="math-expr">150°</span> für zwei gleiche Winkel übrig!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) 8 − 2 = <strong>6</strong> Dreiecke · 2) 6 · 180° = <strong>1080°</strong> · 3) 540° : 5 = <strong>108°</strong> · 4) (180° − 30°) : 2 = <strong>75°</strong> (Probe: 30° + 75° + 75° = 180° ✓).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>Innenwinkelsumme im Dreieck:</strong> Immer <span class="math-expr">α + β + γ = 180°</span> (bewiesen mit paralleler Hilfslinie &amp; Wechselwinkeln).</li>
+          <li><strong>Beweis vs. Messen:</strong> Ein abgeleiteter Satz wird aus Fundamentalsätzen logisch bewiesen – er gilt für <em>alle</em> Figuren ohne Ausnahme!</li>
+          <li><strong>Vieleck-Formel:</strong> Jedes n-Eck zerfällt in <span class="math-expr">n − 2</span> Dreiecke → Winkelsumme = <span class="math-expr">(n − 2) · 180°</span> (Viereck 360°, Fünfeck 540°, Sechseck 720°).</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt bei Winkelsummen im Dreieck und Vieleck?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Ich kann den 180°-Beweis erklären und alle Winkel im Dreieck und n-Eck sicher berechnen.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Rechnen klappt super, den Beweis mit der Hilfslinie schaue ich mir noch einmal kurz an.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Ich möchte den Beweis und die Vieleck-Formel noch einmal zusammen durchgehen.</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="k11-winkel-geradenkreuzungen.html">← Zurück zu K11 · Winkel an Geradenkreuzungen</a>
+        <a class="btn btn--primary" href="k13-gleichungen-waage.html">Weiter zu K13 · Gleichungen lösen mit dem Waagen-Modell →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

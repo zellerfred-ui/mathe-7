@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Winkelpaare an parallelen Geraden: Scheitel-, Neben-, Stufen- und Wechselwinkel">
+
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FEF4EA"/>
+    </linearGradient>
+    <pattern id="softGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#EDE2D6" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgCream)"/>
+  <rect width="960" height="540" fill="url(#softGrid)" opacity="0.55"/>
+  <rect x="18" y="18" width="924" height="504" fill="none" stroke="#E5D6C5" stroke-width="2"/>
+
+
+  <text x="56" y="64" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#212121">Winkel-Detektiv: X-, F- und Z-Muster an Parallelen</text>
+  <line x1="56" y1="80" x2="700" y2="80" stroke="#1D8D9E" stroke-width="3"/>
+  <!-- Parallele Geraden g || h mit Schnittgerade s -->
+  <g transform="translate(60, 108)">
+    <rect width="500" height="384" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <line x1="35" y1="130" x2="465" y2="130" stroke="#212121" stroke-width="3.5"/>
+    <line x1="35" y1="285" x2="465" y2="285" stroke="#212121" stroke-width="3.5"/>
+    <text x="448" y="118" font-family="Arial" font-size="18" font-weight="700" fill="#212121">g</text>
+    <text x="448" y="273" font-family="Arial" font-size="18" font-weight="700" fill="#212121">h (g ∥ h)</text>
+    <line x1="145" y1="360" x2="365" y2="40" stroke="#1D8D9E" stroke-width="3.5"/>
+    <!-- Winkelbögen oben am Schnittpunkt (303, 130) -->
+    <path d="M 343 130 A 40 40 0 0 0 326 97 L 303 130 Z" fill="#E3793F" fill-opacity="0.7"/>
+    <path d="M 263 130 A 40 40 0 0 0 280 163 L 303 130 Z" fill="#E3793F" fill-opacity="0.7"/>
+    <path d="M 326 97 A 40 40 0 0 0 263 130 L 303 130 Z" fill="#009FBC" fill-opacity="0.35"/>
+    <!-- Winkelbögen unten am Schnittpunkt (197, 285) -->
+    <path d="M 237 285 A 40 40 0 0 0 220 252 L 197 285 Z" fill="#E3793F" fill-opacity="0.7"/>
+    <path d="M 157 285 A 40 40 0 0 0 174 318 L 197 285 Z" fill="#E3793F" fill-opacity="0.7"/>
+    <text x="348" y="115" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#c55f28">α</text>
+    <text x="255" y="162" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#c55f28">α*</text>
+    <text x="278" y="106" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#00758b">β</text>
+    <text x="242" y="270" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#c55f28">α'</text>
+    <text x="150" y="318" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="700" fill="#c55f28">α''</text>
+  </g>
+  <!-- Legende rechts -->
+  <g transform="translate(590, 108)">
+    <rect width="314" height="384" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect width="314" height="44" fill="#1D8D9E"/>
+    <text x="18" y="29" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#FFFFFF">Die 4 Winkel-Tricks</text>
+    <rect x="18" y="64" width="278" height="64" fill="#FEF4EA" stroke="#E3793F" stroke-width="2"/>
+    <text x="30" y="90" font-family="Arial" font-size="16" font-weight="700" fill="#212121">X · Scheitelwinkel (α = α*)</text>
+    <text x="30" y="114" font-family="Arial" font-size="14" fill="#454445">Gegenüber → immer gleich groß</text>
+
+    <rect x="18" y="142" width="278" height="64" fill="#eef7f8" stroke="#009FBC" stroke-width="2"/>
+    <text x="30" y="168" font-family="Arial" font-size="16" font-weight="700" fill="#212121">Nebenwinkel (α + β = 180°)</text>
+    <text x="30" y="192" font-family="Arial" font-size="14" fill="#454445">Nebeneinander auf einer Geraden</text>
+
+    <rect x="18" y="220" width="278" height="64" fill="#FEF4EA" stroke="#1D8D9E" stroke-width="2"/>
+    <text x="30" y="246" font-family="Arial" font-size="16" font-weight="700" fill="#212121">F · Stufenwinkel (α = α')</text>
+    <text x="30" y="270" font-family="Arial" font-size="14" fill="#454445">Gleiche Lage bei Parallelen</text>
+
+    <rect x="18" y="298" width="278" height="64" fill="#fdf3ed" stroke="#E3793F" stroke-width="2"/>
+    <text x="30" y="324" font-family="Arial" font-size="16" font-weight="700" fill="#212121">Z · Wechselwinkel (α* = α')</text>
+    <text x="30" y="348" font-family="Arial" font-size="14" fill="#454445">Gegenüber zwischen Parallelen</text>
+  </g>
+
+</svg>

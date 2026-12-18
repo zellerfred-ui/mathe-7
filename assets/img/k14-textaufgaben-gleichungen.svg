@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="4-Schritte-Detektivplan für Textaufgaben mit linearen Gleichungen">
+
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FEF4EA"/>
+    </linearGradient>
+    <pattern id="softGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#EDE2D6" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgCream)"/>
+  <rect width="960" height="540" fill="url(#softGrid)" opacity="0.55"/>
+  <rect x="18" y="18" width="924" height="504" fill="none" stroke="#E5D6C5" stroke-width="2"/>
+
+
+  <text x="56" y="66" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#212121">Der 4-Schritte-Detektivplan für Textaufgaben</text>
+  <line x1="56" y1="82" x2="640" y2="82" stroke="#1D8D9E" stroke-width="3"/>
+  <g transform="translate(46, 126)">
+    <!-- Schritt 1 -->
+    <rect x="0" y="0" width="198" height="330" fill="#FFFFFF" stroke="#1D8D9E" stroke-width="2.5"/>
+    <rect x="0" y="0" width="198" height="46" fill="#1D8D9E"/>
+    <text x="99" y="30" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#FFFFFF">1. Variable x</text>
+    <circle cx="99" cy="118" r="36" fill="#eef7f8" stroke="#1D8D9E" stroke-width="3"/>
+    <text x="99" y="130" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="36" fill="#1D8D9E">x</text>
+    <text x="99" y="196" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="#212121">Was ist gesucht?</text>
+    <text x="99" y="224" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">Lege kurz fest:</text>
+    <text x="99" y="248" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#156d7b">x = Alter von Mia</text>
+    <text x="99" y="274" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">x + 4 = Bruder</text>
+    <!-- Pfeil -->
+    <polygon points="205,165 222,155 222,175" fill="#BE8A6B" transform="rotate(180 213 165)"/>
+    <!-- Schritt 2 -->
+    <g transform="translate(224, 0)">
+      <rect x="0" y="0" width="198" height="330" fill="#FFFFFF" stroke="#009FBC" stroke-width="2.5"/>
+      <rect x="0" y="0" width="198" height="46" fill="#009FBC"/>
+      <text x="99" y="30" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#FFFFFF">2. Gleichung</text>
+      <rect x="26" y="92" width="146" height="52" fill="#FEF4EA" stroke="#009FBC" stroke-width="2.5"/>
+      <text x="99" y="125" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#212121">x + x + 4 = 28</text>
+      <text x="99" y="196" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="#212121">Text übersetzen</text>
+      <text x="99" y="224" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">„zusammen“ → +</text>
+      <text x="99" y="248" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">„doppelt so“ → 2·x</text>
+      <text x="99" y="272" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">„ergeben“ → =</text>
+    </g>
+    <polygon points="429,165 446,155 446,175" fill="#BE8A6B" transform="rotate(180 437 165)"/>
+    <!-- Schritt 3 -->
+    <g transform="translate(448, 0)">
+      <rect x="0" y="0" width="198" height="330" fill="#FFFFFF" stroke="#E3793F" stroke-width="2.5"/>
+      <rect x="0" y="0" width="198" height="46" fill="#E3793F"/>
+      <text x="99" y="30" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#FFFFFF">3. Lösen</text>
+      <text x="99" y="110" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#212121">2x + 4 = 28</text>
+      <text x="99" y="138" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#156d7b">2x = 24</text>
+      <text x="99" y="166" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#c55f28">x = 12</text>
+      <text x="99" y="216" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="#212121">Waagen-Regel</text>
+      <text x="99" y="244" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">Erst zusammenfassen,</text>
+      <text x="99" y="266" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">dann Schritt für Schritt!</text>
+    </g>
+    <polygon points="653,165 670,155 670,175" fill="#BE8A6B" transform="rotate(180 661 165)"/>
+    <!-- Schritt 4 -->
+    <g transform="translate(672, 0)">
+      <rect x="0" y="0" width="198" height="330" fill="#FFFFFF" stroke="#1b6e56" stroke-width="2.5"/>
+      <rect x="0" y="0" width="198" height="46" fill="#1b6e56"/>
+      <text x="99" y="30" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#FFFFFF">4. Antwort</text>
+      <circle cx="99" cy="118" r="34" fill="#ebf7f3" stroke="#1b6e56" stroke-width="3"/>
+      <path d="M 83 118 L 94 130 L 117 105" fill="none" stroke="#1b6e56" stroke-width="5"/>
+      <text x="99" y="196" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="#212121">Passt es zum Text?</text>
+      <text x="99" y="224" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">Mia: 12 Jahre</text>
+      <text x="99" y="248" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">Bruder: 16 Jahre</text>
+      <text x="99" y="274" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#1b6e56">12 + 16 = 28 ✓</text>
+    </g>
+  </g>
+
+</svg>

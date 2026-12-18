@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Beweis der Winkelsumme im Dreieck und Zerlegung eines Fünfecks">
+
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FEF4EA"/>
+    </linearGradient>
+    <pattern id="softGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#EDE2D6" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgCream)"/>
+  <rect width="960" height="540" fill="url(#softGrid)" opacity="0.55"/>
+  <rect x="18" y="18" width="924" height="504" fill="none" stroke="#E5D6C5" stroke-width="2"/>
+
+
+  <text x="56" y="64" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#212121">Warum ergeben α + β + γ im Dreieck immer 180°?</text>
+  <line x1="56" y1="80" x2="680" y2="80" stroke="#1D8D9E" stroke-width="3"/>
+  <!-- Links: Beweis mit paralleler Hilfslinie -->
+  <g transform="translate(56, 110)">
+    <rect width="465" height="380" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect width="465" height="44" fill="#1D8D9E"/>
+    <text x="18" y="29" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">Der geniale Hilfslinien-Beweis</text>
+    <!-- Parallele durch C -->
+    <line x1="40" y1="120" x2="425" y2="120" stroke="#E3793F" stroke-width="3" stroke-dasharray="8 5"/>
+    <text x="330" y="108" font-family="Arial" font-size="14" font-weight="700" fill="#c55f28">Hilfslinie ∥ AB</text>
+    <!-- Dreieck ABC -->
+    <polygon points="85,315 390,315 220,120" fill="#FEF4EA" stroke="#212121" stroke-width="3"/>
+    <!-- Winkel oben an C: α + γ + β = 180° -->
+    <path d="M 162 120 A 58 58 0 0 0 182 163 L 220 120 Z" fill="#1D8D9E" fill-opacity="0.7"/>
+    <path d="M 182 163 A 58 58 0 0 0 258 164 L 220 120 Z" fill="#E3793F" fill-opacity="0.7"/>
+    <path d="M 258 164 A 58 58 0 0 0 278 120 L 220 120 Z" fill="#009FBC" fill-opacity="0.7"/>
+    <!-- Winkel unten an A und B -->
+    <path d="M 135 315 A 50 50 0 0 0 118 278 L 85 315 Z" fill="#1D8D9E" fill-opacity="0.7"/>
+    <path d="M 357 277 A 50 50 0 0 0 340 315 L 390 315 Z" fill="#009FBC" fill-opacity="0.7"/>
+    <text x="68" y="325" font-family="Arial" font-size="17" font-weight="700" fill="#212121">A</text>
+    <text x="398" y="325" font-family="Arial" font-size="17" font-weight="700" fill="#212121">B</text>
+    <text x="215" y="106" font-family="Arial" font-size="17" font-weight="700" fill="#212121">C</text>
+    <text x="142" y="302" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#156d7b">α</text>
+    <text x="322" y="302" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#00758b">β</text>
+    <text x="214" y="192" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#c55f28">γ</text>
+    <text x="155" y="150" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#156d7b">α</text>
+    <text x="272" y="150" font-family="Georgia, serif" font-style="italic" font-size="18" fill="#00758b">β</text>
+    <text x="232" y="360" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#212121">Wechselwinkel oben = gestreckter Winkel (180°)</text>
+  </g>
+  <!-- Rechts: Vieleck zerlegen (Fünfeck = 3 Dreiecke) -->
+  <g transform="translate(550, 110)">
+    <rect width="354" height="380" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect width="354" height="44" fill="#E3793F"/>
+    <text x="18" y="29" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">Vieleck-Trick: in Dreiecke teilen</text>
+    <polygon points="177,88 302,165 262,298 92,298 52,165" fill="#FEF4EA" stroke="#212121" stroke-width="3"/>
+    <line x1="92" y1="298" x2="177" y2="88" stroke="#1D8D9E" stroke-width="3" stroke-dasharray="7 4"/>
+    <line x1="92" y1="298" x2="302" y2="165" stroke="#1D8D9E" stroke-width="3" stroke-dasharray="7 4"/>
+    <text x="108" y="182" font-family="Arial" font-size="17" font-weight="700" fill="#156d7b">180°</text>
+    <text x="185" y="182" font-family="Arial" font-size="17" font-weight="700" fill="#c55f28">180°</text>
+    <text x="200" y="265" font-family="Arial" font-size="17" font-weight="700" fill="#00758b">180°</text>
+    <text x="177" y="340" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="#212121">Fünfeck = 3 Dreiecke = 540°</text>
+    <text x="177" y="364" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">Allgemein: (n - 2) · 180°</text>
+  </g>
+
+</svg>

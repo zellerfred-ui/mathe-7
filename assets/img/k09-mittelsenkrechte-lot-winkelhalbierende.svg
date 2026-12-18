@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Grundkonstruktionen: Mittelsenkrechte, Lot und Winkelhalbierende">
+
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FEF4EA"/>
+    </linearGradient>
+    <pattern id="softGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#EDE2D6" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgCream)"/>
+  <rect width="960" height="540" fill="url(#softGrid)" opacity="0.55"/>
+  <rect x="18" y="18" width="924" height="504" fill="none" stroke="#E5D6C5" stroke-width="2"/>
+
+
+  <text x="56" y="66" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#212121">Die 3 großen Zirkel-Werkzeuge im Überblick</text>
+  <line x1="56" y1="82" x2="620" y2="82" stroke="#1D8D9E" stroke-width="3"/>
+  <!-- 1: Mittelsenkrechte -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="276" height="370" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect x="0" y="0" width="276" height="44" fill="#1D8D9E"/>
+    <text x="16" y="29" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">1. Mittelsenkrechte</text>
+    <line x1="42" y1="215" x2="234" y2="215" stroke="#212121" stroke-width="3"/>
+    <circle cx="42" cy="215" r="5" fill="#212121"/><text x="30" y="238" font-family="Arial" font-size="16" font-weight="700" fill="#212121">A</text>
+    <circle cx="234" cy="215" r="5" fill="#212121"/><text x="230" y="238" font-family="Arial" font-size="16" font-weight="700" fill="#212121">B</text>
+    <path d="M 110 100 A 130 130 0 0 1 110 328" fill="none" stroke="#009FBC" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M 166 100 A 130 130 0 0 0 166 328" fill="none" stroke="#009FBC" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="138" y1="80" x2="138" y2="330" stroke="#E3793F" stroke-width="3.5"/>
+    <rect x="138" y="199" width="16" height="16" fill="none" stroke="#E3793F" stroke-width="2"/>
+    <text x="138" y="352" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">Gleich weit von A und B</text>
+  </g>
+  <!-- 2: Lot -->
+  <g transform="translate(342, 114)">
+    <rect x="0" y="0" width="276" height="370" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect x="0" y="0" width="276" height="44" fill="#009FBC"/>
+    <text x="16" y="29" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">2. Lot (kürzester Weg)</text>
+    <line x1="28" y1="265" x2="248" y2="265" stroke="#212121" stroke-width="3"/>
+    <text x="234" y="255" font-family="Arial" font-size="15" font-weight="700" fill="#212121">g</text>
+    <circle cx="138" cy="118" r="6" fill="#1D8D9E"/><text x="150" y="116" font-family="Arial" font-size="16" font-weight="700" fill="#1D8D9E">P</text>
+    <path d="M 55 248 A 168 168 0 0 0 221 248" fill="none" stroke="#009FBC" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="138" y1="118" x2="138" y2="295" stroke="#E3793F" stroke-width="3.5"/>
+    <rect x="138" y="249" width="16" height="16" fill="none" stroke="#E3793F" stroke-width="2"/>
+    <text x="138" y="352" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">Senkrecht (90°) von P auf g</text>
+  </g>
+  <!-- 3: Winkelhalbierende -->
+  <g transform="translate(638, 114)">
+    <rect x="0" y="0" width="276" height="370" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect x="0" y="0" width="276" height="44" fill="#E3793F"/>
+    <text x="16" y="29" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#FFFFFF">3. Winkelhalbierende</text>
+    <line x1="46" y1="285" x2="240" y2="285" stroke="#212121" stroke-width="3"/>
+    <line x1="46" y1="285" x2="178" y2="96" stroke="#212121" stroke-width="3"/>
+    <path d="M 136 285 A 90 90 0 0 0 98 211" fill="none" stroke="#009FBC" stroke-width="2.2" stroke-dasharray="5 4"/>
+    <line x1="46" y1="285" x2="235" y2="172" stroke="#1D8D9E" stroke-width="3.5"/>
+    <circle cx="46" cy="285" r="5" fill="#212121"/><text x="28" y="298" font-family="Arial" font-size="16" font-weight="700" fill="#212121">S</text>
+    <text x="138" y="352" text-anchor="middle" font-family="Arial" font-size="14" fill="#454445">Teilt den Winkel genau halb</text>
+  </g>
+
+</svg>

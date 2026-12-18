@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K5 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 1.2): Plusklammer, Minusklammer (Vorzeichen-Dreher) und Distributivgesetz anschaulich am Rechteck.">
+  <title>K5 · Klammern auflösen &amp; Ausmultiplizieren – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k05">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="k04-terme-potenzen-zusammenfassen.html">Modul K4</a>
+        <a href="k06-ausklammern-summen-multiplizieren.html">Modul K6</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 1.2 · Terme umformen</span>
+        <span>/</span>
+        <strong>K5 · Klammern &amp; Ausmultiplizieren</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K5 · LehrplanPLUS Mathematik 7 (M7 1.2)</p>
+      <h1>Klammern auflösen &amp; Ausmultiplizieren</h1>
+      <p class="lead">
+        Klammern sind wie Geschenkpakete: Manchmal darfst du sie einfach öffnen (<strong>Plusklammer</strong>),
+        manchmal dreht ein Minus davor alle Vorzeichen um (<strong>Vorzeichen-Dreher</strong>) – und beim <strong>Ausmultiplizieren</strong> hilft dir ein einfaches Rechteck!
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 1.2 · Klammerregeln &amp; Distributivgesetz</span>
+        <span><strong>Zeitbedarf:</strong> ca. 20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du löst <strong>Plusklammern</strong> und <strong>Minusklammern</strong> sicher auf – ohne ein Vorzeichen zu übersehen.</li>
+          <li>Du verstehst das <strong>Distributivgesetz</strong> <span class="math-expr">a · (b + c) = a · b + a · c</span> anschaulich am Rechteck-Labor.</li>
+          <li>Du multiplizierst Klammern auch mit Variablen und negativen Faktoren sauber aus und fasst danach zusammen.</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> Für negative Faktoren wie <span class="math-expr">(−2) · (−5) = +10</span> hilft dir bei Bedarf <a href="../basis/b01-negative-zahlen.html">B1 · Negative Zahlen</a>.
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – probiere zuerst das Rechteck-Labor zum Ausmultiplizieren aus!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Bild</a>
+        <a href="#erklaerung">2. Aha-Erklärung &amp; Labor</a>
+        <a href="#falle">3. Typische Falle</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? Ein Rechteck erklärt das Ausmultiplizieren</h2>
+      </div>
+      <p>
+        Stell dir zwei nebeneinander liegende Teppiche im Kinderzimmer vor: Beide sind genau <strong>a</strong> Meter tief.
+        Der linke Teppich ist <strong>b</strong> Meter breit, der rechte <strong>c</strong> Meter breit.
+        Wie groß ist die Gesamtfläche? Du kannst auf <strong>zwei Arten</strong> rechnen – und beide ergeben haargenau dieselbe Fläche:
+      </p>
+
+      <div class="math-display">
+        a · (b + c) &nbsp;=&nbsp; a · b + a · c
+        <small>Gesamtes Rechteck (Höhe a · Gesamtbreite b + c) = linkes Teilrechteck (a · b) + rechtes Teilrechteck (a · c)</small>
+      </div>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k05-klammern-ausmultiplizieren.jpg" alt="Zweigeteiltes Rechteck zur Veranschaulichung des Distributivgesetzes a mal (b + c) gleich ab + ac.">
+        <figcaption>
+          <strong>Das Verteilungsgesetz (Distributivgesetz) zum Anfassen:</strong> Der Faktor <span class="math-expr">a</span> vor der Klammer
+          wird fair an <strong>jedes Glied in der Klammer</strong> verteilt – erst an <span class="math-expr">b</span>, dann an <span class="math-expr">c</span>!
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG & LABOR -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Aha-Erklärung in 3 einfachen Schritten</h2>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">Schritt 1</span>
+          <h3>Plusklammer: einfach weglassen</h3>
+          <p>
+            Steht ein <strong>+</strong> direkt vor einer Klammer, bleibt innen alles genau so, wie es ist:<br>
+            <span class="math-expr">5x + (2x − 3) = 5x + 2x − 3 = 7x − 3</span>.<br>
+            Die freundliche Klammer verschwindet spurlos!
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 2</span>
+          <h3>Minusklammer: der Vorzeichen-Dreher</h3>
+          <p>
+            Steht ein <strong>−</strong> vor der Klammer, dreht es das Vorzeichen von <strong>JEDEM Glied innen</strong> um (<span class="math-expr">+</span> wird <span class="math-expr">−</span>, <span class="math-expr">−</span> wird <span class="math-expr">+</span>):<br>
+            <span class="math-expr">8x − (3x − 4) = 8x − 3x + 4 = 5x + 4</span>.
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 3</span>
+          <h3>Ausmultiplizieren: bei jedem anklopfen</h3>
+          <p>
+            Steht eine Zahl oder Variable mal einer Klammer, multiplizierst du sie mit <strong>jedem Glied</strong> in der Klammer:<br>
+            <span class="math-expr">3 · (x + 2) = 3x + 6</span><br>
+            <span class="math-expr">−2 · (x − 5) = −2x + 10</span>.
+          </p>
+        </div>
+      </div>
+
+      <!-- INTERAKTIVES LABOR: FLÄCHEN-PUZZLE (DISTRIBUTIVGESETZ) -->
+      <div class="math-lab" data-lab="area-puzzle" data-puzzle-mode="distributive">
+        <div class="math-lab__header">
+          <h3 class="math-lab__title">Mitmach-Labor: Das Rechteck-Verteilungs-Puzzle</h3>
+          <span class="math-lab__badge">Distributivgesetz live</span>
+        </div>
+        <p style="margin-top:0;">
+          Verschiebe die drei Regler für die Höhe <strong>a</strong> und die beiden Breiten <strong>b</strong> und <strong>c</strong>.
+          Sieh selbst, warum <span class="math-expr">a · (b + c)</span> immer exakt gleich <span class="math-expr">a · b + a · c</span> ist!
+        </p>
+
+        <div style="display:flex; flex-direction:column; gap:0.55rem; margin:0.7rem 0;">
+          <div style="display:flex; align-items:center; gap:0.9rem; flex-wrap:wrap;">
+            <label for="puzzle-a" style="min-width:130px;"><strong>Höhe a:</strong></label>
+            <input id="puzzle-a" type="range" min="2" max="6" value="3" data-puzzle-a style="flex:1; min-width:160px; accent-color:#1D8D9E;">
+            <span class="math-expr">a = <span data-puzzle-a-label>3</span></span>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.9rem; flex-wrap:wrap;">
+            <label for="puzzle-b" style="min-width:130px;"><strong>Breite links (b):</strong></label>
+            <input id="puzzle-b" type="range" min="2" max="8" value="5" data-puzzle-b style="flex:1; min-width:160px; accent-color:#1D8D9E;">
+            <span class="math-expr">b = <span data-puzzle-b-label>5</span></span>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.9rem; flex-wrap:wrap;">
+            <label for="puzzle-c" style="min-width:130px;"><strong>Breite rechts (c):</strong></label>
+            <input id="puzzle-c" type="range" min="1" max="6" value="2" data-puzzle-c style="flex:1; min-width:160px; accent-color:#E3793F;">
+            <span class="math-expr">c = <span data-puzzle-c-label>2</span></span>
+          </div>
+        </div>
+
+        <div class="math-lab__stage" data-lab-stage></div>
+        <div class="math-lab__readout" data-lab-readout></div>
+      </div>
+
+      <h3>4 Fachbegriffe – kurz testen durch Anklicken</h3>
+      <div class="term-controls">
+        <span>Klicke auf eine Karte, um die einfache Erklärung aufzudecken:</span>
+        <div class="btn-row" style="margin-top:0;">
+          <button type="button" class="btn btn--secondary btn--sm" data-term-reveal-all>Alle aufdecken</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-term-hide-all>Alle verdecken</button>
+        </div>
+      </div>
+      <div class="term-grid">
+        <button type="button" class="term-card" data-term-card data-answer="Eine Klammer mit einem Plus davor, z. B. +(2x - 5). Man darf die Klammer einfach weglassen, alle Vorzeichen bleiben gleich.">
+          <span class="term-card__tag">Regel</span>
+          <span class="term-card__front">Plusklammer</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Eine Klammer mit einem Minus davor, z. B. -(x - 4). Das Minus wirkt wie ein Vorzeichen-Dreher auf JEDES Glied in der Klammer: -x + 4!">
+          <span class="term-card__tag">Regel</span>
+          <span class="term-card__front">Minusklammer</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Verteilungsgesetz: a · (b + c) = a · b + a · c (und auch a · (b - c) = a · b - a · c). Der Faktor außen wird mit jedem Glied innen multipliziert.">
+          <span class="term-card__tag">Gesetz</span>
+          <span class="term-card__front">Distributivgesetz</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Ein Minus vor einem Faktor zählt mit! Bei -2 · (x - 5) rechnest du (-2) · x = -2x und (-2) · (-5) = +10 → zusammen -2x + 10.">
+          <span class="term-card__tag">Profi-Trick</span>
+          <span class="term-card__front">Negativer Faktor vor der Klammer</span>
+          <span class="term-card__back"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – Typische Falle!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">Die 2 häufigsten Klammer-Fallen in Schulaufgaben</span>
+        <p>
+          <strong>Falle 1 (Minusklammer):</strong> <span class="math-expr">−(x − 4)</span> ist <strong>NICHT</strong> <span class="math-expr">−x − 4</span>!
+          Der Vorzeichen-Dreher gilt für <em>beide</em> Glieder: aus <span class="math-expr">+x</span> wird <span class="math-expr">−x</span> und aus <span class="math-expr">−4</span> wird <span class="math-expr">+4</span> → richtig ist <span class="math-expr">−x + 4</span>!
+        </p>
+        <p>
+          <strong>Falle 2 (Halb ausmultipliziert):</strong> <span class="math-expr">3 · (x + 2)</span> ist <strong>NICHT</strong> <span class="math-expr">3x + 2</span>!
+          Die 3 muss auch bei der 2 anklopfen: <span class="math-expr">3 · x + 3 · 2 = 3x + 6</span>!
+          Zeichne dir am Anfang gern kleine Bögen (Pfeile) von der 3 zu jedem Glied in der Klammer.
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Fallen-Scanner: Welche Umformung stimmt?</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. Löse die Minusklammer richtig auf: −(x − 4)</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Achtung Falle! Der Vorzeichen-Dreher dreht auch das −4 in +4 um!">−x − 4</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Perfekt! Aus +x wird −x und aus −4 wird +4 → −x + 4.">−x + 4</button>
+            <button type="button" class="mc-option" data-hint="Auch das x vorne bekommt durch das Minus ein Minuszeichen: −x!">x + 4</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Multipliziere richtig aus: 3 · (x + 2)</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Falle! Die 3 muss auch mit der 2 multipliziert werden: 3 · 2 = 6.">3x + 2</button>
+            <button type="button" class="mc-option" data-hint="Fast – aber zwischen 3 und Klammer steht ein Mal, kein Plus! 3 · 2 = 6.">3x + 5</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Volltreffer! 3 · x + 3 · 2 = 3x + 6.">3x + 6</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Löse auf und fasse zusammen: 7a − (2a + 5)</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Denke an den Vorzeichen-Dreher: Aus +5 in der Minusklammer wird −5!">5a + 5</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Klasse! 7a − 2a − 5 = 5a − 5.">5a − 5</button>
+            <button type="button" class="mc-option" data-hint="Vor der Klammer steht ein Minus, also wird 2a abgezogen (7a − 2a = 5a).">9a + 5</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Klammern auflösen &amp; ausmultiplizieren</h3>
+        <p style="margin-top:0;">Löse die Klammer auf und fasse – wenn möglich – direkt zusammen! Für „hoch 2“ nutze <strong>x^2</strong> oder <strong>x²</strong>.</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k5-q1">a) &nbsp;<strong>4 · (x + 3)</strong> =</label>
+            <input id="k5-q1" class="math-input" type="text" placeholder="z. B. 4x + 12" data-mode="expr" data-answer="4x+12|12+4x" data-hint="Rechne 4 · x und 4 · 3!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k5-q2">b) &nbsp;<strong>5 · (2a − 3)</strong> =</label>
+            <input id="k5-q2" class="math-input" type="text" placeholder="Term mit a" data-mode="expr" data-answer="10a-15|-15+10a" data-hint="5 · 2a = 10a und 5 · (−3) = −15.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k5-q3">c) &nbsp;<strong>x · (x + 4)</strong> =</label>
+            <input id="k5-q3" class="math-input" type="text" placeholder="z. B. x^2 + 4x" data-mode="expr" data-answer="x^2+4x|x²+4x|4x+x^2|4x+x²" data-hint="x · x ergibt x², und x · 4 ergibt 4x!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k5-q4">d) &nbsp;<strong>6x + (3x − 2)</strong> =</label>
+            <input id="k5-q4" class="math-input" type="text" placeholder="Term mit x" data-mode="expr" data-answer="9x-2|-2+9x" data-hint="Plusklammer einfach weglassen: 6x + 3x − 2 = 9x − 2.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k5-q5">e) &nbsp;<strong>9a − (4a − 7)</strong> =</label>
+            <input id="k5-q5" class="math-input" type="text" placeholder="Term mit a" data-mode="expr" data-answer="5a+7|7+5a" data-hint="Minusklammer dreht beide Zeichen: 9a − 4a + 7 = 5a + 7!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Antworten prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Negative Faktoren &amp; doppelte Klammern meistern</h3>
+        <p style="margin-top:0;">Erst sauber alle Klammern auflösen, dann gleichartige Glieder zusammenfassen!</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k5-p1">1. &nbsp;<strong>−2 · (x − 5)</strong> =</label>
+            <input id="k5-p1" class="math-input" type="text" placeholder="Term mit x" data-mode="expr" data-answer="-2x+10|10-2x" data-hint="(−2) · x = −2x und (−2) · (−5) = +10 (Minus mal Minus = Plus!).">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k5-p2">2. &nbsp;<strong>3 · (x + 2) + 2 · (x − 1)</strong> =</label>
+            <input id="k5-p2" class="math-input" type="text" placeholder="Term mit x" data-mode="expr" data-answer="5x+4|4+5x" data-hint="Erst einzeln ausmultiplizieren: 3x + 6 + 2x − 2, dann zusammenfassen.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k5-p3">3. &nbsp;<strong>4 · (2a − 1) − (3a − 5)</strong> =</label>
+            <input id="k5-p3" class="math-input" type="text" placeholder="Term mit a" data-mode="expr" data-answer="5a+1|1+5a" data-hint="8a − 4 − 3a + 5 → erst die a-Glieder (8a − 3a), dann die Zahlen (−4 + 5)!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k5-p4">4. &nbsp;<strong>2x · (3x − 4) + 5x</strong> =</label>
+            <input id="k5-p4" class="math-input" type="text" placeholder="z. B. 6x^2 - 3x" data-mode="expr" data-answer="6x^2-3x|6x²-3x|-3x+6x^2|-3x+6x²" data-hint="2x · 3x = 6x² und 2x · (−4) = −8x. Danach −8x + 5x = −3x!">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Profi-Check prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> Schreibe bei längeren Termen immer einen Zwischenschritt ohne Klammern auf, bevor du zusammenfasst!
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> Zwischenschritte: 2) <span class="math-expr">3x + 6 + 2x − 2</span> · 3) <span class="math-expr">8a − 4 − 3a + 5</span> · 4) <span class="math-expr">6x² − 8x + 5x</span>.
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) <strong>−2x + 10</strong> · 2) <strong>5x + 4</strong> · 3) <strong>5a + 1</strong> · 4) <strong>6x² − 3x</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>Plusklammer:</strong> Einfach weglassen (<span class="math-expr">a + (b − c) = a + b − c</span>).</li>
+          <li><strong>Minusklammer:</strong> „Vorzeichen-Dreher“ für <em>jedes</em> Glied in der Klammer (<span class="math-expr">a − (b − c) = a − b + c</span>).</li>
+          <li><strong>Distributivgesetz:</strong> <span class="math-expr">a · (b + c) = a · b + a · c</span> – bei jedem Glied in der Klammer anklopfen!</li>
+          <li><strong>Negativer Faktor:</strong> Vorzeichenregeln beachten (<span class="math-expr">−2 · (x − 5) = −2x + 10</span>).</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt bei Klammern &amp; Ausmultiplizieren?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Plusklammer, Minusklammer und Distributivgesetz klappen ohne Zögern.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Das Prinzip ist klar, bei negativen Faktoren muss ich noch genau hinschauen.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Minusklammern oder das Ausmultiplizieren sind noch unsicher – bitte zusammen üben!</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="k04-terme-potenzen-zusammenfassen.html">← Zurück zu K4 · Terme &amp; Potenzen zusammenfassen</a>
+        <a class="btn btn--primary" href="k06-ausklammern-summen-multiplizieren.html">Weiter zu K6 · Ausklammern &amp; Summen multiplizieren →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

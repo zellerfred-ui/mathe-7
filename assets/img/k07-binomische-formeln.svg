@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Quadrat-Puzzle zur ersten binomischen Formel">
+
+  <defs>
+    <linearGradient id="bgCream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FEF4EA"/>
+    </linearGradient>
+    <pattern id="softGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#EDE2D6" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgCream)"/>
+  <rect width="960" height="540" fill="url(#softGrid)" opacity="0.55"/>
+  <rect x="18" y="18" width="924" height="504" fill="none" stroke="#E5D6C5" stroke-width="2"/>
+
+
+  <text x="56" y="68" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#212121">Das Quadrat-Puzzle: (a + b)² = a² + 2ab + b²</text>
+  <line x1="56" y1="84" x2="590" y2="84" stroke="#1D8D9E" stroke-width="3"/>
+  <!-- Großes Quadrat links -->
+  <g transform="translate(86, 125)">
+    <!-- a^2 -->
+    <rect x="0" y="0" width="220" height="220" fill="#1D8D9E" stroke="#156d7b" stroke-width="3"/>
+    <text x="110" y="120" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="42" fill="#FFFFFF">a²</text>
+    <!-- a*b oben rechts -->
+    <rect x="220" y="0" width="110" height="220" fill="#009FBC" stroke="#156d7b" stroke-width="3"/>
+    <text x="275" y="120" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#FFFFFF">a · b</text>
+    <!-- a*b unten links -->
+    <rect x="0" y="220" width="220" height="110" fill="#009FBC" stroke="#156d7b" stroke-width="3"/>
+    <text x="110" y="285" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#FFFFFF">a · b</text>
+    <!-- b^2 unten rechts -->
+    <rect x="220" y="220" width="110" height="110" fill="#E3793F" stroke="#c55f28" stroke-width="3"/>
+    <text x="275" y="285" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#FFFFFF">b²</text>
+    <!-- Maßlinien -->
+    <text x="110" y="-12" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#156d7b">a</text>
+    <text x="275" y="-12" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#c55f28">b</text>
+    <text x="-20" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#156d7b">a</text>
+    <text x="-20" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#c55f28">b</text>
+  </g>
+  <!-- Rechts: Zerlegte 4 Teile -->
+  <g transform="translate(505, 130)">
+    <rect x="0" y="0" width="390" height="325" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+    <rect x="0" y="0" width="390" height="48" fill="#1D8D9E"/>
+    <text x="22" y="32" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#FFFFFF">Warum nicht einfach a² + b²?</text>
+    <rect x="24" y="72" width="36" height="36" fill="#1D8D9E"/>
+    <text x="76" y="97" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#212121">1 großes Quadrat (a²)</text>
+    <rect x="24" y="128" width="36" height="36" fill="#009FBC"/>
+    <text x="76" y="153" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#212121">2 gleiche Streifen (2 · a · b)</text>
+    <rect x="24" y="184" width="36" height="36" fill="#E3793F"/>
+    <text x="76" y="209" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#212121">1 kleines Quadrat (b²)</text>
+    <rect x="24" y="244" width="342" height="58" fill="#FEF4EA" stroke="#E3793F" stroke-width="2"/>
+    <text x="195" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#c55f28">Gesamt: a² + 2ab + b²</text>
+  </g>
+
+</svg>
