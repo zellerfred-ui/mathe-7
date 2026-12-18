@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K1 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 1.1): Variablen und Terme einfach und anschaulich verstehen.">
+  <title>K1 · Was ist eine Variable? Vom Alltag zum Term – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k01">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="../basis/b01-negative-zahlen.html">Basis B1</a>
+        <a href="k13-gleichungen-waage.html">Modul K13</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 1.1 · Terme mit Variablen</span>
+        <span>/</span>
+        <strong>K1 · Variablen &amp; Terme</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K1 · LehrplanPLUS Mathematik 7 (M7 1.1)</p>
+      <h1>Was ist eine Variable? Vom Alltag zum Term</h1>
+      <p class="lead">
+        Plötzlich tauchen in Mathe Buchstaben wie <strong>x</strong>, <strong>a</strong> oder <strong>n</strong> auf – das wirkt erst einmal ungewohnt.
+        Doch dahinter steckt eine super einfache Idee: <strong>eine Überraschungsbox für Zahlen!</strong>
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 1.1 · Aufstellen und Interpretieren von Termen</span>
+        <span><strong>Zeitbedarf:</strong> ca. 15–20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du erklärst einfach, was eine <strong>Variable</strong> und was ein <strong>Term</strong> ist.</li>
+          <li>Du übersetzt kleine Alltagsgeschichten in einen passenden Term (z. B. <span class="math-expr">3x + 4</span>).</li>
+          <li>Du berechnest den <strong>Termwert</strong>, indem du verschiedene Zahlen für <span class="math-expr">x</span> einsetzt.</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> Falls negative Zahlen beim Einsetzen noch wackeln, schau kurz bei <a href="../basis/b01-negative-zahlen.html">B1 · Negative Zahlen</a> vorbei.
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – probiere zuerst die Term-Maschine aus!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Bild</a>
+        <a href="#erklaerung">2. Aha-Erklärung &amp; Labor</a>
+        <a href="#falle">3. Typische Falle</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? Die Überraschungsbox x</h2>
+      </div>
+      <p>
+        Stell dir vor, du bereitest Bastel-Geschenke vor. Auf deinem Schreibtisch stehen <strong>3 genau gleiche Geschenkboxen</strong>
+        und daneben liegen noch <strong>4 einzelne Notizhefte</strong>. In jeder Box ist genau gleich viel drin – zum Beispiel
+        Stifte oder Sticker –, aber wir wissen noch nicht, wie viele genau.
+      </p>
+      <p>
+        Statt jedes Mal <em>„Anzahl der Dinge in einer Box“</em> zu schreiben, sind Mathematiker gemütlich und schreiben einfach ein kleines <strong>x</strong>.
+        Für deinen ganzen Tisch ergibt sich damit die super kurze Rechenvorschrift:
+      </p>
+
+      <div class="math-display">
+        3 · x + 4 &nbsp;&nbsp;(kurz:&nbsp; 3x + 4)
+        <small>3 gleiche Überraschungsboxen (x) plus 4 einzelne Hefte</small>
+      </div>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k01-variablen-terme.jpg" alt="Drei identische petrolfarbene Geschenkboxen und vier einzelne terrakottafarbene Notizhefte auf einem sonnigen Schreibtisch.">
+        <figcaption>
+          <strong>Das Bild zum Term 3x + 4:</strong> Links die <strong>3 gleichen Boxen</strong> (jede steht für <strong>x</strong>), rechts die <strong>4 losen Hefte</strong>.
+          Sobald wir eine Box öffnen, wissen wir sofort, wie viele Dinge insgesamt auf dem Tisch liegen!
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG & LABOR -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Aha-Erklärung in 3 einfachen Schritten</h2>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">Schritt 1</span>
+          <h3>Variable = Platzhalter</h3>
+          <p>
+            Eine <strong>Variable</strong> (meist <span class="math-expr">x</span>, <span class="math-expr">y</span>, <span class="math-expr">a</span> oder <span class="math-expr">n</span>)
+            ist eine <strong>Box für eine Zahl</strong>. „Variabel“ heißt „veränderbar“ – heute kann in jeder Box 2 drin sein, morgen 5 oder 10.
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 2</span>
+          <h3>Term = Rechenausdruck</h3>
+          <p>
+            Ein <strong>Term</strong> verbindet Zahlen, Variablen und Rechenzeichen – aber immer <strong>ohne Gleichheitszeichen (=)</strong>!
+            Zwischen einer Zahl und einem Buchstaben darf man den Malpunkt weglassen: <span class="math-expr">3 · x</span> ist genau dasselbe wie <span class="math-expr">3x</span>.
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 3</span>
+          <h3>Termwert = Ausrechnen</h3>
+          <p>
+            Wenn wir für <span class="math-expr">x</span> eine feste Zahl einsetzen (z. B. <span class="math-expr">x = 5</span>), rechnen wir den <strong>Termwert</strong> aus:
+            <span class="math-expr">3 · 5 + 4 = 15 + 4 = 19</span>. Denke immer an <strong>Punkt vor Strich</strong>!
+          </p>
+        </div>
+      </div>
+
+      <!-- INTERAKTIVES LABOR: TERM-MASCHINE -->
+      <div class="math-lab" data-lab="termmachine">
+        <div class="math-lab__header">
+          <h3 class="math-lab__title">Mitmach-Labor: Die Überraschungsbox-Maschine</h3>
+          <span class="math-lab__badge">Live-Rechner</span>
+        </div>
+        <p style="margin-top:0;">
+          Wähle einen Term aus und verschiebe den Regler für <strong>x</strong>. Sieh zu, wie sich alle Boxen gleichzeitig füllen!
+        </p>
+
+        <div class="math-lab__controls" style="margin-bottom:0.8rem;">
+          <button type="button" class="btn btn--primary btn--sm" data-term-preset="3x+4">Term: 3x + 4</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-term-preset="2x+5">Term: 2x + 5</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-term-preset="4x+1">Term: 4x + 1</button>
+        </div>
+
+        <div style="display:flex; align-items:center; gap:0.9rem; flex-wrap:wrap; margin:0.6rem 0;">
+          <label for="x-slider"><strong>Inhalt pro Box (x):</strong></label>
+          <input id="x-slider" type="range" min="1" max="10" value="3" data-x-slider style="flex:1; min-width:180px; accent-color:#1D8D9E;">
+          <span class="math-expr">x = <span data-x-label>3</span></span>
+        </div>
+
+        <div class="math-lab__stage" data-lab-stage></div>
+        <div class="math-lab__readout" data-lab-readout></div>
+      </div>
+
+      <h3>4 Fachbegriffe – kurz testen durch Anklicken</h3>
+      <div class="term-controls">
+        <span>Klicke auf eine Karte, um die einfache Erklärung aufzudecken:</span>
+        <div class="btn-row" style="margin-top:0;">
+          <button type="button" class="btn btn--secondary btn--sm" data-term-reveal-all>Alle aufdecken</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-term-hide-all>Alle verdecken</button>
+        </div>
+      </div>
+      <div class="term-grid">
+        <button type="button" class="term-card" data-term-card data-answer="Ein Buchstabe (wie x oder a), der als Platzhalter für eine noch unbekannte oder veränderbare Zahl steht.">
+          <span class="term-card__tag">Begriff</span>
+          <span class="term-card__front">Variable</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Ein sinnvoller Rechenausdruck aus Zahlen, Variablen, Klammern und Rechenzeichen – aber OHNE Gleichheitszeichen (=).">
+          <span class="term-card__tag">Begriff</span>
+          <span class="term-card__front">Term</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Die konkrete Zahl, die herauskommt, wenn man für die Variable eine Zahl einsetzt und ausrechnet (z. B. T(5) = 19).">
+          <span class="term-card__tag">Begriff</span>
+          <span class="term-card__front">Termwert</span>
+          <span class="term-card__back"></span>
+        </button>
+        <button type="button" class="term-card" data-term-card data-answer="Zwischen einer Zahl und einer Variable darf das Malzeichen wegfallen: 4x heißt immer 4 · x (niemals 4 + x!).">
+          <span class="term-card__tag">Schreib-Trick</span>
+          <span class="term-card__front">Unsichtbarer Malpunkt</span>
+          <span class="term-card__back"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – Typische Falle!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">3x für x = 5 ist NICHT 35 – und auch NICHT 8!</span>
+        <p>
+          Wenn man für <span class="math-expr">x = 5</span> in <span class="math-expr">3x</span> einsetzt, klebt man die 5 <strong>nicht</strong> einfach hinten an die 3!
+          Zwischen 3 und x versteckt sich immer ein <strong>unsichtbarer Malpunkt</strong>:
+        </p>
+        <p>
+          <span class="math-expr">3x = 3 · x</span> &nbsp;→&nbsp; für <span class="math-expr">x = 5</span> ergibt das <span class="math-expr">3 · 5 = 15</span>!
+          Und wenn du eine negative Zahl einsetzt (wie <span class="math-expr">x = -2</span>), setze sie zur Sicherheit in eine Klammer: <span class="math-expr">3 · (-2) = -6</span>.
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Terme erkennen &amp; verstehen</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. Du kaufst 4 gleiche Sticker-Päckchen (in jedem sind x Sticker) und hast zu Hause schon 2 lose Sticker. Welcher Term beschreibt alle Sticker zusammen?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Schau genau: Es sind 4 Päckchen mit je x Stickern, nicht 2 Päckchen!">2 · x + 4</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Super! 4 gleiche Päckchen (4 · x) plus 2 einzelne Sticker = 4x + 2.">4 · x + 2</button>
+            <button type="button" class="mc-option" data-hint="Bei 4 + x hättest du nur EIN Päckchen plus 4 einzelne Sticker.">4 + x + 2</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Welchen Wert hat der Term 5x, wenn du für x die Zahl 4 einsetzt?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Achtung Falle! Nicht die 4 einfach hinter die 5 kleben – dazwischen steckt ein Malpunkt!">54</button>
+            <button type="button" class="mc-option" data-hint="Fast! 5x bedeutet 5 MAL x, nicht 5 PLUS x.">9</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Genau richtig! 5x = 5 · x = 5 · 4 = 20.">20</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Welcher Ausdruck ist ein echter Term (und noch keine Gleichung)?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Hier steht ein Gleichheitszeichen (=) – das ist schon eine Gleichung, kein einzelner Term.">2a + 7 = 15</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Perfekt! Ein Term hat kein Gleichheitszeichen – 2a + 7 ist ein lupenreiner Term.">2a + 7</button>
+            <button type="button" class="mc-option" data-hint="Zwei Rechenzeichen (+ ·) ohne Zahl dazwischen ergeben keinen sinnvollen Rechenausdruck.">2 + · a</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Termwerte berechnen (Einsetzen &amp; Ausrechnen)</h3>
+        <p style="margin-top:0;">Berechne zuerst für unseren Term <span class="math-expr">T(x) = 3 · x + 4</span>, dann noch eine Aufgabe mit <span class="math-expr">a</span>:</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k1-q1">a) &nbsp;<strong>T(x) = 3 · x + 4</strong> &nbsp;für <strong>x = 2</strong>:</label>
+            <input id="k1-q1" class="math-input" type="text" placeholder="Termwert" data-mode="number" data-answer="10" data-hint="Erst 3 · 2 = 6 rechnen, dann + 4.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k1-q2">b) &nbsp;<strong>T(x) = 3 · x + 4</strong> &nbsp;für <strong>x = 5</strong>:</label>
+            <input id="k1-q2" class="math-input" type="text" placeholder="Termwert" data-mode="number" data-answer="19" data-hint="Erst 3 · 5 = 15, dann + 4.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k1-q3">c) &nbsp;<strong>T(x) = 3 · x + 4</strong> &nbsp;für <strong>x = 0</strong>:</label>
+            <input id="k1-q3" class="math-input" type="text" placeholder="Termwert" data-mode="number" data-answer="4" data-hint="3 · 0 = 0 (die Boxen sind leer!), übrig bleiben die 4 einzelnen Hefte.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k1-q4">d) &nbsp;<strong>T(x) = 3 · x + 4</strong> &nbsp;für <strong>x = -2</strong>:</label>
+            <input id="k1-q4" class="math-input" type="text" placeholder="Termwert" data-mode="number" data-answer="-2" data-hint="Rechne erst 3 · (-2) = -6, und dann -6 + 4.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k1-q5">e) &nbsp;<strong>T(a) = 5 · a - 3</strong> &nbsp;für <strong>a = 4</strong>:</label>
+            <input id="k1-q5" class="math-input" type="text" placeholder="Termwert" data-mode="number" data-answer="17" data-hint="Erst 5 · 4 = 20, danach 3 abziehen.">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Antworten prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Alltagsgeschichten selbst als Term schreiben</h3>
+        <p style="margin-top:0;">Du darfst den Malpunkt schreiben oder weglassen (z. B. <strong>3x - 2</strong> oder <strong>3*x - 2</strong>).</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k1-p1">1. Du kaufst 2 Kinokarten zu je 9 € (= 18 €) und eine Tüte Popcorn für <strong>x</strong> € (Gesamtpreis in €):</label>
+            <input id="k1-p1" class="math-input" type="text" placeholder="z. B. 18 + x" data-mode="expr" data-answer="18+x|x+18|2*9+x|9*2+x" data-hint="2 Kinokarten kosten zusammen 18 €, dazu kommt noch x € fürs Popcorn.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k1-p2">2. In einer Schachtel sind <strong>x</strong> Pralinen. Du hast 3 volle Schachteln und naschst 2 Pralinen weg:</label>
+            <input id="k1-p2" class="math-input" type="text" placeholder="Term mit x" data-mode="expr" data-answer="3x-2|3*x-2" data-hint="3 volle Schachteln sind 3x. Wegnaschen heißt minus 2!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k1-p3">3. Ein Rechteck ist <strong>x</strong> cm lang und <strong>4</strong> cm breit. Term für den Flächeninhalt (Länge · Breite):</label>
+            <input id="k1-p3" class="math-input" type="text" placeholder="Term mit x" data-mode="expr" data-answer="4x|4*x|x*4|x4" data-hint="Flächeninhalt eines Rechtecks = Länge mal Breite, also 4 · x (kurz 4x).">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k1-p4">4. Im Schulbus sitzen <strong>n</strong> Kinder. An der nächsten Haltestelle steigen 5 Kinder dazu:</label>
+            <input id="k1-p4" class="math-input" type="text" placeholder="Term mit n" data-mode="expr" data-answer="n+5|5+n" data-hint="Starte mit n Kindern und zähle 5 dazu.">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Terme prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> Achte auf Signalwörter im Text: „dazu / zusammen“ heißt <strong>+</strong>, „wegnaschen / weniger“ heißt <strong>-</strong>, „3 volle Schachteln / je“ heißt <strong>·</strong>.
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> Schreibe bei Aufgabe 3 einfach die Formel für die Rechteckfläche auf: <span class="math-expr">4 · x</span>.
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) <strong>18 + x</strong> · 2) <strong>3x - 2</strong> · 3) <strong>4x</strong> · 4) <strong>n + 5</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>Variable:</strong> Ein Buchstabe (<span class="math-expr">x, a, n</span>) als Platzhalter („Überraschungsbox“) für eine Zahl.</li>
+          <li><strong>Term:</strong> Eine Rechenvorschrift mit Zahlen und/oder Variablen – <strong>ohne =</strong>.</li>
+          <li><strong>Unsichtbarer Malpunkt:</strong> <span class="math-expr">3x</span> bedeutet immer <span class="math-expr">3 · x</span>.</li>
+          <li><strong>Termwert:</strong> Zahl für die Variable einsetzen und nach „Punkt vor Strich“ ausrechnen.</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt bei Variablen &amp; Termen?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Ich verstehe Variablen und kann Terme aufstellen und ausrechnen.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Das Prinzip ist klar, beim Aufstellen aus Texten übe ich noch ein wenig.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Hier habe ich noch ein Fragezeichen – bitte zusammen anschauen!</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="../basis/b01-negative-zahlen.html">← Zurück zu B1 · Negative Zahlen</a>
+        <a class="btn btn--primary" href="k13-gleichungen-waage.html">Weiter zu K13 · Gleichungen mit Waage →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

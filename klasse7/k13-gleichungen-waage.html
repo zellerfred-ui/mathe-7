@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kern-Modul K13 Mathematik 7. Klasse Gymnasium Bayern (LehrplanPLUS M7 3): Lineare Gleichungen mit dem Waagen-Modell einfach lösen.">
+  <title>K13 · Gleichungen lösen mit dem Waagen-Modell – Mathematik 7. Klasse Bayern</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-module-id="k13">
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-brand" href="../index.html">
+        <span class="site-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="12" stroke="#1D8D9E" stroke-width="2.2"/>
+            <line x1="16" y1="3" x2="16" y2="29" stroke="#1D8D9E" stroke-width="2.4"/>
+            <line x1="3" y1="16" x2="29" y2="16" stroke="#1D8D9E" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="site-brand__text">
+          <span class="site-brand__school">Christian-von-Bomhard-Schule · Gymnasium</span>
+          <span class="site-brand__subject">Mathematik 7 · Bayern</span>
+        </span>
+      </a>
+      <nav class="site-nav__links" aria-label="Seitennavigation">
+        <a href="../index.html">← Alle Module</a>
+        <a href="k01-variablen-terme.html">Modul K1</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="subpage-bar">
+    <div class="subpage-bar__inner">
+      <div class="subpage-bar__crumb">
+        <a href="../index.html">Lernbibliothek</a>
+        <span>/</span>
+        <span>M7 3 · Lineare Gleichungen</span>
+        <span>/</span>
+        <strong>K13 · Waagen-Modell</strong>
+      </div>
+      <div class="subpage-bar__tools">
+        <button type="button" class="copy-link-btn" data-copy-link="">Direktlink kopieren</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <header class="module-header">
+      <p class="kicker">Kern-Modul K13 · LehrplanPLUS Mathematik 7 (M7 3)</p>
+      <h1>Gleichungen lösen mit dem Waagen-Modell</h1>
+      <p class="lead">
+        Eine Gleichung ist wie ein kleines Detektiv-Rätsel auf einer <strong>Balkenwaage</strong>:
+        Wir wollen herausfinden, wie schwer eine einzelne Box <strong>x</strong> ist – und zwar so, dass die Waage bei jedem Schritt genau im Gleichgewicht bleibt!
+      </p>
+
+      <div class="module-meta">
+        <span><strong>Lernbereich:</strong> M7 3 · Lineare Gleichungen</span>
+        <span><strong>Zeitbedarf:</strong> ca. 20 Minuten</span>
+      </div>
+
+      <div class="goals-box">
+        <p class="goals-box__title">Das kannst du nach dieser Seite</p>
+        <ul class="goals-list">
+          <li>Du verstehst das Gleichgewichtsprinzip (<strong>Äquivalenzumformung</strong>) am Bild der Balkenwaage.</li>
+          <li>Du löst lineare Gleichungen wie <span class="math-expr">2x + 3 = 9</span> oder <span class="math-expr">5x + 2 = 2x + 14</span> sauber Schritt für Schritt.</li>
+          <li>Du kontrollierst dein Ergebnis mit der <strong>Probe</strong> – so merkst du schon in der Schulaufgabe sofort, dass du richtig liegst!</li>
+        </ul>
+        <p class="prereq-note">
+          <strong>Hilfreiche Grundlage:</strong> <a href="k01-variablen-terme.html">K1 · Variablen &amp; Terme</a>
+        </p>
+      </div>
+
+      <div class="page-progress" aria-live="polite">
+        <div class="page-progress__top">
+          <strong>Dein Fortschritt auf dieser Seite</strong>
+          <span data-page-progress-count>0 von 3 Übungen gemeistert</span>
+        </div>
+        <div class="page-progress__bar"><div class="page-progress__fill" data-page-progress-fill></div></div>
+        <p class="page-progress__msg" data-page-progress-msg>Los geht’s – bring zuerst die interaktive Waage zum Ziel!</p>
+      </div>
+
+      <nav class="section-toc" aria-label="Abschnitte dieses Moduls">
+        <a href="#einstieg">1. Einstieg &amp; Bild</a>
+        <a href="#erklaerung">2. Aha-Erklärung &amp; Waage</a>
+        <a href="#falle">3. Typische Falle</a>
+        <a href="#uebungen">4. Üben (3 Stufen)</a>
+        <a href="#spickzettel">5. Spickzettel &amp; Ampel</a>
+      </nav>
+    </header>
+
+    <!-- 01 EINSTIEG -->
+    <section class="lesson-section" id="einstieg">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Worum geht’s heute? Alles im Gleichgewicht!</h2>
+      </div>
+      <p>
+        Schau dir die Balkenwaage auf dem Schreibtisch an: Sie hängt <strong>genau waagerecht</strong> – beide Seiten sind also exakt gleich schwer!
+        Auf der linken Waagschale liegen <strong>2 gleiche petrolfarbene Boxen (2x)</strong> und <strong>3 kleine Holzwürfel</strong>.
+        Auf der rechten Waagschale liegen <strong>9 kleine Holzwürfel</strong>.
+      </p>
+
+      <div class="math-display">
+        2x + 3 = 9
+        <small>Linke Waagschale = Rechte Waagschale · Wie viele Würfel wiegt EINE Box x?</small>
+      </div>
+
+      <figure class="story-figure">
+        <img src="../assets/img/k13-waage-gleichungen.jpg" alt="Eine Balkenwaage im perfekten Gleichgewicht: links zwei petrolfarbene Boxen und drei Holzwürfel, rechts neun Holzwürfel.">
+        <figcaption>
+          <strong>Kannst du es schon im Kopf sehen?</strong> Wenn wir auf <strong>beiden</strong> Seiten 3 Würfel wegnehmen, bleiben links 2 Boxen und rechts 6 Würfel.
+          Also wiegt <strong>1 Box genau 3 Würfel</strong> (<span class="math-expr">x = 3</span>)!
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 ERKLÄRUNG & INTERAKTIVE WAAGE -->
+    <section class="lesson-section" id="erklaerung">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2>Aha-Erklärung in 3 einfachen Schritten</h2>
+      </div>
+
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-card__num">Schritt 1</span>
+          <h3>Fair bleiben auf beiden Seiten!</h3>
+          <p>
+            Hinter einem senkrechten Strich <span class="math-expr">|</span> schreiben wir auf, was wir auf <strong>beiden Seiten genau gleich</strong> tun
+            (Fachwort: <strong>Äquivalenzumformung</strong>). So bleibt die Waage immer fair im Gleichgewicht.
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 2</span>
+          <h3>Erst aufräumen, ganz zum Schluss teilen</h3>
+          <p>
+            Bringe zuerst alle <span class="math-expr">x</span>-Boxen auf eine Seite und alle losen Zahlen auf die andere (mit <strong>+</strong> oder <strong>-</strong>).
+            Erst ganz am Ende teilst du durch die Zahl vor dem <span class="math-expr">x</span> (z. B. <span class="math-expr">| : 2</span>).
+          </p>
+        </div>
+        <div class="step-card">
+          <span class="step-card__num">Schritt 3</span>
+          <h3>Dein Sicherheitsnetz: die Probe!</h3>
+          <p>
+            Setze dein Ergebnis für <span class="math-expr">x</span> wieder oben in die Startgleichung ein:
+            <span class="math-expr">2 · 3 + 3 = 6 + 3 = 9</span> ✓. Links steht 9, rechts steht 9 – <strong>100 % sicher richtig!</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="bomhard-table">
+          <thead>
+            <tr>
+              <th>Rechenschritt</th>
+              <th>Gleichung (sauber untereinander!)</th>
+              <th>Was passiert auf der Waage?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Start</td>
+              <td><strong>2x + 3 = 9</strong> &nbsp;&nbsp;<span style="color:var(--petrol-dark)">| - 3</span></td>
+              <td>Auf beiden Schalen nehmen wir 3 Würfel weg.</td>
+            </tr>
+            <tr>
+              <td>Zwischenschritt</td>
+              <td><strong>2x = 6</strong> &nbsp;&nbsp;<span style="color:var(--terrakotta-dark)">| : 2</span></td>
+              <td>Wir halbieren beide Schalen gerecht (durch 2 teilen).</td>
+            </tr>
+            <tr>
+              <td>Lösung</td>
+              <td><strong>x = 3</strong> &nbsp;&nbsp;(Lösungsmenge: L = {3})</td>
+              <td>Eine Box wiegt exakt 3 Würfel!</td>
+            </tr>
+            <tr>
+              <td>Probe</td>
+              <td>2 · <strong>3</strong> + 3 = 9 &nbsp;→&nbsp; <strong>9 = 9</strong> ✓</td>
+              <td>Gleichgewicht stimmt – volle Punktzahl!</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- INTERAKTIVES LABOR: BALKENWAAGE -->
+      <div class="math-lab" data-lab="balance">
+        <div class="math-lab__header">
+          <h3 class="math-lab__title">Mitmach-Labor: Die interaktive Balkenwaage</h3>
+          <span class="math-lab__badge">4 Gleichungen zum Ausprobieren</span>
+        </div>
+        <p style="margin-top:0;">
+          Wähle eine Gleichung aus und führe faire Schritte auf beiden Seiten aus, bis links genau <strong>eine Box (x)</strong> allein steht!
+        </p>
+
+        <div class="math-lab__controls" style="margin-bottom:0.8rem;">
+          <button type="button" class="btn btn--primary btn--sm" data-eq-preset="eq1">1) 2x + 3 = 9</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-eq-preset="eq2">2) 3x + 2 = 11</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-eq-preset="eq3">3) 2x + 4 = x + 9</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-eq-preset="eq4">4) 3x + 1 = x + 7</button>
+        </div>
+
+        <div class="math-lab__stage" data-lab-stage></div>
+        <div class="math-lab__readout" data-lab-readout></div>
+        <div class="math-lab__controls" data-balance-controls></div>
+
+        <div class="callout" style="margin-top:1rem; margin-bottom:0;">
+          <span class="callout__title">Dein Rechenweg Schritt für Schritt</span>
+          <div data-balance-log style="font-size:0.94rem; line-height:1.7;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 TYPISCHE FALLE -->
+    <section class="lesson-section" id="falle">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2>Aufgepasst – Typische Falle!</h2>
+      </div>
+
+      <div class="callout callout--trap">
+        <span class="callout__title">Gegen-Rechnung wählen – und erst am Ende teilen!</span>
+        <p>
+          Bei <span class="math-expr">3x - 4 = 11</span> wollen wir das <strong>-4</strong> loswerden. Das Gegenteil von Minus 4 ist <strong>Plus 4</strong> (<span class="math-expr">| + 4</span>),
+          nicht noch einmal minus! Also: <span class="math-expr">3x = 15</span> und erst dann <span class="math-expr">| : 3</span> → <span class="math-expr">x = 5</span>.
+        </p>
+        <p>
+          <strong>Goldener Merksatz:</strong> Immer das <strong>Gegenteil</strong> rechnen (+ ↔ -, · ↔ :), und das <strong>Teilen</strong> immer ganz bis zum Schluss aufheben!
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 ÜBEN IN 3 STUFEN -->
+    <section class="lesson-section" id="uebungen">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2>Interaktiv üben in 3 Stufen</h2>
+      </div>
+
+      <!-- STUFE 1 -->
+      <div class="exercise-card" data-exercise data-quiz-mc>
+        <div class="exercise-card__head">
+          <span class="level-badge">Stufe 1 · Aufwärmen</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Welcher Schritt hilft auf der Waage?</h3>
+
+        <div class="mc-item">
+          <p class="mc-question">1. Auf der Waage steht x + 5 = 12. Welcher Schritt macht x sofort allein?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="Wenn du +5 rechnest, werden es links noch mehr Würfel (x + 10)! Wir brauchen das Gegenteil von +5.">| + 5</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Genau! Auf beiden Seiten 5 wegnehmen (| - 5) → x = 7.">| - 5</button>
+            <button type="button" class="mc-option" data-hint="Die 5 steht mit Plus bei x, nicht mit Mal – deshalb hilft wegnehmen (- 5), nicht teilen.">| : 5</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">2. Auf der Waage steht 3x = 18. Wie findest du heraus, was EINE Box x wiegt?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-hint="3x heißt 3 MAL x – wenn du 3 abziehst, bleiben keine einzelnen x übrig!">| - 3</button>
+            <button type="button" class="mc-option" data-correct="true" data-ok="Richtig! 3 Boxen wiegen 18, also teilen wir beide Seiten gerecht durch 3 (| : 3) → x = 6.">| : 3</button>
+            <button type="button" class="mc-option" data-hint="Mit | · 3 hättest du plötzlich 9 Boxen statt einer!">| · 3</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="mc-item">
+          <p class="mc-question">3. Lena löst 2x + 3 = 11 und erhält x = 4. Wie prüft sie ihr Ergebnis mit der Probe?</p>
+          <div class="mc-options">
+            <button type="button" class="mc-option" data-correct="true" data-ok="Perfekt! 2 · 4 + 3 = 8 + 3 = 11 – links und rechts steht 11, also stimmt x = 4 zu 100 %!">Sie rechnet 2 · 4 + 3 = 11 → stimmt!</button>
+            <button type="button" class="mc-option" data-hint="Denk an den unsichtbaren Malpunkt: 2x ist 2 · 4, nicht 2 + 4!">Sie rechnet 2 + 4 + 3 = 9</button>
+            <button type="button" class="mc-option" data-hint="Die Probe setzt man immer ganz oben in die Startgleichung ein.">Eine Probe braucht man nie</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" data-reset-mc>Stufe 1 zurücksetzen</button>
+        </div>
+      </div>
+
+      <!-- STUFE 2 -->
+      <div class="exercise-card exercise-card--level2" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--2">Stufe 2 · Sicher werden</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Löse die Gleichungen und trage dein x ein</h3>
+        <p style="margin-top:0;">Tipp: Nimm dir gern ein Schmierblatt daneben und mach kurz im Kopf die Probe!</p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k13-q1">a) &nbsp;<strong>x + 7 = 15</strong> &nbsp;→&nbsp; x =</label>
+            <input id="k13-q1" class="math-input" type="text" placeholder="Zahl für x" data-mode="number" data-answer="8" data-hint="Rechne auf beiden Seiten | - 7: Was ist 15 - 7?">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k13-q2">b) &nbsp;<strong>4x = 28</strong> &nbsp;→&nbsp; x =</label>
+            <input id="k13-q2" class="math-input" type="text" placeholder="Zahl für x" data-mode="number" data-answer="7" data-hint="Teile beide Seiten durch 4 (| : 4): Wie oft passt die 4 in die 28?">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k13-q3">c) &nbsp;<strong>2x + 5 = 13</strong> &nbsp;→&nbsp; x =</label>
+            <input id="k13-q3" class="math-input" type="text" placeholder="Zahl für x" data-mode="number" data-answer="4" data-hint="Erst | - 5 (ergibt 2x = 8), danach | : 2.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k13-q4">d) &nbsp;<strong>3x - 4 = 11</strong> &nbsp;→&nbsp; x =</label>
+            <input id="k13-q4" class="math-input" type="text" placeholder="Zahl für x" data-mode="number" data-answer="5" data-hint="Gegenteil von -4 ist | + 4 (ergibt 3x = 15), danach | : 3.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k13-q5">e) &nbsp;<strong>5x + 2 = 2x + 14</strong> &nbsp;→&nbsp; x =</label>
+            <input id="k13-q5" class="math-input" type="text" placeholder="Zahl für x" data-mode="number" data-answer="4" data-hint="1. Schritt: | - 2x → 3x + 2 = 14. 2. Schritt: | - 2 → 3x = 12. 3. Schritt: | : 3.">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" data-check-inputs>Ergebnisse prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+      </div>
+
+      <!-- STUFE 3 -->
+      <div class="exercise-card exercise-card--level3" data-exercise data-quiz-inputs>
+        <div class="exercise-card__head">
+          <span class="level-badge level-badge--3">Stufe 3 · Mini-Profi-Check</span>
+          <span class="solved-pill">Geschafft!</span>
+        </div>
+        <h3>Zahlenrätsel knacken &amp; Profi-Gleichung</h3>
+        <p>
+          <strong>Rätsel:</strong> <em>„Ich denke mir eine Zahl <strong>x</strong>. Wenn ich sie verdopple und dann 6 dazuzähle, erhalte ich genau 20.“</em>
+        </p>
+
+        <div class="input-list">
+          <div class="input-row">
+            <label for="k13-p1">1. Schreibe das Rätsel als Gleichung mit x:</label>
+            <input id="k13-p1" class="math-input" type="text" placeholder="z. B. 2x + 6 = 20" data-mode="expr" data-answer="2x+6=20|2*x+6=20|6+2x=20|6+2*x=20|20=2x+6|20=2*x+6" data-hint="„Verdoppeln“ heißt 2x, „6 dazuzählen“ heißt + 6, „erhalte ich 20“ heißt = 20.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k13-p2">2. Nach dem ersten Schritt (| - 6) steht rechts welche Zahl?</label>
+            <input id="k13-p2" class="math-input" type="text" placeholder="Zahl rechts" data-mode="number" data-answer="14" data-hint="Rechne 20 - 6.">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k13-p3">3. Welche Zahl x war gesucht?</label>
+            <input id="k13-p3" class="math-input" type="text" placeholder="x =" data-mode="number" data-answer="7" data-hint="2x = 14 → teile durch 2!">
+            <p class="row-hint"></p>
+          </div>
+          <div class="input-row">
+            <label for="k13-p4">4. Profi-Gleichung: &nbsp;<strong>4x - 10 = 2x + 4</strong> &nbsp;→&nbsp; x =</label>
+            <input id="k13-p4" class="math-input" type="text" placeholder="x =" data-mode="number" data-answer="7" data-hint="Erst | - 2x (ergibt 2x - 10 = 4), dann | + 10 (ergibt 2x = 14), dann | : 2.">
+            <p class="row-hint"></p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn--accent" data-check-inputs>Profi-Check prüfen</button>
+          <button type="button" class="btn btn--ghost" data-reset-inputs>Leeren</button>
+        </div>
+        <div class="feedback" data-exercise-feedback></div>
+
+        <div class="hint-ladder" data-hint-ladder>
+          <div class="hint-ladder__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 1 anzeigen</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-hint-btn>Tipp 2 anzeigen</button>
+            <button type="button" class="btn btn--ghost btn--sm" data-hint-btn>Schritt-für-Schritt-Lösung</button>
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 1:</strong> Übersetze Stück für Stück: Zahl = <span class="math-expr">x</span>, verdoppeln = <span class="math-expr">2x</span>, plus 6 = <span class="math-expr">2x + 6</span>, ergibt 20 → <span class="math-expr">2x + 6 = 20</span>.
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Tipp 2:</strong> Bei Aufgabe 4 bringst du zuerst die 2x nach links (<span class="math-expr">| - 2x</span>) und danach das -10 nach rechts (<span class="math-expr">| + 10</span>).
+          </div>
+          <div class="hint-step" data-hint-step hidden>
+            <strong>Lösung:</strong> 1) <strong>2x + 6 = 20</strong> · 2) 2x = <strong>14</strong> · 3) x = <strong>7</strong> (Probe: 2·7+6 = 20 ✓) · 4) 4x - 10 = 2x + 4 → 2x - 10 = 4 → 2x = 14 → x = <strong>7</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SPICKZETTEL & AMPEL -->
+    <section class="lesson-section" id="spickzettel">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2>Dein Spickzettel &amp; Ampel-Check</h2>
+      </div>
+
+      <div class="callout">
+        <span class="callout__title">Kurz für dein Merkheft</span>
+        <ul>
+          <li><strong>Waagen-Regel:</strong> Mache auf <strong>beiden Seiten</strong> immer genau dasselbe (<span class="math-expr">| - 3</span>, <span class="math-expr">| + 4</span>, <span class="math-expr">| : 2</span>).</li>
+          <li><strong>Reihenfolge:</strong> 1) Alle <span class="math-expr">x</span> auf eine Seite · 2) Alle Zahlen auf die andere Seite · 3) Zum Schluss durch die Zahl vor <span class="math-expr">x</span> teilen.</li>
+          <li><strong>Probe:</strong> Ergebnis oben einsetzen – wenn links = rechts herauskommt, stimmt deine Lösung garantiert!</li>
+        </ul>
+      </div>
+
+      <h3>Wie sicher fühlst du dich jetzt bei Gleichungen mit dem Waagen-Modell?</h3>
+      <div class="ampel-group" data-ampel>
+        <button type="button" class="ampel-btn" data-status="green" aria-pressed="false">
+          <strong>Grün · Sitzt sicher!</strong>
+          <span>Ich kann lineare Gleichungen Schritt für Schritt lösen und die Probe machen.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="yellow" aria-pressed="false">
+          <strong>Gelb · Klappt mit Tipp</strong>
+          <span>Die Waagen-Idee ist klar, bei Aufgaben mit x auf beiden Seiten übe ich noch.</span>
+        </button>
+        <button type="button" class="ampel-btn" data-status="red" aria-pressed="false">
+          <strong>Rot · Gemeinsam besprechen</strong>
+          <span>Ich möchte noch ein paar Gleichungen gemeinsam durchgehen.</span>
+        </button>
+      </div>
+      <p class="ampel-saved" data-ampel-saved></p>
+
+      <nav class="module-pager" aria-label="Weiterlernen">
+        <a class="btn btn--ghost" href="k01-variablen-terme.html">← Zurück zu K1 · Variablen &amp; Terme</a>
+        <a class="btn btn--primary" href="../index.html">Zurück zur Modulübersicht →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Christian-von-Bomhard-Schule Uffenheim</strong> · Mathematik 7. Klasse Gymnasium Bayern · <a href="../index.html">Zurück zur Übersicht</a></p>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>
